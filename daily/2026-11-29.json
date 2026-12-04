@@ -1,0 +1,177 @@
+{
+ "day": "2026-11-29",
+ "generated_at": "2026-11-29 07:14",
+ "scanned": 216,
+ "count": 12,
+ "digest": "网易有道上线了互动式讲题 Agent『欧拉讲题』，把搜题改成了分步讲解加追问。这款工具用 AI 把单向答案输出升级为可交互的解题过程，用户能追问细节、切换解法，甚至生成个性化错题本。与此同时，AI 在游戏开发中也展现出降低门槛的能力，《掌中深渊》作者用 AI 复原了初中时的卡牌游戏，AI 辅助完成机制设计与内容填充，让非程序员也能实现完整玩法。两者都指向 AI 在内容生成与教育场景中的新可能：从被动输出转向主动引导，从工具辅助走向创意共创。\nAI 在界面设计与视频生成中开始替代传统流程，设计师不再需要手动绘制每一帧，而是通过 3D Builder 排布镜头路线，再由 AI 生成完整视频，提前预演构图与运镜逻辑。同时，Higgsfield MAGI-2 展示了从产品图到广告的全流程自动化，设计师只需准备素材并编号引用，AI 即可生成多视角人物动画。这些工具共同表明，AI 正在从辅助角色转向内容生成的核心引擎，设计师的任务也从执行细节转向策略设计与流程优化。",
+ "items": [
+  {
+   "title": "优秀封面作品赏析——001_友仔-站酷 ZCOOL",
+   "url": "https://www.bestblogs.dev/article/533df64fac?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 78,
+   "rank": 1.018,
+   "summary_zh": "文章通过分析优秀封面设计，总结构图、色彩与信息传递等设计原理，为设计师提供系统学习路径。研究优秀作品能快速提升设计能力，适合设计师参考学习。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Higgsfield MAGI-2 实战：从三张产品图到一条 AI 广告",
+   "url": "https://www.bestblogs.dev/video/5fb43b818e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-11-28",
+   "score": 85,
+   "rank": 6.015,
+   "summary_zh": "用 MAGI-2 制作 AI 广告，需先准备产品图、配音，再在 Cinema Studio 中通过图片编号引用素材。教程演示了如何生成多视角人物参考，并适配 MAGI-2 的引用限制，确保广告元素完整保留。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "字节跳动小豆内测上手：主动提醒、任务跟进与云电脑",
+   "url": "https://www.bestblogs.dev/video/946b9b4197?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-11-28",
+   "score": 70,
+   "rank": 3.018,
+   "summary_zh": "字节跳动小豆内测集成聊天、任务提醒与云电脑功能，实测发现可查看任务页、日历及抖音连接，但手机号绑定问题导致无法完成代打电话。产品仍需验证存储计费与功能完整性，适合关注智能助手与任务管理的设计师参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 短片怎么控制运镜与走位：先做 3D 预演，再生成视频",
+   "url": "https://www.bestblogs.dev/video/78a07f34dd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 85,
+   "rank": 2.023,
+   "summary_zh": "用3D Builder先排好追逐戏的场景和镜头路线，再生成视频，确保角色位置和摄像机运动合理。这种方法能提前发现构图问题，提高生成效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "别再只研究 Prompt 了：我学到的 LLM 正确打开方式",
+   "url": "https://www.bestblogs.dev/article/11a9f6a362?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 75,
+   "rank": 3.016,
+   "summary_zh": "文章指出LLM本质是概率性Token预测器，非知识库，强调高质量Context和工具结合的重要性。建议通过选型模型、使用搜索等工具，构建智能化工作流，提升AI实际应用能力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 七十年：几条路线轮流登场，LLM 为什么跑在了前面",
+   "url": "https://www.bestblogs.dev/article/bb8646a2f7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 70,
+   "rank": 1.022,
+   "summary_zh": "文章回顾人工智能七十年发展，指出大语言模型（LLM）因Transformer架构、互联网文本、规模化训练及RLHF对齐实现工程闭环而爆发。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "受够了满屏的 AI 编程窗口？这款“包工头”工具，正在重新定义 AI 协同开发",
+   "url": "https://www.bestblogs.dev/article/06285524a6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-11-28",
+   "score": 75,
+   "rank": 4.021,
+   "summary_zh": "Hub 是一款开源 AI 代理调度器，能自动拆解任务并分派给多个 Agent 协同开发，10 周内实现 546 个 MR、32 万行代码及 55% 测试覆盖率，已落地阿根廷公共卫生系统。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "初中时被老师没收的卡牌游戏，我现在把它做出来了",
+   "url": "https://www.bestblogs.dev/article/4de3a101dc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 85,
+   "rank": 4.019,
+   "summary_zh": "作者用AI复原初中时被没收的卡牌游戏，做成《掌中深渊》，核心机制是‘托举’，玩家需合理布局手牌支撑造物，防止‘失托’死亡。游戏已完成三栋楼内容，AI辅助开发降低了编程门槛。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "别再只会拿 AI 聊天！普通人 AI 实用攻略：把 AI 变成你的成长资产",
+   "url": "https://www.bestblogs.dev/article/fb9aaccd6b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 75,
+   "rank": 2.02,
+   "summary_zh": "文章提出AI四大实用场景和七天启动计划，帮助普通人系统化使用AI提升效率、学习能力和决策质量。数据显示，AI可减少机械工作、降低学习门槛，62.9%用户反馈AI减少重复劳动，建议将AI作为成长工具而非消遣。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "What working with AI is doing to us —— AI如何改变设计师的工作方式与角色",
+   "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 85,
+   "rank": 2.018,
+   "summary_zh": "设计师探讨AI对工作的影响，包括提升效率、改变用户研究和设计流程。AI促使设计师反思自身角色，探索人机协作的新方式。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "How I cut the code Claude writes by up to 16× and 97% per coded section —— 优化AI生成代码，减少16倍代码量和97%重复劳动",
+   "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 70,
+   "rank": 5.011,
+   "summary_zh": "设计师通过优化AI生成代码，使代码量减少16倍，每段代码减少97%。对产品设计者意味着提升效率，减少重复劳动，保持设计独特性。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "The end of the interface is the beginning of design —— 界面终结，设计新起点：AI生成界面与智能代理交互",
+   "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-28",
+   "score": 90,
+   "rank": 3.015,
+   "summary_zh": "AI自动生成界面，用户将直接与智能代理交互。设计师需转向问题解决，设计Ops和工作方式持续演变，人类角色和思维模式随之改变。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  }
+ ]
+}

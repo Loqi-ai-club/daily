@@ -1,0 +1,472 @@
+{
+ "day": "2026-12-03",
+ "generated_at": "2026-12-03 07:21",
+ "scanned": 280,
+ "count": 33,
+ "digest": "PICO 推出分体式 MR 设备 Space Pro，将计算单元与头显分离，重量降至 264 克，为 MR 设备的轻量化与性能优化提供新思路。与此同时，ACM MM 2026 最佳论文 DesignAsCode 提出用 HTML/CSS 生成可编辑 AI 海报，让设计师能直接修改代码调整布局与素材，这两项进展共同指向一个趋势：通过架构创新和工具链升级，提升复杂交互体验的可实现性与可编辑性。\nSpotify 2026 年 Wrapped 从邮件升级为 App 内互动体验，设计团队用用户行为数据构建了游戏化视觉内容；而 VideoAgent 这个开源项目则让 AI 能像剪辑师一样理解视频并调用工具进行剪辑。两者虽领域不同，但都展示了如何通过 AI 自动化处理内容创作流程，为设计师提供更高效的创作与交互方案。",
+ "items": [
+  {
+   "title": "还在手工剪视频？那我这个自动化方案你肯定需要",
+   "url": "https://www.bestblogs.dev/article/741369dca7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 70,
+   "rank": 7.028,
+   "summary_zh": "作者用 Remotion、Manim 等工具搭建视频自动化流水线，实现标题卡、转场、字幕等组件化管理，搭配 Openverse 提供免费 BGM，librosa 检测节拍实现卡点转场，247 秒视频渲…",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "How we secure Figma’s multiplayer agent platform —— Figma 多人代理平台安全措施：权限控制与沙箱技术",
+   "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+   "source": "Figma Blog",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 6.032,
+   "summary_zh": "Figma 通过 FigJWT 和沙箱技术限制代理权限，确保其只能访问指定文件和工具。产品设计者需关注权限控制与多租户架构，以保障安全性和协作效率。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "The designer you can’t afford to cut —— AI设计系统误判通知，设计师压力大",
+   "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 4.034,
+   "summary_zh": "斯坦福课程测试AI设计系统审核工具，发现其误判白底白字和正常通知切换为无效。设计师需兼顾用户流失分析与快速修复，压力大。产品设计者应重视工具准确性，避免误删关键功能。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "桑德斯宣布AI构成国家紧急状态，呼吁立法暂停研发",
+   "url": "https://www.bestblogs.dev/status/2128239493958476277?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 5.032,
+   "summary_zh": "美国参议员伯尼·桑德斯宣布AI构成国家紧急状态，要求暂停先进AI研发并禁止超级智能，引用民调、选举结果及多国安全事件支持立法呼吁。对产品设计者意味着AI监管趋严，需提前评估技术风险与合规要求。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Gemini任务代办功能免费扩展至184个国家和地区",
+   "url": "https://x.com/joshwoodward/status/2128229982975689048",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 2.038,
+   "summary_zh": "Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "The demand for frontier intelligence —— 企业对前沿推理模型需求激增，技术岗位使用增长3.5倍",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI",
+   "cat": "AI新闻",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 4.021,
+   "summary_zh": "企业用户对前沿推理模型的请求量较七个月前增长三倍，技术部门使用频率更高。GPT-5.5至GPT-6发布后，技术岗位请求量增长3.5倍，基准性能提升与模型使用增长呈0.34相关性。",
+   "source_count": 1,
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "云计算的客户，正在从人变成Agent",
+   "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 1.045,
+   "summary_zh": "亚马逊云科技在re:Invent 2026推出多项新技术，包括Trainium3SR、Graviton5和Nitro V7，以支持Agent的高效运行。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "CMU发布Safety Nudges浏览器扩展，在聊天机器人对话中实时提示安全风险",
+   "url": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 6.028,
+   "summary_zh": "CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "挑拨离间法提升AI工作质量：模型间互相批评",
+   "url": "https://www.bestblogs.dev/status/2128197254850728413?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 4.034,
+   "summary_zh": "研究提出让不同AI模型互相批评并举证，由Gemini裁判，提升输出质量。此方法借鉴人类职场管理经验，促进认知多样性与辩证思考，适用于需多角度验证的产品设计场景。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "零基础用户如何借助AI编程应用落地产品-百度开发者中心",
+   "url": "https://www.bestblogs.dev/article/8d2922a7f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 7.026,
+   "summary_zh": "文章介绍零基础用户如何借助AI编程应用构建产品，提出两种方法：使用模板容器+功能描述生成展示型应用，或通过产品功能和使用步骤驱动交互型应用。并提供提示词框架与工程化建议，帮助降低开发门槛。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "PICO Space Pro正式发布，分体式架构赋能全新空间智能体验",
+   "url": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+   "source": "雷峰网",
+   "cat": "AI新闻",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 8.02,
+   "summary_zh": "PICO发布分体式MR设备Space Pro，重量264克，采用双芯架构分离计算单元，提升佩戴舒适度与算力。对产品设计者而言，分体式架构为MR设备轻量化与性能优化提供新思路。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "Vercel MCP can now run AI Gateway models —— Vercel MCP 支持运行 AI Gateway 模型",
+   "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+   "source": "Vercel",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 7.029,
+   "summary_zh": "Vercel MCP 现支持直接运行 AI Gateway 模型，新增四个工具用于生成文本、图像、决策等。开发者可直接在代理中调用 AI 模型，提升应用智能化水平。",
+   "source_count": 1,
+   "sources": [
+    "Vercel"
+   ]
+  },
+  {
+   "title": "VideoAgent：AI视频剪辑智能体",
+   "url": "https://www.bestblogs.dev/status/2128183665872027772?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 6.034,
+   "summary_zh": "VideoAgent 是一个开源项目，让 AI 能像剪辑师一样理解视频、规划任务并调用工具进行剪辑、总结和二次创作。对产品设计者而言，它提供了自动化视频处理能力，可用于内容创作、视频编辑工具开发等领域。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Personal Agent的哲学困境：数据 versus 理解",
+   "url": "https://www.bestblogs.dev/status/2128173148885663824?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 2.043,
+   "summary_zh": "文章探讨 Personal Agent 应以数据还是理解为核心。作者认为数据与理解缺一不可，但更期待能长期理解用户习惯、目标的 Agent，而非单纯数据收集工具。理想 Agent 应代理管理事务，不替用户思考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate —— 介绍Gemini 4 Live和Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 80,
+   "rank": 2.041,
+   "summary_zh": "Google推出Gemini 4 Live和Gemini 4 Live Translate，前者首次音频响应时间缩短3倍，支持自定义语音和实时视觉反馈；后者翻译启动时间减半，覆盖70种语言，准确率提升…",
+   "source_count": 2,
+   "sources": [
+    "Google The Keyword",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "阿里云刘伟光：AI Coding在企业中的价值远未释放，还需放大器去扩大空间",
+   "url": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 2.037,
+   "summary_zh": "阿里云刘伟光指出，AI Coding 价值尚未完全释放，需通过模型、工程化、Agent Infra 和企业转型路径协同提升。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Claude Code技能技巧：用!`gh pr diff`让技能加载时先跑shell命令",
+   "url": "https://x.com/adocomplete/status/2128161673454489903",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 5.036,
+   "summary_zh": "Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "影视飓风给大模型出了一道调色题，11个顶尖模型集体翻车",
+   "url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 5.029,
+   "summary_zh": "影视飓风推出MediaStormBench，测试大模型识别Log曲线能力，11款模型最高正确率仅20%。大模型依赖场景联想而非像素分析，即使提供技术手册也难以提升准确率，显示其在专业视觉定量分析上仍有不足。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Courtesy —— Adobe Firefly AI助手新增多步骤任务功能",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/qwzfdibbc7s0l84n724u73eh7p8o8r670yg0tbzm.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 5.026,
+   "summary_zh": "Adobe Firefly AI助手（测试版）新增多步骤任务功能，可整合Premiere、Illustrator等工具，用户可自行调整创作方向。同时预览本地MCP集成，便于创意专业人士控制第三方代理。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "Inside the design of Spotify’s most ambitious Wrapped to date —— Spotify 2026 年 Wrapped 升级为 App 互动体验",
+   "url": "https://www.fastcompany.com/91650768/spotify-wrapped-2026-inside-the-design?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 6.034,
+   "summary_zh": "Spotify 2026 年 Wrapped 从邮件升级为 App 内互动体验，整合全年数据生成个性化内容，并引入明星代言。设计团队耗时一年，将用户行为转化为游戏和视觉元素，覆盖用户规模远超超级碗观众。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Anthropic详解Claude Code如何利用AI实现代码评审自动化",
+   "url": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 7.026,
+   "summary_zh": "Anthropic 的 Claude Code 团队通过多层自动化验证、AI 辅助评审和风险分级人工审批，使 Pull Request 合并量增长一倍，需撤销的变更下降 40%。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "‘It’s not enough to solve a problem’: Designer Liliana Becerra on the changing role of design —— 设计师Liliana Becerra：设计需超越解决问题，创造有意义体验",
+   "url": "https://www.fastcompany.com/91650606/designer-liliana-becerra-on-the-changing-role-of-design?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 3.031,
+   "summary_zh": "Liliana Becerra强调设计需超越解决问题，转向创造有意义的体验。她关注健康、科技等领域，通过多感官设计传递文化价值，为设计师提供策略方向。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "AI Native落地的天坑地缝：不是模型不够强，是组织装不下概率",
+   "url": "https://www.infoq.cn/article/aL0OyeDH84VB9Ygw8RvJ?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 75,
+   "rank": 5.024,
+   "summary_zh": "AI落地需重排流程而非叠加，否则难改交付周期。企业常错在选题降本而非增效，且省下时间无人承接。麦肯锡数据显示，仅6%组织能明确AI对EBIT的影响。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "走出IDE窗口，JetBrains把代码智能交给Agent",
+   "url": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 5.028,
+   "summary_zh": "JetBrains 推出 JetBrains Air，整合 Agent 能力，将代码智能从 IDE 扩展到更广泛的开发流程。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "以前修图靠手艺，现在还能靠小艺？",
+   "url": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 2.033,
+   "summary_zh": "华为手机推出AI摄影助手小艺，支持AI姿势推荐、一键消除杂物、提亮人像、扩展画幅及Vlog智能剪辑。AI技术降低摄影门槛，使用户更易创作高质量影像内容。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "从AI研发管线到云端Agent平台：网易互娱Agent Infra的建设与演进｜AICon北京",
+   "url": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 70,
+   "rank": 6.027,
+   "summary_zh": "网易互娱在AICon北京分享Agent Infra建设，通过Cloud Agent、OpenSandbox和Agent Service Gateway实现Agent云端交付与治理。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "这个299美元的「钥匙扣」，可能是明年最有趣的AI硬件 | AI器物志",
+   "url": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 3.033,
+   "summary_zh": "Meta 推出 Muse Charm，售价 299 美元，是钥匙扣大小的 AI 助理设备，支持语音指令完成订餐、日程管理等任务。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "ACM MM 2026最佳论文DesignAsCode：重新定义AI海报设计 | GAIR Paper 153",
+   "url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 7.035,
+   "summary_zh": "ACM MM 2026最佳论文DesignAsCode提出用HTML/CSS生成可编辑AI海报，实现结构与视觉效果兼顾。设计师可直接修改代码调整布局、文字和素材，提升设计效率与灵活性。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "百度开源0.5B参数的小模型，能把任何图片重画成可编辑的SVG矢量图",
+   "url": "https://www.oschina.net/news/504000",
+   "source": "开源中国",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 6.027,
+   "summary_zh": "百度开源 Unlimited SVG 模型，可将图片重绘为可编辑 SVG 矢量图。模型通过模拟画师临摹方式生成结构化代码，不同于传统沿像素轮廓描点的矢量化技术，适用于需要矢量编辑的场景。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "Cappy Agent正式发布：让企业数据分析更简单、更智能",
+   "url": "https://www.oschina.net/news/503998",
+   "source": "开源中国",
+   "cat": "AI工具",
+   "date": "2026-12-02",
+   "score": 85,
+   "rank": 5.036,
+   "summary_zh": "飞轮科技发布数据分析Agent Cappy，支持自然语言处理和多入口访问，准确率达90%以上。该工具可统一部署，适用于Apache Doris和SelectDB数仓，提升数据分析效率。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "X观点｜Box 第三季度营收达3.33亿美元，AI代理将处理企业大量非结构化数据，提…",
+   "url": "https://x.com/levie/status/2127974157589860732",
+   "source": "X · @levie",
+   "cat": "AI新闻",
+   "date": "2026-12-02",
+   "score": 70,
+   "summary_zh": "Box 第三季度营收达3.33亿美元，AI代理将处理企业大量非结构化数据，提升决策与自动化效率。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 130,
+   "rank": 5.032
+  },
+  {
+   "title": "X观点｜软件作为思想载体，其功能易被替代，但核心理念持续影响用户行为与认知",
+   "url": "https://x.com/ryolu_/status/2127942629627404612",
+   "source": "X · @ryolu_",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 85,
+   "summary_zh": "软件作为思想载体，其功能易被替代，但核心理念持续影响用户行为与认知。设计应关注理念传承与创新，而非单纯版本迭代。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 395,
+   "rank": 5.032
+  },
+  {
+   "title": "X观点｜Garry Tan 提出‘Little Tech’概念，强调公平获取前沿模型…",
+   "url": "https://x.com/garrytan/status/2127922763222622336",
+   "source": "X · @garrytan",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-02",
+   "score": 70,
+   "summary_zh": "Garry Tan 提出‘Little Tech’概念，强调公平获取前沿模型、应用商店、广告网络等资源对创新和初创企业的重要性，认为这是维持技术生态健康的关键。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 81,
+   "rank": 5.032
+  }
+ ]
+}
