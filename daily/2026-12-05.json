@@ -1,0 +1,247 @@
+{
+ "day": "2026-12-05",
+ "generated_at": "2026-12-05 07:17",
+ "scanned": 267,
+ "count": 17,
+ "digest": "网易有道上线了互动式讲题 Agent『欧拉讲题』，把搜题改成了分步讲解加追问。\nComfy Agent 正式上线 ComfyUI Desktop 本地版，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建。即梦AI上线全新桌面客户端，支持多工具联动与批量生成，降低创作门槛。专业视频创作者可一键导入素材，本地保存不受云端影响，提升工作效率。\nClaude Code 的“不再询问”功能会将用户密钥存储在本地文件中，导致 1122 个密钥暴露。该文件未被正确加入 .gitignore，可能被提交到仓库，引发安全风险。亚马逊要求AI儿童玩具通过预审批，需满足隐私保护、内容过滤及家长控制功能。新规适用于14岁以下儿童使用的生成式AI玩具，商家须提供合规证明。",
+ "items": [
+  {
+   "title": "Bloom产品设计模板下载-光自然流体图片素材-产品设计案例分析-大作大库",
+   "url": "https://www.bestblogs.dev/article/397862264e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-04",
+   "score": 72,
+   "rank": 6.019,
+   "summary_zh": "大作大库提供 Bloom 产品设计案例图下载，含多张原图（如 600x656）及设计细节描述。设计简洁现代，适合设计师参考使用。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "第五章：产品管理(1~2) – 产品管理介绍和需求管理方法",
+   "url": "https://www.bestblogs.dev/article/601fe711aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 75,
+   "rank": 4.023,
+   "summary_zh": "文章系统介绍了产品管理的定义与产品经理职责，强调需打破部门壁垒，统筹产品全生命周期。需求管理需梳理多源需求，分类管理并控制发散性欲望，以聚焦核心资源，避免盲目变更。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "To write better, break the rules —— AI写作兴起，内容设计需打破传统规则",
+   "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 70,
+   "rank": 3.028,
+   "summary_zh": "2017年，内容设计师遵循清晰、简洁、正确（CCC）的写作原则，但AI写作兴起后，这些规则不再适用。如今，写作需更灵活，强调实用性和用户需求，而非僵化遵循传统准则。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "高效获取AI前沿信息的七大渠道推荐",
+   "url": "https://www.bestblogs.dev/status/2128954243055010056?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 75,
+   "rank": 1.027,
+   "summary_zh": "推荐7个获取AI前沿信息的渠道，涵盖社区、论文、评估平台等，建议早上快速浏览核心渠道，减少重复检索，提高信息获取效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "品牌视觉设计案例赏析：利兹艺术地图，点燃城市艺术之光",
+   "url": "https://www.bestblogs.dev/article/07f54b8476?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 85,
+   "rank": 2.024,
+   "summary_zh": "利兹艺术地图由索尔工作室设计，采用荧光粉与深灰色印刷，覆盖40个艺术场地，提升城市文化曝光。地图兼具导航与传播功能，强化品牌影响力，为设计师提供整合资源与创新视觉表达的参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "大语言模型",
+   "url": "https://www.bestblogs.dev/article/767de47dc6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 70,
+   "rank": 5.02,
+   "summary_zh": "文章介绍了大语言模型（LLM）的定义、常见产品如ChatGPT、Claude，以及推理原理、结构组成和工程实践，包括Prompt设计、RAG技术、函数调用和多Agent协作。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "UX Research Cheat Sheet —— 用户体验研究方法与产品开发四阶段对应指南",
+   "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 85,
+   "rank": 5.025,
+   "summary_zh": "文章将用户体验研究方法与产品开发四个阶段（发现、探索、测试、倾听）对应，帮助设计师选择合适方法。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "Design Systems 101 —— 设计系统基础：统一设计的共享组件与标准",
+   "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 90,
+   "rank": 5.02,
+   "summary_zh": "设计系统是组织为统一设计而建立的共享组件和标准集合，包含样式、组件和文档。它能提升效率、保持视觉一致性，并为AI工具提供稳定参考，适合需要跨团队协作和规模化设计的产品团队使用。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版 —— Comfy Agent 正式上线 ComfyUI Desktop 本地版",
+   "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-04",
+   "score": 85,
+   "rank": 6.023,
+   "summary_zh": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Courtesy —— Wispr Flow：口述思考转结构化文本，提升提示质量",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/6a7p5v9daq2jd2gz4qmqw3k100c6w69y5um61eaa.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-04",
+   "score": 85,
+   "rank": 4.024,
+   "summary_zh": "Wispr Flow 将口头思考转化为结构化文本，可直接粘贴至 ChatGPT/Claude。用户可口述完整背景、限制条件和边界情况，Flow 自动清理冗余内容、添加标点并格式化，提升提示质量。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "The people who hold design systems together —— 设计系统从业者：跨部门协作与职业发展挑战",
+   "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 75,
+   "rank": 1.03,
+   "summary_zh": "设计系统从业者常跨部门协作，但职业发展路径不明确。组织结构变化和AI影响使设计系统团队难以展示影响力，需高管支持和跨团队协作。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Claude Code被曝其“不再询问”功能会泄露密钥",
+   "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-04",
+   "score": 70,
+   "rank": 5.026,
+   "summary_zh": "Claude Code 的“不再询问”功能会将用户密钥存储在本地文件中，导致 1122 个密钥暴露。该文件未被正确加入 .gitignore，可能被提交到仓库，引发安全风险。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI Coding狂飙，离企业生产力还有多远？",
+   "url": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 75,
+   "rank": 2.025,
+   "summary_zh": "阿里云刘伟光指出，AI Coding虽能突破人力限制，但尚未全面渗透企业场景。关键问题在于如何让AI生成的代码在企业中落地，以及现有研发体系如何适配AI发展。模型能力只是起点，实际应用仍需解决系统性难题。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "re:Invent 2026世界开发者说 EP 03 | 海外技术专家看中国AI：他们关注什么，又有哪些疑问？",
+   "url": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-04",
+   "score": 70,
+   "rank": 2.025,
+   "summary_zh": "海外技术专家关注中国AI在医疗、教育等领域的应用，对数据安全和伦理问题提出疑问。对产品设计者意味着需更重视跨文化沟通与合规性设计，以满足国际市场需求。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "亚马逊限制销售AI玩具",
+   "url": "https://www.solidot.org/story?sid=86077",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-04",
+   "score": 70,
+   "rank": 0.027,
+   "summary_zh": "亚马逊要求AI儿童玩具通过预审批，需满足隐私保护、内容过滤及家长控制功能。新规适用于14岁以下儿童使用的生成式AI玩具，商家须提供合规证明。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "即梦上线全新桌面客户端，提供一站式AI创作体验",
+   "url": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-04",
+   "score": 85,
+   "rank": 5.026,
+   "summary_zh": "即梦AI上线全新桌面客户端，支持多工具联动与批量生成，降低创作门槛。专业视频创作者可一键导入素材，本地保存不受云端影响，提升工作效率。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "X观点｜Grok Bot 1.0 能在 Slack 中自动沟通、生成 PR，团队协作…",
+   "url": "https://x.com/swyx/status/2128724609763877013",
+   "source": "X · @swyx",
+   "cat": "AI新闻",
+   "date": "2026-12-04",
+   "score": 85,
+   "summary_zh": "Grok Bot 1.0 能在 Slack 中自动沟通、生成 PR，团队协作效率提升。1.0 版本处理了 11,000 个 PR，其中仅 20% 是新功能，多数为优化和修复。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 123,
+   "rank": 4.024
+  }
+ ]
+}

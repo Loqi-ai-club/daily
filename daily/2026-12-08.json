@@ -1,0 +1,346 @@
+{
+ "day": "2026-12-08",
+ "generated_at": "2026-12-08 07:19",
+ "scanned": 236,
+ "count": 24,
+ "digest": "网易有道上线了互动式讲题 Agent『欧拉讲题』，把搜题改成了分步讲解加追问。与此同时，即梦平台新增阿里 HappyWan 视频模型，支持视频生成，为内容创作者提供更高效的工具链。这两项更新都指向 AI 在教育和创意领域的深入渗透，产品设计者可以关注如何通过 AI 优化用户任务流程，从被动获取答案转向主动引导学习与创作。\nGitHub 推出 Copilot Fusion，以三分之一成本位列编码代理榜首，强调智能决策机制对开发流程的优化。微软则在 Microsoft Foundry 中新增 AI 优化器，能根据运行数据提出修改建议，开发者审批后上线，节省 65% 成本。这两项技术都在尝试将 AI 从辅助工具升级为协作伙伴，设计者可从中思考如何构建更灵活、更可控的 AI 协作界面。",
+ "items": [
+  {
+   "title": "阿里云刘伟光：AI Coding 才是企业转型的分水岭，2027 年 智能体 收入有望比肩 MaaS-快讯-资讯-头部财经",
+   "url": "https://www.bestblogs.dev/article/c9d52ecfc7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 5.025,
+   "summary_zh": "阿里云刘伟光指出，AI Coding 是企业转型关键，2027 年 Agent 收入将与 MaaS 持平。他强调需从个人提效转向团队产出，Agent Infra 将成为云服务新标准。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 让软件开发更便宜，竞争反而更激烈",
+   "url": "https://www.bestblogs.dev/status/2130030586635186368?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 6.034,
+   "summary_zh": "AI 编程成本下降 99%，但行业竞争加剧，用户选择增多。对产品设计者而言，软件本身不再稀缺，用户注意力和真实需求成为关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 时代设计模式的过时与有害性分析",
+   "url": "https://www.bestblogs.dev/status/2130007159190467037?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 4.036,
+   "summary_zh": "AI 时代设计模式可能成为负担，过度抽象降低反馈效率。应关注系统架构与自动化测试，而非模式套用。AI 可直接理解场景并编写代码，重构成本下降使传统模式优势失效。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 重塑编程学习路径：项目驱动反向深化",
+   "url": "https://www.bestblogs.dev/status/2130000134994055476?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 75,
+   "rank": 2.032,
+   "summary_zh": "AI 可先完成项目再反向学习原理，打破传统编程学习顺序。但工程师仍需理解代码执行机制，以识别安全漏洞，确保代码正确性成为核心能力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Pomelli can now turn your photos and video clips into short promo videos. —— Google 实验性工具 Pomelli 可生成宣传短片",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 3.027,
+   "summary_zh": "Google 实验性工具 Pomelli 新增功能，可将照片和视频片段生成宣传短片，支持创建品牌风格视频、剪辑手机素材生成精彩片段、静态图片动画化。适合商家用于社交媒体推广，目前仅限英文用户免费试用。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+   "url": "https://x.com/adocomplete/status/2129993310014222790",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 3.039,
+   "summary_zh": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "大语言模型与世界模型的本质区别：描述与预测",
+   "url": "https://www.bestblogs.dev/status/2129985036149461310?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 2.027,
+   "summary_zh": "大语言模型描述世界，世界模型预测动作后果。两者结合对机器人、自动驾驶等应用至关重要，推动AI研究超越聊天机器人，拓展至控制型任务。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "重磅！HappyWan 全新发布：45 秒直出，一次成片",
+   "url": "https://www.bestblogs.dev/article/7649a0df5a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 1.04,
+   "summary_zh": "阿里巴巴发布视频生成模型 HappyWan，支持 45 秒一次成片、70 个全模态参考输入，提升 AI 视频创作效率与表现力。适用于品牌广告、社交媒体等场景，可精准还原画面细节与多语言适配。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "The Secrets to Getting Your Company to Adopt AI —— 推动公司采纳AI的策略与经验分享",
+   "url": "https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 6.024,
+   "summary_zh": "文章探讨如何推动公司采纳AI，强调早期采用者的作用，如建立自动化、编写提示词并成为同事的咨询对象。通过案例分享，提供组织内部推广AI的策略和经验，帮助团队有效应用AI技术。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost —— Copilot Fusion：在代码生成器中排名第一，成本仅为三分之一",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "source": "GitHub Blog",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 80,
+   "rank": 7.033,
+   "summary_zh": "GitHub 推出 Copilot Fusion，以三分之一成本位列编码代理榜首。该工具能自动选择模型、工作流和推理方式，提升编码效率。产品设计者可关注其智能决策机制对开发流程的优化作用。",
+   "source_count": 2,
+   "sources": [
+    "GitHub Blog",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "即梦居然上线了阿里的 HappyWan 视频模型",
+   "url": "https://www.bestblogs.dev/status/2129976238332875052?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 6.025,
+   "summary_zh": "即梦平台新增阿里 HappyWan 视频模型，支持视频生成。对产品设计者而言，可借助该模型提升视频内容创作效率与质量。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 签名助手：在线签署合同+智能填充",
+   "url": "https://www.bestblogs.dev/status/2129973749781000557?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 75,
+   "rank": 5.032,
+   "summary_zh": "AI 签名工具支持在线上传合同、手机签名，并集成 AI 填充功能，提升签署效率。对产品设计者而言，可参考其智能填充与移动端操作设计，优化用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "阿里巴巴正式发布新模型 HappyWan",
+   "url": "https://www.bestblogs.dev/status/2129971517476012520?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 1.042,
+   "summary_zh": "阿里巴巴发布新视频模型 HappyWan，支持 45 秒视频生成，整合多模型能力。联合 Renoise AI 工具，开发者可直接体验，推动模型从科研向应用转化，展现国产 AI 视频模型的创新力与落地速度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "YC 最新批次 AI Agent 企业占三分之一专注电脑操作与训练验收",
+   "url": "https://www.bestblogs.dev/status/2129971315704799502?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 1.034,
+   "summary_zh": "YC 第 239 批次中 78 家 AI Agent 企业专注为计算机操作和训练验收提供服务，占三分之一。这类企业为已上岗的 AI 配齐操作工具，形成完整的供应链生态，主要服务于模型训练与验收环节。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "微软开源 Sico-GUI：基于 Qwen 微调的手机自动化 AI 模型",
+   "url": "https://www.bestblogs.dev/status/2129971130723414252?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 83,
+   "rank": 6.033,
+   "summary_zh": "微软开源基于 Qwen3.5 微调的 Sico-GUI 模型，包含 0.8B 至 9B 四个尺寸，通过七轮自适应循环训练，显著提升 AI 通过截图操作 Android 手机的成功率，适用于自动化任务场景。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Personal Agent 的下一站是人身上：认知共生体需要怎样的系统架构",
+   "url": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 2.039,
+   "summary_zh": "Personal Agent 正从云端走向身边，成为全天候、跨设备的“认知共生体”。系统需统一调度多设备、管理语境与权限，确保低功耗、低时延和可回滚。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线",
+   "url": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 6.032,
+   "summary_zh": "微软在Microsoft Foundry中新增AI优化器，能根据运行追踪和评估数据提出修改建议，开发者审批后上线。优化器可节省65%成本，支持多模型选择，海湾航空已应用。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Courtesy —— Adobe Firefly AI Assistant新增多步骤任务功能",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/n3qujgodslm3a4ly5ebhmybsz40fyski0rnsode4.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 6.026,
+   "summary_zh": "Adobe Firefly AI Assistant（测试版）新增多步骤任务功能，可整合Premiere、Illustrator等工具，用户可自行调整创作方向。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "The AI bookcase that will make you want to have a lot more books —— 智能书架Oracle Shelf：AI记录书籍，提升阅读体验",
+   "url": "https://www.fastcompany.com/91652710/the-ai-bookcase-that-will-make-you-want-to-have-a-lot-more-books?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 3.035,
+   "summary_zh": "阿姆斯特丹设计工作室Modem推出智能书架Oracle Shelf，内置摄像头和AI，可记录书籍并回答关于书籍的问题。对产品设计者而言，展示了AI与家居设备结合的新方向，提升用户体验。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "This AI-proof font scrambles words into gibberish —— 设计师推出字体Sans AI，打乱字母防止AI识别",
+   "url": "https://www.fastcompany.com/91652281/this-ai-proof-font-scrambles-words-into-gibberish?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 70,
+   "rank": 5.031,
+   "summary_zh": "设计师推出字体Sans AI，通过打乱字母顺序使AI无法识别。该字体基于IBM打字机风格，用于防止爬虫抓取文本，适合需要保护内容的网页设计。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+   "url": "https://www.qbitai.com/2026/12/515849.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 4.038,
+   "summary_zh": "纸鸢AI志愿填报助理通过持续对话完成兴趣探索、院校筛选、志愿表制作与审核，生成Excel志愿表和PDF审核报告，覆盖29省招录数据，20万用户验证。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+   "url": "https://www.oschina.net/news/504114",
+   "source": "开源中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 85,
+   "rank": 5.026,
+   "summary_zh": "微软开源 Freehand，一个简化 agent 运行框架，仅提供 bash 和环境说明，让模型自主决策。对产品设计者而言，这种极简框架可能启发更灵活的 AI 交互方式，减少预设规则干扰模型表现。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+   "url": "https://www.qbitai.com/2026/12/515753.html",
+   "source": "量子位",
+   "cat": "AI新闻",
+   "date": "2026-12-07",
+   "score": 80,
+   "rank": 3.026,
+   "summary_zh": "中国电信发布285B大模型Xing4.1-Preview，参数量2850亿，支持长程Agent任务和代码生成。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "X观点｜企业需重构流程以充分利用AI，但多数仍停留在工具层面",
+   "url": "https://x.com/levie/status/2129770794431746428",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-07",
+   "score": 85,
+   "summary_zh": "企业需重构流程以充分利用AI，但多数仍停留在工具层面。AI进步迅速，需持续调整实施策略。FDE和能协助企业转型的公司有大量机会。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 723,
+   "rank": 4.038
+  }
+ ]
+}

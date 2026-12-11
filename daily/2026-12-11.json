@@ -1,0 +1,443 @@
+{
+ "day": "2026-12-11",
+ "generated_at": "2026-12-11 07:21",
+ "scanned": 293,
+ "count": 31,
+ "digest": "今天的设计与AI融合领域，出现了多个提升效率与协作的实践。淘天通过业务组件识别、真机 Visual Diff 和 VDOM Diff 等技术，将 UI 代码高可用占比从 22% 提升至 79.2%，CV 分从 92 提升至 98，展示了企业级 UI 交付的优化路径。与此同时，Vercel 发布了开源 UI SDK，统一 React、Vue、Svelte 等框架的行为逻辑，为跨平台设计与开发提供更一致的体验基础。这两项进展都指向一个趋势：设计与开发的边界正在被技术工具逐步模糊，协作效率成为关键目标。",
+ "items": [
+  {
+   "title": "什么样才算是一款优秀的产品管理系统？ - 知乎",
+   "url": "https://www.bestblogs.dev/article/c82f25015b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 6.035,
+   "summary_zh": "文章分析了10款主流产品管理系统，包括PingCode、Jira等，从需求管理、协作效率等维度评估其功能与适用场景，帮助企业根据团队规模选择合适工具。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "简述电子产品设计流程，从理论到实践！",
+   "url": "https://www.bestblogs.dev/article/5268991610?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 6.033,
+   "summary_zh": "电子产品设计流程分为概念开发、需求分析、原型开发、测试反馈和最终设计生产五个阶段，每个阶段有明确目标和关键活动。Pixso 作为协作工具，支持云端实时协作、插件生态和 AI 设计助手，提升设计效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "产品管理与产品设计 - 知乎",
+   "url": "https://www.bestblogs.dev/article/22d0054002?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 4.025,
+   "summary_zh": "产品管理需兼顾用户体验、商业模式和营销，产品设计则需在用户目标与业务目标间平衡。两者职责不同，设计师常缺乏商业与营销技能，产品经理也常忽视用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "产品管理流程小结 - 知乎",
+   "url": "https://www.bestblogs.dev/article/2b1af49c69?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 70,
+   "rank": 2.031,
+   "summary_zh": "文章总结产品管理六大流程步骤，强调需与公司战略对齐。当前多数公司缺乏系统流程，导致资源浪费与目标偏离。建议通过跨部门协作和资源协调，实现产品流程规范化。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "打造好产品产品经理实践指南简介最新章节全集，在线阅读_科幻小说",
+   "url": "https://www.bestblogs.dev/article/accdd8e26e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 1.033,
+   "summary_zh": "《打造好产品：产品经理实践指南》分五章系统讲解产品设计方法论，涵盖产品观、设计流程、市场分析等内容，适合新手产品经理自学或团队培训使用。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "批判 Notebook 漫画功能局限，指出 Gemini Notebook 进步停滞",
+   "url": "https://www.bestblogs.dev/status/2131134682330722336?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 70,
+   "rank": 0.035,
+   "summary_zh": "Notebook 漫画功能无法自定义脚本或编辑，重做效率低；Gemini Notebook 功能更新停滞，落后于 OpenAI 和 Anthropic。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售 —— Google 联合 Samsung 等推出 Gemini 智能眼镜今日开售",
+   "url": "https://x.com/Google/status/2131128559779614918",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 4.03,
+   "summary_zh": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Everybody is a sh*t designer: why design is being overlooked —— 设计师常忽略文件整理，增加工程师沟通成本",
+   "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 4.036,
+   "summary_zh": "设计师在交付压力下常忽略文件整理，导致工程师需自行猜测细节。这种问题长期存在，即使优秀设计师也可能偶尔出现。设计需更注重整体协调与系统性思考，以减少沟通成本，提升协作效率。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "I’ve seen this movie before: what past technology waves tell us about AI —— 从历史看AI：技术浪潮的四个阶段与产品设计启示",
+   "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 4.022,
+   "summary_zh": "文章分析了过去技术浪潮的四个阶段：新颖性、过度承诺、淘汰整合、基础设施建设，指出AI发展可能遵循类似路径。对产品设计者而言，需警惕技术泡沫，关注实际应用场景和用户需求，避免盲目跟风。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Design, meet the lawyers —— 欧盟拟推《数字公平法案》，限制企业设计误导性界面",
+   "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 6.035,
+   "summary_zh": "欧盟拟推《数字公平法案》，限制企业设计误导性界面。设计师需承担法律交付物，DesignOps需转向RegOps。设计重心从像素转向意义，法律与设计融合趋势加强。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-10",
+   "score": 80,
+   "rank": 4.036,
+   "summary_zh": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "一行指令讓 AI 照著網站重做一個！Craft Anything 接本機大語言模型 Qwen 實測 | HKT 線上教室",
+   "url": "https://www.bestblogs.dev/video/8d736ef9b6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 6.032,
+   "summary_zh": "用本地 Qwen 接入 Craft Anything，演示重建网站、开发贪食蛇游戏和修改页面，耗时约 10 分钟。工具能自动生成界面并截图对比，但需人工检查功能，本地推理节省费用但输入 token 消耗大。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Yueli AI | 写作、研究与办公智能应用",
+   "url": "https://www.bestblogs.dev/article/9b6c73341a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 6.022,
+   "summary_zh": "Yueli AI 是一个聚合优秀 AI 应用的智能工作台，涵盖商业分析、内容创作等六大场景，提供免费浏览和个性化推荐。用户可通过 iOS、浏览器扩展等多渠道使用，适合需要高效办公和创作的设计师参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Vidnoz AI 官网 - AI 视频生成平台，主打 AI 数字人视频生成 - 花小鹿",
+   "url": "https://www.bestblogs.dev/article/7049238a10?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "Vidnoz AI 是一款在线 AI 视频生成平台，支持文本转视频、多语种配音、1500+数字人及2800+模板，适用于电商、培训等场景。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Get more done in Chrome with 3 updates to skills —— Chrome 推出三项技能更新，支持 Gemini 创建技能",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 0.035,
+   "summary_zh": "Chrome 推出三项技能更新，用户可通过 Gemini 在 Chrome 中创建技能，检查文档是否符合品牌指南。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "多 Session 优于多角色 Bot 设计",
+   "url": "https://www.bestblogs.dev/status/2131085221206561112?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 82,
+   "rank": 3.035,
+   "summary_zh": "作者主张AI Agent应采用多Session架构，而非多角色Bot设计。统一模型+Skills+Session方式可降低跨Bot沟通成本，提升效率，实现操作系统级Agent设计。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Hand off more to-dos with new connected apps in Gemini. —— Gemini 新增 70 多款连接应用，支持单一界面委派任务",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 70,
+   "rank": 5.04,
+   "summary_zh": "Gemini 新增 70 多款连接应用，支持在单一界面委派任务，如管理日程、查看房产信息、比对药价等。设计师可借此优化用户流程，减少跨应用切换，提升任务处理效率。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Search Live adds new visual responses for your voice conversations. —— Google Search Live新增视觉响应功能",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 70,
+   "rank": 3.027,
+   "summary_zh": "Google Search Live新增视觉响应功能，通过Gemini 4 Live模型，在语音对话时实时显示关键信息和链接。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 8.022,
+   "summary_zh": "淘天通过业务组件识别、真机 Visual Diff 和 VDOM Diff 等技术，将 UI 代码高可用占比从 22% 提升至 79.2%，CV 分从 92 提升至 98。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Courtesy —— AI员工Viktor新增Jobs功能，可设定任务目标与限制条件",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/p39f0j1pehgcvixh558krtpapsgraqfd4awocx2e.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 90,
+   "rank": 7.036,
+   "summary_zh": "AI员工Viktor新增Jobs功能，用户可一次性设定任务目标与限制条件，如‘12月31日前完成所有11月发票支付’，Viktor将自动识别欠款方、起草提醒并提交审批，持续跟进直至完成。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames —— Google 智能眼镜上线：10 种方式体验语音助手与实时翻译",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 5.035,
+   "summary_zh": "Google 推出智能眼镜，可在 Gentle Monster 和 Warby Parker 购买，支持语音助手、实时翻译、导航、拍照等功能。设计师可参考其整合 AI 与硬件的方式，提升产品交互体验。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+   "url": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "Vercel 发布开源 UI SDK，提供跨框架复用的 UI 行为，如键盘导航、弹出界面等，支持 React、Vue、Svelte 等。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+   "url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 6.04,
+   "summary_zh": "谷歌全面开放企业级智能体Gemini Agent，支持调用OpenAI和Claude模型，嵌入办公软件并跨系统协作。对企业设计者而言，这提供了更灵活的AI集成方案，同时强化了谷歌云在数据与流程控制上的主导地位。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "‘Good enough’ design is free now. Great design is worth more than ever —— AI工具让基础设计变简单，高质量设计价值更高",
+   "url": "https://www.fastcompany.com/91655227/good-enough-design-is-free-now-great-design-is-worth-more-than-ever?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 3.032,
+   "summary_zh": "AI生成设计工具普及，使基础设计变得容易，但高质量设计仍需专业能力。设计师需提升创意与策略价值，以应对工具带来的竞争压力。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Nothing’s new AI device is so pretty. If only we actually needed it",
+   "url": "https://www.fastcompany.com/91655197/nothings-new-ai-device-is-so-pretty-if-only-we-actually-needed-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-10",
+   "score": 70,
+   "rank": 2.031,
+   "summary_zh": "Nothing 推出 Ear (note) 耳机，充电盒可作语音记录器和 AI 语音助手。通过 Essential 应用和订阅服务实现功能。尽管手机和耳机已有类似功能，但该设备仍试图以更美观的设计吸引用户。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+   "url": "https://www.qbitai.com/2026/12/516410.html",
+   "source": "量子位",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 3.036,
+   "summary_zh": "21位AI专家在北京讨论Agent时代趋势，涉及AI科研全流程应用、算力调用转向Agent、超算与智算融合等。AI正深入科研、工业等领域，提升效率，推动算力基础设施革新，具身智能与端侧计算成为关键方向。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-10",
+   "score": 80,
+   "rank": 1.029,
+   "summary_zh": "X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "蚂蚁数科发布Agentar零售版OS，打造零售业首个“AI智能决策大脑”",
+   "url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 5.037,
+   "summary_zh": "蚂蚁数科发布Agentar零售版OS，整合零售企业分散系统与AI工具，实现营销、供应链等环节智能协同。该系统已在茶饮、商超等行业落地，解决AI应用间数据割裂、协同成本高的问题，提升整体经营效率。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+   "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 85,
+   "rank": 3.035,
+   "summary_zh": "前苹果设计师 Alan Dye 加入 Meta，正尝试用 AI 重新设计手机交互，提出「意图操作系统」，让 AI 主动识别需求并执行任务，挑战传统以 App 为中心的交互模式。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+   "url": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 75,
+   "rank": 5.023,
+   "summary_zh": "UCB、英伟达等团队发布Real2Worlds2Real、SimScale等研究，提出让AI Agent接管机器人模型开发，自主生成数据、迭代策略。对产品设计者意味着可借助Agent提升开发效率，减少人工干预。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "X观点｜产品开发瓶颈不再是代码，而是人类注意力",
+   "url": "https://x.com/petergyang/status/2130828048664871185",
+   "source": "X · @petergyang",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-10",
+   "score": 70,
+   "summary_zh": "产品开发瓶颈不再是代码，而是人类注意力。过多关注提交大量PR和软件工厂，忽视了核心问题：产品为何存在？是否解决问题？是否提升体验？Linear新方向聚焦真正重要的问题。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 104,
+   "rank": 4.031
+  }
+ ]
+}
