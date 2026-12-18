@@ -1,0 +1,459 @@
+{
+ "day": "2026-12-09",
+ "generated_at": "2026-12-09 07:20",
+ "scanned": 291,
+ "count": 32,
+ "digest": "剪映官方插件在豆包上线一周内使用超1000万次，支持语音指令完成视频剪辑与多轨编辑，展示了自然语言交互与专业工具结合的潜力。同时，Google Analytics 推出基于 Gemini 技术的 Ask Advisor，用户可通过对话形式分析2026年数据，如查询月度收入、转化率下降原因等。这两项工具都指向一个趋势：AI 正在通过更自然的交互方式，提升内容创作和数据分析的效率。\nGoogle Photos 即将上线的 Nano Banana 3 引入图像分层、对象一键替换等功能，而 Google Search 也推出同名图像模型，支持精准编辑与指令执行，用户可直接在搜索框生成或修改图片。这两项更新共同表明，图像生成与编辑正从专业软件向主流平台迁移，设计师的创作流程将因此变得更直接、更灵活。",
+ "items": [
+  {
+   "title": "Nano Banana 3 将图层编辑和混音工具引入 Google Photos",
+   "url": "https://www.bestblogs.dev/en/status/2130408856610054484?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 5.03,
+   "summary_zh": "Google Photos 将上线 Nano Banana 3，支持图像分层、对象一键替换、参考图混合及创意灵感库。设计师可更灵活编辑照片，提升视觉表现力。",
+   "source_count": 3,
+   "sources": [
+    "BestBlogs",
+    "AIHOT",
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Gemini 推出艺术家创作视觉风格",
+   "url": "https://www.bestblogs.dev/en/status/2130408817766944946?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 5.039,
+   "summary_zh": "Gemini 推出艺术家创作风格，与独立版画家、字体设计师等合作，将个人创作手法转化为可用视觉风格。设计师可直接应用独特视觉语言生成内容，提升创作真实感与个性化表达。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "新闻编辑部如何弥合「够用」与值得信赖的答案之间的差距",
+   "url": "https://www.bestblogs.dev/en/article/fbf5b2eda8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 3.035,
+   "summary_zh": "新闻编辑部应从第一信息源转向第二站，核实AI和社交媒体提供的信息，如迈阿密-戴德县的教育议题。记者能填补AI答案与可靠信息间的空白，为本地重大议题提供准确背景，帮助用户做出更好决策。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "新闻编辑部将像规划内容一样规划工具",
+   "url": "https://www.bestblogs.dev/en/article/0a684a0f1e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 2.024,
+   "summary_zh": "新闻编辑部将工具和服务作为与常规报道并列的第三大支柱，计划每年规划，每月推出一款新工具，如投票匹配、学校查询等，提升用户参与度和媒体价值。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Canva AI 战略：模型商品化时代，分发制胜",
+   "url": "https://www.bestblogs.dev/en/status/2130398708114280534?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 4.036,
+   "summary_zh": "Canva AI 使用量三倍增长，单任务成本降95%，依托2.5亿月活用户和98%财富500强覆盖，通过AI助手Cora快速制作名片，验证其AI战略优势。模型商品化下，用户信任与分发渠道成关键竞争壁垒。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Concourse：财务团队用自然语言自建 AI 智能体",
+   "url": "https://www.bestblogs.dev/en/status/2130395253517803875?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 75,
+   "rank": 6.026,
+   "summary_zh": "Concourse.ai 推出 Concourse，让财务团队用自然语言在现有 ERP、数据仓库和银行系统上构建智能体，处理对账、催收与审批，操作在人工审批流内完成。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 会颠覆互联网的商业模式吗？对话乔·马尔凯塞",
+   "url": "https://www.bestblogs.dev/en/video/3e2d5f2ea?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 2.028,
+   "summary_zh": "乔·马尔凯塞认为，AI 智能体可能削弱依赖注意力变现的互联网模式，具体取决于谁付费及信息来源。广告可能影响智能体推荐偏向，而订阅模式更贴近用户需求。新内容需可持续收入，推理成本与线下体验将影响未来模式选择。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "用 eve 和 Vercel 搭建智能体框架：从本地运行到团队 Slack",
+   "url": "https://www.bestblogs.dev/en/video/ecccf561f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 6.029,
+   "summary_zh": "Owen Kephart 用 Slack 演示 eve 框架如何将本地工具转化为团队服务，执行高权限操作前需人工批准。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+   "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 4.028,
+   "summary_zh": "Skills 通过模块化指令提升 Agent 专业性，Strands Evals 和 Amazon Bedrock AgentCore 提供技能选择准确性、指令遵循度和技能调用检查三项评估指标，帮助识…",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+   "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 5.029,
+   "summary_zh": "Spawn 团队用 AI 重写 700 万行游戏引擎代码，性能提升 900 倍，但五次重构暴露 AI 在全局架构决策上的不足。AI 擅长局部优化，但整体设计仍需人工参与，游戏趣味性也难以由 AI 一次性生成。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Nano Banana 3 上线 fal 平台 —— fal 上线 Nano Banana 3，支持 SVG 图层与多轮编辑",
+   "url": "https://x.com/fal/status/2130367462692512030",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 3.036,
+   "summary_zh": "fal 宣布 Nano Banana 3 已上线。新模型为图像生成与编辑带来更强的创意控制，支持 SVG 可编辑图层、透明背景、多轮一致编辑、精确的颜色与字体控制以及自适应场景效果，用户可逐步细化而无需从头重做。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 4.021,
+   "summary_zh": "微软总裁 Brad Smith 在华盛顿活动上警告称人类已集体失去对所创造 AI 的控制，并呼吁美国采取更大胆、具法律约束力的行动。微软同时提出五步计划，包括对最危险 AI 能力设定法律限制、对前沿模型进行政府评估、要求云服务商执行 KYC 标准、建设 AI 事件响应能力及加强国际合作。他还批评以对华竞争为由反对监管的说法，称网络攻击频率在下半年几乎翻倍。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Canva is relaunching its AI ambitions with a new agent named Cora —— Canva 推出新 AI 引擎 Cora 取代 Canva AI 2.0",
+   "url": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 1.037,
+   "summary_zh": "Canva 推出新 AI 引擎 Cora，取代八个月前发布的 Canva AI 2.0。因用户量激增导致成本过高，Canva 曾于 8 月暂停服务。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+   "url": "https://x.com/GeminiApp/status/2130359372874432595",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 5.025,
+   "summary_zh": "Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+   "url": "https://x.com/GeminiApp/status/2130358851186958754",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 80,
+   "rank": 1.037,
+   "summary_zh": "Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+   "url": "https://x.com/adocomplete/status/2130352617612247227",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 4.032,
+   "summary_zh": "Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. —— 在 Google Analytics 中通过 Ask Advisor 查看 2026 年成功实践，为 2027 年规划做准备",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 7.034,
+   "summary_zh": "Google Analytics 推出 Ask Advisor 功能，基于 Gemini 技术，用户可通过对话形式分析 2026 年数据，如查询月度收入、转化率下降原因等。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet. —— 使用 Nano Banana 3 在搜索中创建和编辑图像，这是我们迄今为止最好的图像模型",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 5.029,
+   "summary_zh": "Google Search 推出 Nano Banana 3 图像模型，支持透明背景、精准编辑与指令执行。用户可直接在搜索框生成或修改图片，适用于设计概念图、室内布置等场景，提升图像创作效率。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+   "url": "https://www.qbitai.com/2026/12/516032.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 6.027,
+   "summary_zh": "网易有道推出AI语音输入法叭哥说，支持语音转文字、自动排版，15秒完成邮件撰写。用户可语音输入日常交流内容，AI自动整理逻辑并去除冗余表达，提升办公效率。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+   "url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 1.041,
+   "summary_zh": "Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+   "url": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 1.036,
+   "summary_zh": "阿里巴巴易星尘在AICon北京分享AgentLoop实践，通过观测、评估与实验持续优化Agent。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Why your design conversations with leadership need to be brilliant and short —— 设计师与领导沟通应简洁有力，两到三句话传达核心价值",
+   "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 7.032,
+   "summary_zh": "设计师与领导沟通时，需精简表达，用两到三句话总结建议。这种做法有助于提高沟通效率，减少信息混乱，使领导更容易理解设计决策的核心价值。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Is the way organisations think the next frontier of design? —— 组织思维或成设计新前沿：AI改变协作与角色",
+   "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 2.037,
+   "summary_zh": "文章探讨组织思维模式是否成为设计新前沿。设计工作坊中，思维转变比具体产出更关键。若AI能即时生成设计成果，可能改变团队协作方式，影响设计师在思维塑造中的角色。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Why people ignore emergency alerts: writing for the exhausted —— 紧急警报设计：避免恐慌，语言简洁明确",
+   "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 7.037,
+   "summary_zh": "2026年11月1日，黑客入侵乌克兰Air Alert应用，7分钟内发送122条虚假警报，包括核攻击、化学威胁等。民众反应冷淡，甚至开玩笑。对产品设计者意味着：紧急警报需避免过度恐慌，语言应简洁明确，减少误解。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "source": "AIHOT",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 75,
+   "rank": 5.035,
+   "summary_zh": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
+   "url": "https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 4.034,
+   "summary_zh": "生数科技推出 Vidu S3 数字人模型，支持实时对话与视频编辑，可创建有性格、会互动的 AI 角色，如雷神索尔、厉娜等。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "千问创作上线HappyWan，首次生成限时免费",
+   "url": "https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 5.038,
+   "summary_zh": "阿里推出视频生成模型HappyWan，支持45秒视频生成、70种参考输入及多语言适配。首次使用可限时免费体验，用户可精准编辑时间戳、人物等元素，提升创作效率与质量。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "How To Make Your Design System Documentation AI-Ready —— 设计系统文档如何让 AI 正确理解并应用",
+   "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+   "source": "Smashing Magazine",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 7.025,
+   "summary_zh": "82% 设计系统团队使用 AI，但 59% 的 UI 在系统外开发。DS ARC 工具测试发现，AI 更依赖文档的清晰度而非技术配置。设计系统文档需明确说明组件用途、属性和用法，才能让 AI 正确理解并应用。",
+   "source_count": 1,
+   "sources": [
+    "Smashing Magazine"
+   ]
+  },
+  {
+   "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+   "url": "https://www.solidot.org/story?sid=86112",
+   "source": "Solidot 奇客",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 70,
+   "rank": 5.029,
+   "summary_zh": "调查显示，80%科技从业者认为AI增加了工作量和压力，59%认为AI加重了负担，78%感到压力增大。AI被用于追踪员工使用情况，部分人担忧技能被削弱，48%认为工作成果被用于训练AI或替代人力，引发离职考虑。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",
+   "url": "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "rank": 8.032,
+   "summary_zh": "剪映官方插件上线豆包一周使用超1000万次，支持语音指令完成视频剪辑与多轨编辑。对产品设计者而言，该插件展示了自然语言交互与专业工具结合的潜力，有助于提升内容创作效率与用户体验。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "X观点｜GoogleLabs 推出 Pillowfort，用户可从零开始或基于示例进…",
+   "url": "https://x.com/joshwoodward/status/2130138895178506438",
+   "source": "X · @joshwoodward",
+   "cat": "AI工具",
+   "date": "2026-12-08",
+   "score": 85,
+   "summary_zh": "GoogleLabs 推出 Pillowfort，用户可从零开始或基于示例进行 Remix 创作，适用于 meme、视频、游戏等。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 73,
+   "rank": 5.029
+  },
+  {
+   "title": "X观点｜企业信息管理对AI代理效果至关重要，信息过时是项目失败主因",
+   "url": "https://x.com/levie/status/2130181274728046692",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "summary_zh": "企业信息管理对AI代理效果至关重要，信息过时是项目失败主因。AI代理能处理海量信息，提升信息获取效率，但需企业加强信息组织与治理。这为相关解决方案带来巨大机会。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 61,
+   "rank": 5.029
+  }
+ ]
+}

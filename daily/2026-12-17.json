@@ -1,0 +1,431 @@
+{
+ "day": "2026-12-17",
+ "generated_at": "2026-12-17 07:20",
+ "scanned": 255,
+ "count": 30,
+ "digest": "今天最值得关注的进展是千问办公上线“应用”功能和生态开放平台，标志着AI Agent正式进入SaaS业务场景。通过将20余款SaaS直接嵌入办公台，Agent可以在原系统内操作，同时开放平台提供技能和连接器，支持企业自定义集成。这一变化意味着AI不再只是辅助工具，而是成为业务流程中的核心角色。与此同时，豆包工作日活突破1200万，企业ARR超65亿，也印证了AI办公工具的快速普及和落地，企业正在从试用走向规模化使用。",
+ "items": [
+  {
+   "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "url": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI新闻",
+   "date": "2026-12-16",
+   "score": 80,
+   "rank": 3.027,
+   "summary_zh": "Google 发布 Gemini Titanium，专为网络安全优化，仅向少数合作伙伴开放。该模型在漏洞发现、防御测试中表现远超其他模型，但因安全考虑不向大众开放。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "Keeping a conversation honest —— AI会议记录工具需精准区分角色避免信息失真",
+   "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 75,
+   "rank": 5.035,
+   "summary_zh": "开发AI记录耶鲁会议，难点在于防止编造内容。通过音频波形分割四人声音，分配角色并标注听众。对产品设计者意味着：AI语音识别需精准区分角色，避免信息失真，提升会议记录工具的可靠性。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "AI made our prototypes look finished before anyone decided anything —— AI生成原型外观完整但未经团队决策",
+   "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 5.027,
+   "summary_zh": "团队用AI生成原型，外观完整但未经过团队决策。产品负责人用AI工具快速生成带数据和加载状态的界面，测试发现AI生成的原型与规则驱动的原型得分相近，说明AI可能替代部分设计思考。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "智能广告创意-火山引擎",
+   "url": "https://www.bestblogs.dev/article/0521cae7e9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 3.041,
+   "summary_zh": "火山引擎推出智能广告创意产品，利用AI技术提供内容理解、创意生成、相似度计算和优化分析等功能，覆盖游戏、电商等头部行业，提升广告变现效率与ROI。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "日活用户突破 1200 万！豆包工作正成为企业 AI 办公首选",
+   "url": "https://www.bestblogs.dev/article/6adc1d1dfb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "豆包工作4个月日活突破1200万，企业ARR超65亿，已在上汽、瑞幸等20余家企业落地应用。支持多模型切换、21个专业工作台，接入飞书数据实现业务上下文感知，提升企业运营效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Agent Plugins 1.1 brings portable hooks to agents —— Vercel 发布 Agent Plugins 1.1，支持插件中打包钩子",
+   "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+   "source": "Vercel",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 6.038,
+   "summary_zh": "Vercel 发布 Agent Plugins 1.1，支持将钩子打包到插件中，可在 ChatGPT、GitHub Copilot 等工具中运行。设计者可借此统一插件格式，提升跨平台兼容性与自动化能力。",
+   "source_count": 1,
+   "sources": [
+    "Vercel"
+   ]
+  },
+  {
+   "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1 —— Google 发布 Gemini Live 1 与全双工模型 G",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 5.022,
+   "summary_zh": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+   "source_count": 3,
+   "sources": [
+    "AIHOT",
+    "Google DeepMind",
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Adobe just made it easier to opt out of AI —— Adobe在Photoshop和Lightroom新增关闭生成式AI功能选项",
+   "url": "https://www.fastcompany.com/91659213/adobe-easier-to-opt-out-of-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 3.035,
+   "summary_zh": "Adobe在Photoshop和Lightroom中新增关闭所有生成式AI功能的选项，明年1月扩展至Illustrator和InDesign，2027年春季覆盖更多Creative Cloud产品。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Agent-Reach：免费开源工具打通 14 个平台信息获取",
+   "url": "https://www.bestblogs.dev/status/2133288049488323060?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 82,
+   "rank": 8.022,
+   "summary_zh": "Agent-Reach 是一款免费开源工具，支持 14 个平台信息抓取，用户只需一句话命令即可跨平台获取并总结内容，如十秒内获取小红书评论。对产品设计者而言，可简化跨平台数据采集流程，提升信息整合效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "程序员视角 VS 非技术用户视角：AI 助手的不同需求分层",
+   "url": "https://www.bestblogs.dev/status/2133283520550252998?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 83,
+   "rank": 3.042,
+   "summary_zh": "程序员关注AI助手的技术架构与性能优化，如Redis使用和数据库索引；普通用户更在意视觉效果，如按钮样式。随着用户增长，技术与业务需求将趋于一致，需协作解决架构与体验的冲突。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+   "url": "https://x.com/adocomplete/status/2133275980990914957",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 6.038,
+   "summary_zh": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Vibe Coding 的致命漏洞：不懂代码的 AI 不懂问题",
+   "url": "https://www.bestblogs.dev/status/2133272196185489788?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 8.026,
+   "summary_zh": "Vibe Coding 生成的代码存在越权访问漏洞，用户修改请求参数即可查看他人订单，产品四天内被迫学习网络安全法。AI 生成代码若缺乏安全审查，可能引发严重数据泄露，产品设计需提前纳入安全防御。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "收藏! 2026 最强开源 AI 编程工具清单：从代码补全到自主智能体-腾讯云开发者社区-腾讯云",
+   "url": "https://www.bestblogs.dev/article/61009d1116?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 5.033,
+   "summary_zh": "2026 年最强开源 AI 编程工具清单涵盖终端原生智能体、IDE 扩展、AI 原生 IDE 分叉和复杂工程编排平台，强调从代码补全到自主智能体的演进趋势，为企业和开发者提供私有化部署选型参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "如何高效运用生成式 AI 工具提升生产力",
+   "url": "https://www.bestblogs.dev/article/2e2716fcae?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 75,
+   "rank": 8.018,
+   "summary_zh": "文章系统解析生成式AI工具的12类应用场景与7项优化技巧，强调其在代码生成、知识管理、创意设计中的价值，提出提示词工程、混合工作流等提升效率的方法，助力开发者突破使用瓶颈。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 生成式工具參考指南 - 正修科技大學圖書資訊處",
+   "url": "https://www.bestblogs.dev/article/171e9bda7a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 4.037,
+   "summary_zh": "台湾师范大学图书资讯处发布AI生成式工具参考指南，对比ChatGPT、Gemini等五款文案工具及NotebookLM、ChatPDF等六款辅助工具的功能与适用场景，并提供伦理规范与学习资源链接，帮助…",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "【ChatGPT 当机】除了 ChatGPT 还有哪些生成式 AI？16 种 AI 工具应用解析，4 步骤学会关键能力｜104 职场力",
+   "url": "https://www.bestblogs.dev/article/e48043c7a0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 2.038,
+   "summary_zh": "文章列举16种生成式AI工具，涵盖文本、图像、音乐、代码生成，并提出4步使用框架，强调AI应作为辅助工具，结合自主思考提升解决问题能力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI Coding 赛道全景解析：玩家有哪些？新机会在哪里？ - 智源社区",
+   "url": "https://www.bestblogs.dev/article/28d0adb079?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 2.038,
+   "summary_zh": "AI Coding 赛道分析了 Copilot 与 Agent 产品格局，划分四个象限，探讨专业开发者与普通用户路径。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+   "url": "https://x.com/joshwoodward/status/2133262953063534669",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-16",
+   "score": 75,
+   "rank": 4.028,
+   "summary_zh": "Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+   "url": "https://x.com/aiwarts/status/2133205921606275227",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 4.032,
+   "summary_zh": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+   "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 5.029,
+   "summary_zh": "Kiro 推出 Software Factory 实践，Agent 可从任务看板领取工作，参与开发全流程，85% 任务已有 PR。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Courtesy —— Adobe Firefly AI助手新增多步骤任务功能",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/bfdphexwauqh1bmqgkqfhcqcowhs8b683pem1kal.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 4.035,
+   "summary_zh": "Adobe Firefly AI助手（测试版）新增多步骤任务功能，可联动Premiere、Illustrator等工具，用户可自行调整创作方向。同时预览本地MCP集成，便于创意专业人士控制第三方代理。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "AI's Increasing Blast Radius —— AI在建筑领域应用扩展，Matterport提供3D扫描技术",
+   "url": "https://www.lukew.com/ff/2177/ais-increasing-blast-radius",
+   "source": "LukeW",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 4.031,
+   "summary_zh": "AI在建筑领域应用扩展，Matterport提供3D扫描技术，可记录房屋结构细节。对产品设计者而言，AI影响不仅限于软件开发，还涉及建筑、工程等更多领域，需关注跨行业协作与数据整合需求。",
+   "source_count": 1,
+   "sources": [
+    "LukeW"
+   ]
+  },
+  {
+   "title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
+   "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 8.033,
+   "summary_zh": "千问办公上线“应用”功能，首批接入20余款SaaS，将业务页面直接嵌入办公台，Agent可在原系统内操作；同日推出生态开放平台，提供技能、连接器等能力，让企业可将Agent集成至自有系统，推动AI深入业务流程。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+   "url": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 3.033,
+   "summary_zh": "亚马逊云科技推出「纵深信任体系」，通过界定权限、身份识别、规则约束和行为监控，管理AI智能体。同时，借助AI提升安全防御能力，如AWS Continuum能自动发现漏洞并提交修复方案，提升企业安全响应效率。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "不只是 Memory：Ontology 如何让 Coding Agent 越用越懂项目？",
+   "url": "https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 3.039,
+   "summary_zh": "Ontology 通过定义项目概念与关系，帮助 Coding Agent 理解业务逻辑；RSI 则利用执行反馈优化任务处理方式，使 Agent 能在多轮次中积累经验并改进自身。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "血糖 App 换了单位却没显示，后来用户进了医院：测试人员如何发现被漏掉的缺陷",
+   "url": "https://www.infoq.cn/article/zjB4KO6aHiiIaDxpy66w?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 7.023,
+   "summary_zh": "血糖 App 切换单位时不显示单位，用户因误读数值昏倒入院。测试人员指出是缺陷，却被认为是设计。建议记录问题并分析最坏结果，提升对用户影响的重视。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "The “can’t they just” conundrum —— 开发者建议让孩子读车载屏幕内容引发争议",
+   "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 4.033,
+   "summary_zh": "一名无障碍专家在会议中解释盲人无法使用车载娱乐屏幕时，一名开发者轻率提出“难道不能让孩子读屏幕内容吗？”。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "AI isn’t to blame. The people who own it are. —— AI 问题不在技术，而在掌控者",
+   "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 5.021,
+   "summary_zh": "十年AI经验指出，问题不在于技术本身，而在于掌控AI的人。AI带来的问题如艺术品被盗、深度伪造、数据中心耗水等，根源在于使用AI的公司和人员。对产品设计者意味着需关注AI伦理和责任归属，避免技术滥用。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "AI 迈向持续在线，模思智能发布 MOSS-Live 1.1",
+   "url": "https://www.qbitai.com/2026/12/517531.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-16",
+   "score": 85,
+   "rank": 5.024,
+   "summary_zh": "模思智能发布MOSS-Live 1.1，新增待机模式和视觉交互功能，优化多人对话识别。全双工交互六项指标优于GPT-Live，开发者可限时免费接入API，适用于智能硬件和应用开发。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "华为云携手任意门、元汐发布多场景交互 AI 硬件解决方案",
+   "url": "https://www.qbitai.com/2026/12/517527.html",
+   "source": "量子位",
+   "cat": "AI新闻",
+   "date": "2026-12-16",
+   "score": 70,
+   "rank": 5.029,
+   "summary_zh": "华为云与任意门、元汐发布多场景交互AI硬件解决方案，首款产品‘元力星星’支持角色定制与多场景服务，响应时间低于200毫秒。该方案整合云端算力与终端硬件，提升AI交互自然度与服务精准度，适用于文娱、文旅等行业。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  }
+ ]
+}

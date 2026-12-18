@@ -1,0 +1,415 @@
+{
+ "day": "2026-12-02",
+ "generated_at": "2026-12-02 07:18",
+ "scanned": 271,
+ "count": 29,
+ "digest": "百度开源的文心Unlimited SVG模型将GPT-6.2级视觉能力压缩进0.5B参数，支持普通图片转为可编辑的SVG矢量图，放大32倍不糊，为设计和科研提供新工具。与此同时，Cursor改名Grok Build，速度提升10倍，定位更明确地服务开发者和企业团队，体现AI工具在提升效率上的持续进化。\nAI在设计和协作场景中的应用日益深入。Google Photos推出视频制作功能，用户描述主题后系统自动匹配素材生成生活片段，降低了视频创作门槛。而澳大利亚在AI协作应用上领先全球，但企业主普遍反映修正AI生成内容耗时最多，反映出内容质量仍是规模化应用的关键瓶颈。",
+ "items": [
+  {
+   "title": "Say it out loud: The answer to one of design’s most pressing problems —— AI生成设计稿，设计师转向策略与判断",
+   "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "AI生成初稿设计稿，设计师转向策略与判断。缺乏经验者难以应对复杂决策，1983年研究指出自动化削弱实践机会，加剧技能断层。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Create polished videos out of your everyday clips in Google Photos. —— Google Photos推出视频制作功能，自动匹配素材生成生活片段",
+   "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 4.025,
+   "summary_zh": "Google Photos推出视频制作功能，用户可描述视频主题，系统自动匹配素材并应用模板、音乐，智能对齐节奏。无需剪辑技能，简化视频创作流程，适合快速生成生活精彩片段。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "AI产品上线后，第一批用户从哪里来？",
+   "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 6.027,
+   "summary_zh": "12月4日，极客部落举办AI创业者增长实战闭门会，三位嘉宾将分享小团队如何通过产品定位、搜索优化和短视频获客找到首批用户。活动提供OPC扶持政策解读及40分钟自由讨论，适合已有AI产品的团队参与。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI Agent的典型应用场景有哪些？从桌面自动化、编程开发到企业工作流的落地指南-百度开发者中心",
+   "url": "https://www.bestblogs.dev/article/5878372636?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "AI Agent 可用于桌面自动化、编程开发等六大场景，文章提供具体任务、能力边界及 Prompt 模板，帮助用户将 AI Agent 落地为生产力工具。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "零基础用户的AI编程应用指南-百度开发者中心",
+   "url": "https://www.bestblogs.dev/article/472e879d0b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 6.04,
+   "summary_zh": "文章详解AI编程应用的定义、价值及使用流程，强调其通过自然语言交互降低开发门槛。零基础用户可快速生成代码和界面，适用于信息卡片、小工具等场景，与传统开发和低代码平台有明显区别。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "职场AI工具选型：通用与垂直场景对比-百度开发者中心",
+   "url": "https://www.bestblogs.dev/article/de7ccfbc27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 5.043,
+   "summary_zh": "文章对比通用AI与垂直工具在职场六大场景的优劣，建议新手先用通用模型建立提示习惯，再根据高频瓶颈引入垂直工具，强调选型需结合效率、合规和学习成本。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI Coding：编程范式革命与企业级实践指南",
+   "url": "https://www.bestblogs.dev/article/66b154aad1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 3.04,
+   "summary_zh": "AI Coding 正从代码补全工具演变为自主软件工程系统，形成 L1 至 L5 五级技术层级，GENIUS AI 方法论提出代码生成质量三级保障体系，Pass@k 指标成为评估标准。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "告别选择困难：AI编程工具四大流派详解-百度开发者中心",
+   "url": "https://www.bestblogs.dev/article/0902e5c01c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 3.032,
+   "summary_zh": "AI 编程工具分为 IDE 插件、CLI 工具、Vibe Coding 产品和异步 Agent 四大流派，按部署位置和交互方式划分。选型需考虑任务复杂度、人参与意愿和环境约束，强调代码质量审查和数据安全。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "永远迎合我们的AI伴侣正在如何改变我们对爱情的理解？霍夫曼《睡魔》",
+   "url": "https://www.bestblogs.dev/podcast/5c827b36e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 1.039,
+   "summary_zh": "斯坦福实验显示，谄媚型AI会强化用户自我认同，降低亲社会意愿。霍夫曼《睡魔》指出，将AI情绪体验当作亲密关系标尺，可能削弱人们对他人独立意志的欣赏能力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI入门｜Vibe Coding氛围编程：不会写代码，也能用自然语言做工具",
+   "url": "https://www.bestblogs.dev/article/a996fccf17?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 5.026,
+   "summary_zh": "Vibe Coding 用自然语言描述需求，AI 生成代码并迭代优化，适合快速构建个人效率工具。与传统编程相比，上手门槛低、开发速度快，但不适用于高风险场景。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "What AI Ambassadors Need From Their Leaders —— Every推出《Change Agents》系列，聚焦AI先锋推动组织变革",
+   "url": "https://every.to/p/what-ai-ambassadors-need-from-their-leaders",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 75,
+   "rank": 1.046,
+   "summary_zh": "Every推出新系列《Change Agents》，聚焦企业中率先掌握AI的员工，分享他们如何推动组织变革。系列由Jira赞助，提供实际案例和方法，帮助团队将AI经验转化为组织实践。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "Anthropic介绍Claude Code动态工作流：一句话让子智能体团队跑任务",
+   "url": "https://x.com/adocomplete/status/2127799202994405826",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 3.026,
+   "summary_zh": "Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "广电总局部署微短剧专项治理，切实解决低俗化等问题",
+   "url": "https://www.bestblogs.dev/article/86f2ff972a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 4.027,
+   "summary_zh": "广电总局召开微短剧专项治理推进会，部署制定《微短剧发展管理办法》实施细则，启动精品创作计划，提升内容质量。平台企业将配合监管，加强题材规范与格调提升，推动微短剧成为文化传播载体。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "分镜即牢笼：一款闽南悬疑游戏的视觉叙事设计拆解",
+   "url": "https://www.bestblogs.dev/article/f7c730c483?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 5.031,
+   "summary_zh": "《乌合之众》用分镜框作为叙事装置，如推佛像时分镜边缘伸出的手阻止动作，使玩家成为共谋。刻意回避角色正脸，采用剪影与闽南县城美学营造压抑氛围，虽交互性弱但演出创新突出。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+   "url": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 2.036,
+   "summary_zh": "微软杨一帆指出，AI Agent 优化需从技能扩展到训练流程，SkillOpt 和 HarnessOpt 让 Agent 自主调整脚手架，提升任务执行能力。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Australia is one of Figma’s most collaborative and AI-forward markets —— 澳大利亚团队协作与AI应用领先，但AI内容修正耗时最多",
+   "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+   "source": "Figma Blog",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 4.029,
+   "summary_zh": "澳大利亚在团队协作和AI应用方面领先全球，但AI输出质量成为瓶颈。78%企业主称AI提升产出量，但59%认为修正AI内容耗时最多，33%工作时间用于处理AI生成内容。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "Real Time First Person User Interfaces —— 第一人称用户界面重获关注，特斯拉 FSD 推动发展",
+   "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+   "source": "LukeW",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 4.036,
+   "summary_zh": "LukeW 17 年前提出第一人称用户界面概念，如今特斯拉 FSD 让其重获关注。这种界面基于用户真实位置设计，能处理大量信息，但实际移动时仍需优化。",
+   "source_count": 1,
+   "sources": [
+    "LukeW"
+   ]
+  },
+  {
+   "title": "Why SharkNinja designed its new hair dryer to look nothing like a hair dryer —— SharkNinja新吹风机打破传统设计，提升使用舒适度",
+   "url": "https://www.fastcompany.com/91649813/sharkninja-shark-jet-hairdryer?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 75,
+   "rank": 5.028,
+   "summary_zh": "SharkNinja推出新型吹风机，外形打破传统7字形设计，采用更符合人体工学的握持结构，减少使用时手腕扭转和肩部疲劳。产品通过重新分配内部组件布局，实现更平衡的重量分布，提升使用舒适度。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Charting media literacy: on color, contrast & how few are “few-barriers” —— 图表设计中颜色与对比度影响信息理解速度",
+   "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 75,
+   "rank": 6.031,
+   "summary_zh": "研究发现，图表设计中颜色和对比度影响信息理解速度。设计者需注意视觉优先级，避免信息过载。数据表明，多数用户难以快速解读复杂图表，强调简化设计的重要性。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "When GenAIs color brew for color deficiency —— Claude和Grok生成色盲友好色板均依赖ColorBrewer系统",
+   "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 75,
+   "rank": 2.033,
+   "summary_zh": "Claude和Grok在生成色盲友好色板时，均依赖ColorBrewer系统。研究显示，两者虽提出不同配色方案，但均基于该系统建议。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Do AI models design apps that look native? —— 六款AI模型设计应用均呈现过时原生风格",
+   "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 1.033,
+   "summary_zh": "测试六款AI模型设计应用，结果均呈现过时的原生风格（如2021年Android、iOS 26前iPhone）。AI学习现有设计，但滞后于最新系统。Claude协助撰写文章，但内容由作者独立完成。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Dario Amodei提议给前沿AI模型研发设等待期",
+   "url": "https://www.oschina.net/news/503961",
+   "source": "开源中国",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 3.03,
+   "summary_zh": "Dario Amodei 提议为前沿 AI 模型设 60 至 90 天等待期。此举旨在控制技术发展速度，确保安全。对产品设计者而言，可能影响模型迭代节奏与市场响应速度。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓",
+   "url": "https://www.oschina.net/news/503960",
+   "source": "开源中国",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 70,
+   "rank": 0.027,
+   "summary_zh": "2026年11月26日，【放量·2026极新AIGC创新大会】在杭州举办，极新联合烯牛数据发布了《2026 AIGC行业创新榜TOP10》，评选出行业标杆。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+   "url": "https://www.qbitai.com/2026/12/514193.html",
+   "source": "量子位",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 5.026,
+   "summary_zh": "阶跃发布Step 5模型，参数规模低于万亿时AA智能指数达40分全球第一，单任务Token消耗降低53%、成本降36%。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+   "url": "https://www.qbitai.com/2026/12/514133.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 8.027,
+   "summary_zh": "百度开源文心Unlimited SVG，用0.5B参数实现GPT-6.2级视觉能力，可将普通图片转为可编辑SVG矢量图，支持拆改、放大32倍不糊，适用于设计、科研、工程等领域。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "当Agent开发的门槛越来越低，企业规模化应用的门槛在哪里？",
+   "url": "https://www.infoq.cn/article/KLWAP1ueDfRiiSuN23lX?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 75,
+   "rank": 4.034,
+   "summary_zh": "加拿大航空因客服机器人错误导致赔偿，揭示Agent规模化应用需解决可靠性、权限控制与错误拦截问题。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "亚马逊透露AI驱动的字处理和电子表格应用挑战微软",
+   "url": "https://www.solidot.org/story?sid=86038",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 3.038,
+   "summary_zh": "亚马逊推出 Quick Docs 和 Quick Sheets，AI 驱动，可导入导出微软格式文件，计划 12 月预览。企业部署无需额外付费，但员工需订阅 AWS Quick。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "Cursor改名为Grok Build，重写后的新版本速度最高提升到10倍",
+   "url": "https://www.oschina.net/news/503953/cursor-is-now-grok-build",
+   "source": "开源中国",
+   "cat": "AI工具",
+   "date": "2026-12-01",
+   "score": 85,
+   "rank": 8.027,
+   "summary_zh": "Cursor 改名为 Grok Build，新版本速度最高提升 10 倍。产品拆分为五块，Grok Build 专为开发者和企业团队设计，提供更高效的编码工具。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "X观点｜Dan Shipper 用基准任务对比 Claude 和 GPT 模型在将书…",
+   "url": "https://x.com/danshipper/status/2127563872374796323",
+   "source": "X · @danshipper",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-01",
+   "score": 85,
+   "summary_zh": "Dan Shipper 用基准任务对比 Claude 和 GPT 模型在将书籍转为 3D 世界时的表现，展示两者在时间分配上的差异，为产品设计者提供模型效率与输出质量的参考。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 81,
+   "rank": 4.031
+  }
+ ]
+}

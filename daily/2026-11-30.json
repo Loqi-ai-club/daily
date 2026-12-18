@@ -1,0 +1,135 @@
+{
+ "day": "2026-11-30",
+ "generated_at": "2026-11-30 07:13",
+ "scanned": 206,
+ "count": 9,
+ "digest": "网易有道上线了互动式讲题 Agent『欧拉讲题』，把搜题改成了分步讲解加追问。\nAI助手同时处理多项任务时，用户常因信息过载而分心。Every团队通过集中管理任务和决策点，提升效率。该方法有助于设计师在多任务环境中保持专注，优化人机协作流程。\nAI时代设计趋势：决策流程与认知可访问性。本周聚焦AI时代的设计剧场与决策、设计系统的认知可访问性，还介绍了由霉菌培育的字体、解谜游戏与CSS圆角教程。对设计师而言，AI决策流程和可访问性标准的提升是关键趋势。",
+ "items": [
+  {
+   "title": "AI Agent 开发实战：从核心概念到垂直应用落地",
+   "url": "https://www.bestblogs.dev/article/9346e7ea4f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 70,
+   "rank": 4.013,
+   "summary_zh": "AI Agent 由 LLM、规划、记忆与工具组成，垂直应用需解决领域知识、工作流复杂性等问题。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 辅助编程工具深度评测与企业选型指南",
+   "url": "https://www.bestblogs.dev/article/d62543df72?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 70,
+   "rank": 3.014,
+   "summary_zh": "Google DeepResearch 评测 Cursor、Winsurf、GitHub Copilot、Augment Code 四款 AI 编程工具，分析其上下文窗口、Agent 能力、成本模型等…",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "我用 AI 做了个 36 关微信小游戏：三套系统设计全拆解",
+   "url": "https://www.bestblogs.dev/article/b916caaa83?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 90,
+   "rank": 5.014,
+   "summary_zh": "作者基于Stroop效应开发微信小游戏，包含36关闯关、5档无尽挑战和本地排行榜。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "不懂美术设计，不会写代码，我用 AI 复刻了 80 的后游戏《赵云传》开源这套古风设计 SKILL",
+   "url": "https://www.bestblogs.dev/article/9a84b45b52?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 85,
+   "rank": 6.013,
+   "summary_zh": "非专业开发者用AI复刻《赵云传》，开源古风设计提示词模板，解决AI生成素材在游戏中的适配问题。提供标准化Prompt示例，降低游戏美术设计门槛，适合想用AI制作古风游戏的设计师参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 大牛吴恩达：我已经不再手写代码，也不怀念",
+   "url": "https://www.bestblogs.dev/article/90e55ba51e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 85,
+   "rank": 0.027,
+   "summary_zh": "吴恩达称已不再手写代码，预测未来人工审代码比例将下降。AI擅长可验证任务，但判断类工作仍需人类，强调人类上下文优势长期存在，主张开发耐心陪伴的AI学习工具。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Pixels of the Week – November 29, 2026 —— AI时代设计趋势：决策流程与认知可访问性",
+   "url": "https://stephaniewalter.design/blog/pixels-of-the-week-november-29-2026/",
+   "source": "Stephanie Walter",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 85,
+   "rank": 4.013,
+   "summary_zh": "本周聚焦AI时代的设计剧场与决策、设计系统的认知可访问性，还介绍了由霉菌培育的字体、解谜游戏与CSS圆角教程。对设计师而言，AI决策流程和可访问性标准的提升是关键趋势。",
+   "source_count": 1,
+   "sources": [
+    "Stephanie Walter"
+   ]
+  },
+  {
+   "title": "AI Product Evolution: Self-Driving Software —— AI产品发展：从后台支持到直接对话",
+   "url": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software",
+   "source": "LukeW",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 85,
+   "rank": 0.027,
+   "summary_zh": "AI产品开发近年以持续变化为特点，软件团队不断突破模型极限，推动新模型发布，形成循环。目前AI产品从后台支持功能，发展到直接与用户对话（如聊天），未来可能进一步演变。",
+   "source_count": 1,
+   "sources": [
+    "LukeW"
+   ]
+  },
+  {
+   "title": "拥有“重启人生”的能力后，你该如何选择？",
+   "url": "https://www.bestblogs.dev/article/1e1141d449?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 70,
+   "rank": 0.027,
+   "summary_zh": "「八十亿分之一」游戏基于172国真实数据，随机分配出生地与人生轨迹，用健康、知识、人际、幸福四维度刻画人生，拒绝量化竞争。AI作为协作工具参与开发，强调人生是偶然际遇的集合，直面现实比制造虚假希望更重要。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Where Does Your Attention Go When AI Does Your Work? —— AI处理任务时用户易分心 Every团队提升效率方法",
+   "url": "https://every.to/context-window/where-does-your-attention-go-when-ai-does-your-work",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 70,
+   "rank": 5.014,
+   "summary_zh": "AI助手同时处理多项任务时，用户常因信息过载而分心。Every团队通过集中管理任务和决策点，提升效率。该方法有助于设计师在多任务环境中保持专注，优化人机协作流程。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  }
+ ]
+}
