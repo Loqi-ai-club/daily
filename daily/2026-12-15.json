@@ -1,0 +1,460 @@
+{
+ "day": "2026-12-15",
+ "generated_at": "2026-12-15 07:21",
+ "scanned": 281,
+ "count": 32,
+ "digest": "今天多个 AI 工具在提升设计与协作效率方面取得进展。Figma 推出 MCP 服务器，允许工程师将现有代码转化为可编辑设计，结合 Codex 抓取 Tally 应用流程，优化用户体验。与此同时，设计师开始用 Claude 辅助设计全流程，从草图到原型快速验证想法，减少重复劳动。这些工具的结合，正在推动设计流程从人工主导向人机协作转变。\nAI 在交互与任务执行上的扩展能力也值得关注。Google 推出 Gemini Agent，支持长对话和多任务委派，用户可在 Android 和 iOS 上免费使用。ChatGPT 的 Skydive 功能则通过语音控制 Mac 操作，提升效率。此外，DeepSeek V4.1 Flash 可操作电脑完成 Blender 建模、PPT 批量修改等任务，进一步模糊了 AI 与设计工具之间的界限。",
+ "items": [
+  {
+   "title": "Designing with AI: what I learned at Design Matters Tokyo 2026 —— 东京设计大会：设计师用 Claude Code 直接生成设计",
+   "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 6.027,
+   "summary_zh": "东京设计大会聚焦AI在设计中的应用。设计师直接使用Claude Code进行设计，从草图到成品。AI能快速生成界面，但设计师需判断何时使用AI，何时保持人工参与。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Behind the curtain: the importance of transparency in gamification and AI —— 提升透明度：避免用户被误导的 gamification 与 AI 设计",
+   "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 4.033,
+   "summary_zh": "研究显示，98%用户未注意到条款中的隐藏条款，仅花不到1分钟阅读长达15分钟的隐私政策。对产品设计者意味着：需提升透明度，避免用户被误导，保障其知情权与选择权。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Stop answering me. Show me where I am. —— AI界面设计缺陷：信息存在却难导航",
+   "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 7.031,
+   "summary_zh": "用户与AI对话53条后感到迷失，信息虽存在却无法导航。当前AI界面设计的缺陷在于信息展示方式，而非回答质量。设计师需关注信息空间的可视性与可导航性，避免用户陷入‘钥匙孔效应’。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+   "url": "https://x.com/bot/status/2132582066567123369",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 70,
+   "rank": 5.038,
+   "summary_zh": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "skydive 折纸鹤教学视频自适应指导",
+   "url": "https://www.bestblogs.dev/status/2132577002725020126?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 78,
+   "rank": 6.039,
+   "summary_zh": "skydive 根据用户折纸进度自动播放教学视频，实现个性化学习。精准控制视频节奏，提升交互体验，适合需要动态指导的产品设计参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 助老护理：面向残障及老年人群的友好方案",
+   "url": "https://www.bestblogs.dev/status/2132573067545350261?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 4.028,
+   "summary_zh": "Skydive 等 AI 语音助手因操作简便，适合残障及老年人使用。建议在养老机构推广，用于日常事务管理、健康监测等，提升服务效率与体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "ChatGPT Skydive：语音控制 Mac 操作，速度提升 10 倍",
+   "url": "https://www.bestblogs.dev/status/2132572492434682273?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 5.03,
+   "summary_zh": "ChatGPT 推出 Skydive 功能，用户可通过语音或文字指令实时操控 Mac，操作速度提升 10 倍以上。Pro 用户可使用，但耗用额度较快，适合需要高效交互的设计师和开发者。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Workflow lab: From existing code to editable designs with MCP —— Figma MCP：从现有代码生成可编辑设计",
+   "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+   "source": "Figma Blog",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 8.028,
+   "summary_zh": "Figma 的 MCP 服务器让工程师将现有代码转化为可编辑设计，提升协作效率。通过 Codex 抓取 Tally 应用的现有流程，工程师可在 Figma 中重新设计并优化用户体验。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "TIME 年度人物 Dario Amodei：为什么越强的 AI，越要慢下来？",
+   "url": "https://www.bestblogs.dev/podcast/9aa9c4281?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 3.037,
+   "summary_zh": "Anthropic CEO Dario Amodei 推迟下一代模型发布，加强安全防护与对齐工作。他认为应立法统一安全门槛，避免 AI 风险失控，建议设置延迟机制，提高模型权重窃取成本。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Google 发布全新版 Gemini Agent：长对话与免费任务执行",
+   "url": "https://www.bestblogs.dev/status/2132541837277598174?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 4.035,
+   "summary_zh": "Google 推出新版 Gemini Agent，支持美国、加拿大、澳大利亚、韩国免费使用，用户可在长对话中下达指令，AI 自动完成任务，每日最多同时运行 15 个任务。",
+   "source_count": 2,
+   "sources": [
+    "BestBlogs",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "DeepSeek V4.1-Flash-1214 发布：多工具并行与电脑操作能力升级",
+   "url": "https://www.bestblogs.dev/status/2132540123375907306?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 70,
+   "rank": 3.024,
+   "summary_zh": "DeepSeek V4.1-Flash-1214 版本发布，支持多工具并行调用，任务耗时从 47 分钟缩短至 21 分钟；新增电脑操作能力，需配合客户端和权限使用。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "字节 14 年最大全员信：梁汝波兼任大模型负责人，学苹果台积电把 App 工厂重装成“晶圆厂” ｜ ByteDance AI",
+   "url": "https://www.bestblogs.dev/video/b7d14cc0c1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-14",
+   "score": 77,
+   "rank": 5.033,
+   "summary_zh": "字节调整组织架构，梁汝波兼任大模型负责人，推动共享算力、数据和底层研发，减少重复投入。此举类似苹果和台积电集中资源，提升大模型能力复用性，有助于积累底层经验，降低长期成本。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+   "url": "https://x.com/ChatGPT/status/2132537083780825269",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-14",
+   "score": 90,
+   "rank": 6.032,
+   "summary_zh": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
+   "source_count": 2,
+   "sources": [
+    "AIHOT",
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "为 Open Artifacts 评论添加标注功能",
+   "url": "https://www.bestblogs.dev/status/2132536226469015818?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 75,
+   "rank": 4.033,
+   "summary_zh": "Open Artifacts 评论新增标注功能，支持绘制、加框、编号、文字和箭头，并可随截图发送。设计聚焦所见即所得编辑与人机协作，本地保存确保数据安全。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 3.033,
+   "summary_zh": "OpenAI 推出 Skydive，通过语音或文字实时控制电脑，速度超 ChatGPT 10 倍。",
+   "source_count": 2,
+   "sources": [
+    "OpenAI",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra 在浏览器中实现照片级 3D 渲染实践",
+   "url": "https://www.bestblogs.dev/status/2132532523557122376?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 6.032,
+   "summary_zh": "OpenAI 工程师用 GPT-6.3 Astra 持续模式在浏览器中实现照片级 3D 渲染项目《Afterlight》，展示非专业用户通过描述视觉感受指导 AI 调节渲染效果的流程，提供四段可复用的…",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Gemini 应用上线 Agent 优先的新体验",
+   "url": "https://x.com/OfficialLoganK/status/2132529795909259707",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 90,
+   "rank": 3.036,
+   "summary_zh": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+   "url": "https://x.com/Google/status/2132523568323870951",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 7.03,
+   "summary_zh": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+   "url": "https://x.com/GeminiApp/status/2132522045238051174",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 90,
+   "rank": 5.026,
+   "summary_zh": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Kling AI 4.5 Preview 发布：45 秒视频生成与 16K 大剧本输入",
+   "url": "https://www.bestblogs.dev/status/2132519904096244149?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 80,
+   "rank": 4.025,
+   "summary_zh": "Kling AI 4.5 Preview 支持 45 秒视频生成及 16,000 token 超长剧本输入，新增 480p 低成本草稿模式，降低试错成本。设计者可更完整描述画面细节，提升叙事效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "DeepSeek 会用电脑了？这 4 招想试 - UIED 学习社区",
+   "url": "https://www.bestblogs.dev/article/9661c8d382?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 8.023,
+   "summary_zh": "DeepSeek V4.1 Flash 可通过配置 Agent 工具操作电脑，实现 Blender 建模、Photoshop 制作海报、批量修改 PPT、对比办公椅尺寸等任务，提升设计师效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "This nearly 60-year-old detail was the key to making Coke’s big rebrand work —— 可口可乐经典红白配色助力零糖可乐销量提升",
+   "url": "https://www.fastcompany.com/91657314/coke-rebrand-detail-arden-square?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 4.039,
+   "summary_zh": "可口可乐全球重新品牌化四个月后，零糖可乐增长加速。新设计保留经典红白配色，强化品牌辨识度，零糖产品销量提升明显，印证了经典元素对品牌忠诚度的持续影响。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+   "url": "https://x.com/Kling_ai/status/2132491106470564172",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 3.025,
+   "summary_zh": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+   "url": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 70,
+   "rank": 3.033,
+   "summary_zh": "商汤 SenseNova 6.9 Flash 通过 Code2Video 功能，仅凭文字描述即可生成动画短片和三维场景，支持交互式网页设计。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "A forklift to pick a daisy, form follows prompt, breaking the rules —— 专注单一功能的软件设计启示：简洁可靠，提升界面可靠性",
+   "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 75,
+   "rank": 4.03,
+   "summary_zh": "文章推荐了专注单一功能、快速启动的软件，强调工具应简洁可靠。设计师可从中学习按钮设计的历史演变，提升界面可靠性。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
+   "url": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 70,
+   "rank": 4.031,
+   "summary_zh": "OiiOii 推出模型竞技场，按短剧、电商、广告等场景测评 AI 视频模型，用户可参考真实案例和评价选择模型。Agent 会根据创作需求自动匹配模型，降低用户选择门槛。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+   "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "rank": 3.028,
+   "summary_zh": "JetBrains 自研 Coding Agent Junie 早期访问，但 Claude Code 凭借 CLI 和补贴迅速占领市场。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
+   "url": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 70,
+   "rank": 5.043,
+   "summary_zh": "邢学超在AICon北京分享《企业Agent生产化实践》，介绍AgentCore在多Agent协作、异构运行与统一治理中的架构设计，包括沙箱隔离、任务状态机、凭证托管等方案，适用于企业Agent规模化落地。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI design process —— 设计师用AI工具Claude辅助设计全流程迭代",
+   "url": "https://vanjek.co/bits/design-process",
+   "source": "Sidebar 每日精选",
+   "cat": "AI工具",
+   "date": "2026-12-14",
+   "score": 90,
+   "rank": 8.022,
+   "summary_zh": "设计师用AI工具Claude辅助设计，从草图到原型全流程迭代。通过Paper和DialKit等工具快速验证想法，提高效率，减少重复劳动。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "调查显示 92% 的 Web 开发者使用 AI",
+   "url": "https://www.solidot.org/story?sid=86159",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-14",
+   "score": 70,
+   "rank": 4.029,
+   "summary_zh": "调查显示，92%的Web开发者将AI与CMS结合使用，66%为优化AI工具内容调整写作风格。WordPress用户流失明显，更多人转向Statamic、Craft CMS等小型系统或静态网站。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "X观点｜X 推出自动翻译功能，用户可无障碍阅读多语言内容，如日文、中文海报",
+   "url": "https://x.com/rauchg/status/2132268668138688620",
+   "source": "X · @rauchg",
+   "cat": "AI新闻",
+   "date": "2026-12-14",
+   "score": 70,
+   "summary_zh": "X 推出自动翻译功能，用户可无障碍阅读多语言内容，如日文、中文海报。对设计师而言，能接触更多元的创意灵感，提升跨文化设计参考价值。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 1394,
+   "rank": 4.039
+  },
+  {
+   "title": "X观点｜AI使创意产业生产成本降低90%，制作时间缩短，质量提升10倍",
+   "url": "https://x.com/levie/status/2132346105824502059",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-14",
+   "score": 85,
+   "summary_zh": "AI使创意产业生产成本降低90%，制作时间缩短，质量提升10倍。独立制作者可快速迭代内容，小团队能完成过去需百人项目。新内容类型涌现，专业人才仍主导创作，但整体产能大幅提高。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 89,
+   "rank": 4.039
+  }
+ ]
+}

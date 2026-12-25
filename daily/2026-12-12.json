@@ -1,0 +1,360 @@
+{
+ "day": "2026-12-12",
+ "generated_at": "2026-12-12 07:18",
+ "scanned": 277,
+ "count": 25,
+ "digest": "今天多个内容聚焦在设计师如何更有效地参与AI工具的评估与使用。Figma通过1000个案例定义AI工具的评估标准，强调设计师应从用户视角出发，参与工具的测试与评分，直接影响产品设计方向。与此同时，UX设计师应用AI工具的6项核心能力被提出，建议从高频低精度任务入手，如自动生成占位文本，并根据任务需求选择独立应用或嵌入式插件，提升工作效率。\n在AI工具的实际应用方面，商汤推出的SenseNova Realita模型支持24小时连续生成视频，每0.7秒更新一次动作指令，为直播和数字人互动提供了新的可能性。OpenAI发布的GPT-6.3 Astra则在性能和成本上取得突破，生成速度提升25%，订阅额度增加三倍，且新增音视频原生支持，为设计师处理多媒体内容提供了更强的工具支持。",
+ "items": [
+  {
+   "title": "Anthropic 演示 Claude 后台计算机使用：在桌面应用后台工作",
+   "url": "https://x.com/adocomplete/status/2131479138028392622",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 5.027,
+   "summary_zh": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台窗口操作桌面应用，不打扰前台的指针和键盘，并在接触每个新应用前先征询用户同意。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra 用 Blender 复原水晶宫 —— GPT-6.3 Astra 用 Blender 复原水晶宫",
+   "url": "https://www.bestblogs.dev/status/2131472708349436365?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 2.028,
+   "summary_zh": "GPT-6.3 Astra 用 Blender 复原水晶宫，展示其音视频理解与 3D 建模能力。用户期待用于圆明园等历史遗迹重建，凸显 AI 在多模态处理与动画理解上的进展。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "OpenAI 发布 GPT-6.3 Astra：三倍额度降价，新增音视频原生支持",
+   "url": "https://www.bestblogs.dev/status/2131470490195697806?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 6.026,
+   "summary_zh": "OpenAI 发布 GPT-6.3 Astra，订阅用户额度提升 3 倍、API 价格不变，新增音视频原生支持。模型在 9 项基准测试中 7 项第一，生成速度提升 25%，安全性能也有所增强。",
+   "source_count": 2,
+   "sources": [
+    "BestBlogs",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+   "url": "https://x.com/arena/status/2131467704590856192",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 4.038,
+   "summary_zh": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra —— OpenAI推出GPT-6.3 Astra 性能超竞品成本更低",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "cat": "AI新闻",
+   "date": "2026-12-11",
+   "score": 80,
+   "rank": 2.034,
+   "summary_zh": "OpenAI推出GPT-6.3 Astra，性能超越Gemini 4 Neon和Claude Fable 5.2，成本仅为后者十分之一。",
+   "source_count": 1,
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "Anthropic 内部演讲：技术乐观与适度恐惧的 AI 研发哲学",
+   "url": "https://www.bestblogs.dev/status/2131462196211097884?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 0.034,
+   "summary_zh": "Anthropic 联合创始人 Jack Clark 在演讲中指出，AI 公司需保持技术乐观与适度恐惧的双重心态。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "使用 AI 编码智能体（Claude Code、Codex、Cursor、Antigravity）构建 Android 应用 | Android agentic developer | Android Developers —— Google 推出 AI 编码智能体工具生态",
+   "url": "https://www.bestblogs.dev/article/223929b6a8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 75,
+   "rank": 6.029,
+   "summary_zh": "Google 推出 AI 编码智能体工具生态，集成 Claude Code、Codex、Cursor、Antigravity 等，支持 Android Studio、AI Studio 和 CLI。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI for UX: Getting Started with 6 Core Proficiencies —— UX设计师应用AI工具的6项核心能力",
+   "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 7.03,
+   "summary_zh": "文章提出6项AI核心能力，帮助UX设计师高效应用AI工具。建议从高频低精度任务入手，如自动生成占位文本。选择合适工具时，应根据任务需求匹配不同环境，如独立应用或嵌入式插件，提升工作效率。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+   "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "Nielsen Norman Group发布2026年十大UX学习指南和术语表，涵盖用户研究、可用性测试等主题，帮助从业者系统掌握UX知识。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "Agent 流派的悖论：企业永恒的硬约束与实体化工作流的兴亡",
+   "url": "https://www.bestblogs.dev/status/2131428772603957333?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 3.036,
+   "summary_zh": "作者指出企业级场景中硬约束是永久需求，真正的机会在于将静态流程转化为可控工作流。随着Agent能力提升，基于状态机和权限门禁的Agentic Workflow将更不可替代。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "彻底治好 AI 的“廉价审美”！10 个高星开源神器一次性盘透：本地配音、安全审计、编程工作台全齐了",
+   "url": "https://www.bestblogs.dev/article/17b31f9376?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 7.023,
+   "summary_zh": "10 个高星开源 AI 工具上线，涵盖审美优化、编程提效、音视频创作等场景。Impeccable 等工具可消除 AI 生成内容的廉价感，本地免费运行，适合设计师和开发者提升工作效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+   "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 3.044,
+   "summary_zh": "业务人员用自然语言搭建Agent，技术团队负责数据治理与系统集成。Quick工作坊通过协作实践，帮助业务与技术明确分工，提升AI项目落地效率。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Claude 驱动 Kling 4.5 Preview 生成《天柱》日本高达动画片段",
+   "url": "https://www.bestblogs.dev/status/2131410134723383471?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 1.034,
+   "summary_zh": "用户用 Claude 驱动 Kling 4.5 Preview 生成《天柱》高达动画片段，还原了机甲操控等细节。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Dario Amodei 想要杀死开放权重模型",
+   "url": "https://www.solidot.org/story?sid=86148",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 2.03,
+   "summary_zh": "美国两党议员提出 TRACE Act，要求 Hugging Face 和 GitHub 等平台对托管的特定模型用户进行注册，法案明显针对开放权重模型。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 5.03,
+   "summary_zh": "货拉拉HClaw平台从个人助理演进为企业级Agent，强调自主性、安全性与易用性，集成系统CLI与SkillHub，支持SubAgent与动态流程。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+   "url": "https://www.qbitai.com/2026/12/516571.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 7.03,
+   "summary_zh": "商汤开源实时交互数字人模型SenseNova Realita，支持24小时连续生成视频，动作指令每0.7秒更新一次。对产品设计者而言，可实现直播中实时修改画面元素，提升数字人互动性与场景适应性。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+   "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 5.022,
+   "summary_zh": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付和城市伴游功能，覆盖全国5A景区。用户可通过虹膜核验完成支付，AI伴游提供实时讲解和互动问答，提升文旅体验。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 5.021,
+   "summary_zh": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "How COMMENT commandeered your Instagram feed —— Instagram网红用关键词评论引导粉丝互动",
+   "url": "https://www.fastcompany.com/91646353/how-comment-commandeered-your-instagram-feed?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 1.04,
+   "summary_zh": "Instagram上，网红要求粉丝评论关键词获取内容或产品，如“ABS”“DIVORCE”“CHICKEN”。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
+   "url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
+   "source": "雷峰网",
+   "cat": "AI新闻",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 1.037,
+   "summary_zh": "美国《TRACE法案》要求Hugging Face等平台对下载部分开源AI模型实施实名制，违规最高罚5万美元。中国顶尖开源模型被列管，引发开发者和Hugging Face创始人强烈反对，认为会打击开源协作热情。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "Watching users is how you make products better —— 观察用户使用过程，发现产品设计缺陷",
+   "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 8.033,
+   "summary_zh": "作者指出，多数公司未充分观察用户使用产品，导致设计缺陷。观察用户能发现真实问题，如Web Origami的改版即源于此。建议产品设计者主动邀请用户参与测试，关注其使用过程，不打断其操作，以获取有效反馈。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "The human-centered approach designers bring to AI evals —— 设计师参与AI评估：Figma用1000案例定义好标准",
+   "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 4.038,
+   "summary_zh": "设计师应参与AI评估标准制定，以用户视角定义“好”的标准。Figma在评估AI工具Make时，让设计师和产品经理参与测试，收集1000个案例，从功能和体验两方面打分，影响产品设计。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "Do readability scores actually measure readability? —— 可读性评分是否真正衡量可读性？",
+   "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 70,
+   "rank": 3.043,
+   "summary_zh": "文章分析了可读性评分的计算方式，如Flesch阅读易读性评分和Gunning Fog指数，指出它们通过句子长度和词汇复杂度评估文本难度。对设计师而言，了解这些指标有助于优化内容，提升不同阅读水平用户的理解度。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+   "url": "https://www.qbitai.com/2026/12/516554.html",
+   "source": "量子位",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 5.025,
+   "summary_zh": "网易有道CEO周枫指出，2026年编程、视频生产与数学研究领域已实现生产力AI突破，形成以Harness为入口的第二代AI形态。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences —— 从扁平设计到交互体验：提升界面互动性的设计演变",
+   "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+   "source": "Smashing Magazine",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "rank": 4.037,
+   "summary_zh": "文章探讨了从扁平设计到交互体验的演变，分析了不同设计风格（如拟物、扁平、新拟物、玻璃拟物等）的适用场景及结合方式，帮助设计师提升界面的互动性与可访问性。",
+   "source_count": 1,
+   "sources": [
+    "Smashing Magazine"
+   ]
+  }
+ ]
+}

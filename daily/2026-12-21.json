@@ -1,0 +1,261 @@
+{
+ "day": "2026-12-21",
+ "generated_at": "2026-12-21 07:15",
+ "scanned": 221,
+ "count": 18,
+ "digest": "Canva Docs 通过模板设计降低非设计师使用门槛，同时保持与平台其他工具的一致性，强调文档、海报与影片间的场景适配与交互统一。与此同时，Gemini Helium 虽具备成本优势，但频繁重试影响用户体验设计，凸显了产品设计者在权衡效率与成本之间的挑战。两者共同指向一个趋势：AI 产品在提升易用性的同时，必须兼顾交互效率与一致性，才能真正实现用户友好。\nAI 付费市场正向垂直领域高价值订阅服务倾斜，客单价是消费级产品的 17 倍，留存率高出 3.2 倍，背后依赖权限管理、知识图谱和混合云架构等技术支撑。与此同时，零犀科技以行业智能体为切入点，将 AI 企业服务从卖工具转向交付可验证的业务成果，如真实订单和保费增量。这表明，AI 产品设计正从通用能力转向更聚焦的业务场景，通过技术与业务深度结合实现价值兑现。",
+ "items": [
+  {
+   "title": "互联网产品经理：体系、方法与实践",
+   "url": "https://www.bestblogs.dev/article/d3fd580444?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 70,
+   "rank": 5.024,
+   "summary_zh": "课程系统梳理互联网产品经理全流程方法，涵盖产品发现、设计、运营等六大模块，结合百度、360实战案例，强调科学工具与创造性思维结合，帮助学习者掌握产品工作闭环体系。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "自然用户体验设计-清华大学未来实验室",
+   "url": "https://www.bestblogs.dev/article/c706766d7e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 3.029,
+   "summary_zh": "清华大学未来实验室研究通过触觉反馈提升手机和平板键盘交互体验，利用振动模拟真实按键感，增强用户感知。触觉反馈可帮助用户识别通知，建立触感评价体系，优化振动信号与主观体验匹配。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "一文带你全方位了解用户体验设计_叉烧鱼_-站酷 ZCOOL",
+   "url": "https://www.bestblogs.dev/article/c8b245b8bb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 2.032,
+   "summary_zh": "文章系统阐述用户体验设计的5个层级，强调改版时应聚焦单一层级。设计能增强产品竞争力、降低风险，并优化内部工作流，提升团队效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 个人助手未来产品形态和主要玩家的分析与预测",
+   "url": "https://www.bestblogs.dev/article/89755a41c6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 90,
+   "rank": 6.017,
+   "summary_zh": "AI 个人助手将经历垂直助手、综合助手+专业助手、数据主权分离三阶段。当前垂直助手已启动，微信具备综合助手潜力，数据主权分离或需 3-5 年实现。对产品设计者而言，需关注跨平台互通与用户数据所有权问题。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "小天 · 你的随身 AI",
+   "url": "https://www.bestblogs.dev/article/0c054c4d3d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 2.027,
+   "summary_zh": "小天是随身AI助手，通过引导用户讲述故事并生成绘本，展现AI在创作协作中的潜力。用户与AI共同完成文字到图像的转化，增强情感连接，同时强调隐私合规的重要性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Canva Docs 从零到一，如何兼顾文档体验和平台一致性",
+   "url": "https://www.bestblogs.dev/video/54c8a7de6e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 6.02,
+   "summary_zh": "Canva Docs 通过模板帮助非设计师快速上手，同时保持与平台其他工具的一致性。设计师需在文档、海报和影片间平衡共用素材与场景适配，确保交互熟悉度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "张小珺 Jùn｜商业访谈录",
+   "url": "https://www.bestblogs.dev/article/ac33bfba70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 70,
+   "rank": 1.025,
+   "summary_zh": "张小珺商业访谈录讨论AI执行成本趋近于零，创意与资本成为新核心竞争力。Token支出激增，供应链紧张，Personal Agent成新入口赛道，RSI是模型竞争关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "用电影助手理解 LLM、推理模型和 Agent",
+   "url": "https://www.bestblogs.dev/video/f4dc364b78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 5.02,
+   "summary_zh": "文章用电影助手案例，说明LLM生成答案、推理模型比较选项、Agent调用工具查询实时排片的差异。设计产品时需考虑工具调用、约束倒推规划、反馈调整流程，以提升智能体的实用性和准确性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "对话 Manus 肖弘：Manus 和 Monica 诞生背后，创始人的完整思考 - 智源社区",
+   "url": "https://www.bestblogs.dev/article/cf1e451d84?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 3.03,
+   "summary_zh": "Manus AI 创始人肖弘在访谈中提到，AI 应用公司应提前预判模型能力升级方向，构建应用。他强调 Agent 产品需异步化，模拟人类多轮交互，并指出 OpenAI 在用户体验上存在差距。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "对话朱啸虎：AI 创业者要堂堂正正做一家中国公司，“装”是没用的-品玩",
+   "url": "https://www.bestblogs.dev/article/bfa5222046?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 70,
+   "rank": 2.024,
+   "summary_zh": "朱啸虎在对话中强调，AI创业者应堂堂正正做中国公司，避免依赖大厂补贴。他指出开源AI是趋势，中国模型正追赶美国闭源模型，创业者需在技术、市场、团队建设上实现突破，以长期眼光应对AI时代快速变化。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "对话明略创始人吴明辉：怎样判断一个 AI 创业者还在牌桌上？",
+   "url": "https://www.bestblogs.dev/article/ed6151556b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 70,
+   "rank": 1.024,
+   "summary_zh": "吴明辉认为，AI 创业者是否持续发表论文是判断其技术实力的关键。AI 公司的护城河在于自研模型、数据积累和 Agent 运营思维，垂直领域模型比通用模型更具商业化价值。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 付费市场新趋势：垂直领域高价值订阅的崛起",
+   "url": "https://www.bestblogs.dev/article/8d64b380df?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 70,
+   "rank": 6.019,
+   "summary_zh": "AI付费市场出现垂直领域高价值订阅服务，客单价是消费级产品的17倍，留存率高出3.2倍。其依赖权限管理、知识图谱、可解释性AI和混合云架构等技术支撑，为企业级AI产品提供高利润增长路径。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "结果定价重塑 AI 企业服务：零犀科技以行业智能体兑现可验证业务成果 - IT 之家",
+   "url": "https://www.bestblogs.dev/article/978b3914d3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 4.026,
+   "summary_zh": "零犀科技推出行业智能体，以真实订单和保费增量作为价值衡量标准，实现AI企业服务从卖工具到交付可验证业务成果的转变。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Mini-Vibe Check: Gemini Helium Is Light on Cost, Heavy on Follow-up —— Gemini Helium 成本低但需频繁重试，影响用户体验设计",
+   "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 70,
+   "rank": 5.022,
+   "summary_zh": "谷歌新AI模型Gemini Helium在基准测试中以约三分之一成本与Claude Opus 5.5持平，但需频繁重试。对产品设计者而言，成本优势需权衡交互效率，影响用户体验设计。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "The rules we cite but never read —— 设计中常被误用的规则：核实引用，避免以偏概全",
+   "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 75,
+   "rank": 3.028,
+   "summary_zh": "文章指出，设计中常引用但未验证的规则可能误导实践。例如，作者误将研究结论简化为‘女性佩戴珠宝反映婚恋状态’，实际数据仅显示已婚女性佩戴数量较少。对设计师而言，需核实引用规则的准确性，避免以偏概全。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+   "url": "https://www.qbitai.com/2026/12/518025.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-20",
+   "score": 85,
+   "rank": 2.025,
+   "summary_zh": "赛力斯推出四足机器人Brio，继承4S店机器人R11实战经验，具备自主跟随、环境感知与多模态交互能力，能适应家庭与户外场景。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "X观点｜初创团队可从零设计AI代理工作流，而大企业需改造现有流程，效率差距可能达10…",
+   "url": "https://x.com/levie/status/2134492217263935788",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "summary_zh": "初创团队可从零设计AI代理工作流，而大企业需改造现有流程，效率差距可能达10-20倍。AI原生团队能全面利用技术进步，传统企业则难以同步提升。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 291,
+   "rank": 3.03
+  },
+  {
+   "title": "X观点｜日月潭屏保升级为开放世界多人游戏，含车辆、船只、实时天气、配音、支线任务、电…",
+   "url": "https://x.com/ryolu_/status/2134499713105920390",
+   "source": "X · @ryolu_",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-20",
+   "score": 85,
+   "summary_zh": "日月潭屏保升级为开放世界多人游戏，含车辆、船只、实时天气、配音、支线任务、电台和9款应用，由GPT-6.3构建。设计师可参考其浏览器端实现方式，探索AI在交互设计中的应用。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 126,
+   "rank": 3.03
+  }
+ ]
+}

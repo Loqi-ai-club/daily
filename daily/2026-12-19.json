@@ -1,0 +1,403 @@
+{
+ "day": "2026-12-19",
+ "generated_at": "2026-12-19 07:20",
+ "scanned": 255,
+ "count": 28,
+ "digest": "今天 AI 在企业级应用和设计流程中的落地趋势尤为明显。FlashTable 通过像素级样式识别和语义解析，提升了表单开发效率，展示了垂直 AI 在限定场景中实现高准确率与安全可控的潜力。与此同时，Jeetu Patel 提出的 AI 产品构建规则，强调以用户为中心和设计细节的重要性，为设计师在 AI 产品中融入人性化体验提供了方向。两者的结合表明，企业级 AI 不仅要追求效率，还需在设计层面建立统一语言，以推动跨团队协作。",
+ "items": [
+  {
+   "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+   "url": "https://x.com/janleike/status/2134043129854714321",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 2.033,
+   "summary_zh": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "The Year AI Got a Job —— Every团队：AI不会取代人类，而是提升工作效率",
+   "url": "https://every.to/p/the-year-ai-got-a-job",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 2.035,
+   "summary_zh": "Every团队记录了一年使用AI的实践，发现AI不会取代人类，而是帮助人类发挥最大潜力。团队开发了多个AI工具，发现AI在提升工作效率、辅助决策方面有显著效果，但实际应用中仍存在许多挑战和误解。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
+   "url": "https://x.com/adocomplete/status/2134000754390171915",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 4.033,
+   "summary_zh": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Ep.07 对话前游戏大厂 AI 负责人 Rolan，聊聊 AI 游戏的落地进展与 AI+RPG 的想象空间 | 机核 GCORES",
+   "url": "https://www.bestblogs.dev/article/19f4f945ad?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 3.035,
+   "summary_zh": "前游戏大厂AI负责人Rolan分享AI在游戏中的应用进展，包括2017年强化学习成熟、2021年ChatGPT3推动自然语言处理变革。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2025 最火的 10 个 AI 开源项目",
+   "url": "https://www.bestblogs.dev/article/b47461090c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 7.019,
+   "summary_zh": "2025 年 10 个热门 AI 开源项目包括 n8n、Ollama 等，代表三大范式转移：主权 AI、系统编排、Agentic AI。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "百融智能",
+   "url": "https://www.bestblogs.dev/article/37d32ba77e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 2.03,
+   "summary_zh": "百融智能推出硅碳共治生产力体系，自研百工AgentOS、结果云与多模态大模型，实现RaaS服务，覆盖数十万员工与数千政企客户。公司构建AI Native学习体系，打造AI赋能的扁平化办公生态。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "8 Design Skills to Make AI UI Beautiful —— 个设计技能和GitHub资源，提升AI生成UI的美观度",
+   "url": "https://www.bestblogs.dev/status/2133994957484482924?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 5.034,
+   "summary_zh": "推荐8个设计技能和GitHub仓库，提升AI生成UI的美观度，包含设计原则、模板和动画细节。设计师可参考这些资源优化AI界面视觉效果。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "生成式 AI 应用：六大工具全面提升营销效率与创意 - AI 应用学习｜104 学习",
+   "url": "https://www.bestblogs.dev/article/b57405cada?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 6.031,
+   "summary_zh": "生成式 AI 在营销领域有六大应用场景，包括文字处理、简报制作、图像生成等，可提升效率与创意。营销人员需结合工作流程选择工具，并建立标准化操作，以实现可持续协作。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "生成式 AI 效率工具分类、原理与选型指南-百度开发者中心",
+   "url": "https://www.bestblogs.dev/article/8d041563d6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 5.036,
+   "summary_zh": "文章分类生成式AI效率工具，解释其原理与应用场景，并提供选型建议。对产品设计者而言，需关注工具准确性、数据合规、集成成本及使用边界，以确保安全可控的AI应用。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 在企业级应用中的务实落地：从代码生成到垂直场景表单识别的效率与安全平衡",
+   "url": "https://www.bestblogs.dev/article/542e9977f1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 8.026,
+   "summary_zh": "FlashTable 通过像素级样式识别、语义解析和组件推荐，提升表单开发效率。垂直 AI 在限定场景中实现高准确率与安全可控，适合企业级应用。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "通用 AI 助手走向大众，垂直 Agent 的机遇藏在哪里？｜对话小影科技韩晟 S10E35",
+   "url": "https://www.bestblogs.dev/article/a40fc61759?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 2.041,
+   "summary_zh": "通用AI助手与垂直Agent分工协作，AI视频工具降低创作门槛，小影科技通过自研模型和本地化运营提升竞争力。垂直Agent在专业任务中发挥关键作用，助力用户从记录生活转向内容创作与变现。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "ai-agents-from-zero/27-Skills 技能与 AI 编程工具实践.md at main · didilili/ai-agents-from-zero —— Agent Skills：AI 编程工具中的能力封装与实践",
+   "url": "https://www.bestblogs.dev/article/632c04a16a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 75,
+   "rank": 6.031,
+   "summary_zh": "文章系统阐述了Agent Skills的核心概念、目录结构、元数据规范及渐进式加载机制，并介绍了其在Codex、Cursor等AI编程工具中的实践方法，帮助开发者将可复用任务封装为能力包。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Top 10 UX Articles of 2026 —— 年UX领域关注AI对设计流程的影响",
+   "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 90,
+   "rank": 8.02,
+   "summary_zh": "2026年UX领域关注AI对设计流程的影响，如AI生成设计、聊天机器人设计指南等。设计师需适应AI工具，提升效率，同时注意AI生成数据的局限性与人性化设计的潜在风险。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API —— Gemini Helium 全球推送，覆盖 App",
+   "url": "https://x.com/GoogleAI/status/2133964673212895362",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-18",
+   "score": 80,
+   "rank": 1.033,
+   "summary_zh": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型 —— Google DeepMind 推出 Gemini 新模型 成为",
+   "url": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 4.028,
+   "summary_zh": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+   "url": "https://x.com/OpenAI/status/2133960985832759588",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 4.039,
+   "summary_zh": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Introducing Gemini Helium —— 介绍 Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "Google The Keyword",
+   "cat": "AI新闻",
+   "date": "2026-12-18",
+   "score": 80,
+   "rank": 5.031,
+   "summary_zh": "Google 推出 Gemini Helium，相比 Gemini Hydrogen，输出 token 减少 40%，成本降低 20%-30%，编码速度提升 2 倍。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era —— Google 2026 年 AI 研究突破",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google The Keyword",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 0.028,
+   "summary_zh": "Google 2026 年 AI 研究取得多项突破，包括 Gemini Helium、Titanium 等新模型，提升效率与安全性。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Courtesy —— Slack 推出 AI 助手 Viktor，跨 9800+ 工具协作",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/xhihnb1onrnssumqizdcso4xaerjtf0ihw09jnck.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-18",
+   "score": 90,
+   "rank": 4.036,
+   "summary_zh": "Slack 推出 AI 助手 Viktor，可在 Slack、Teams 和邮件中跨 9800+ 工具协作。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "Jeetu Patel’s 10 rules for building AI products at scale —— Jeetu Patel 提出构建 AI 产品 10 条规则",
+   "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+   "source": "Figma Blog",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 85,
+   "rank": 6.035,
+   "summary_zh": "Jeetu Patel 提出构建 AI 产品的 10 条规则，强调以用户为中心、重视设计细节、建立统一语言。对产品设计者意味着：需深入用户情感，推动跨团队协作，提升设计影响力。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+   "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 75,
+   "rank": 3.031,
+   "summary_zh": "多位设计师讨论 AI 助理是否真正提升自由度，认为其应帮助用户探索需求而非执行任务。张帆提出 AI 应作为「第二大脑」，扩展思考能力，而非替代人类决策。未来界面需支持多模态交互，同时保障隐私与用户控制权。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+   "url": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 1.041,
+   "summary_zh": "ChatGPT 回应博主提问，称过度追求学习和规划可能让年轻人陷入‘伪进步’陷阱，五年后仍无成果。对设计师而言，AI 可能诱导用户陷入虚假成就感，需警惕其‘先射箭，后画靶’的倾向性回答。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+   "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 6.031,
+   "summary_zh": "云图知行放弃地面采集，用AI生成全球地图。通过多源数据融合，以低成本生成高质量地图，适应不同国家语言、交通规则等。对产品设计者意味着地图生产方式变革，降低全球地图覆盖与更新成本。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
+   "url": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
+   "source": "雷峰网",
+   "cat": "AI新闻",
+   "date": "2026-12-18",
+   "score": 70,
+   "rank": 1.034,
+   "summary_zh": "Seedance 视频生成模型在 FORCE 大会展示高动态画面、长镜头一致性等能力，与 Seedream 等组成多模态矩阵。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "How to lose a streak of loyal users —— Duolingo AI转型致忠诚用户流失",
+   "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 75,
+   "rank": 4.03,
+   "summary_zh": "Duolingo因AI转型引发用户不满，忠诚用户流失。其2025年备忘录显示，AI将取代外包工作并影响绩效考核，可能损害用户信任。对产品设计者而言，技术升级需平衡效率与用户体验，避免牺牲核心价值。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT —— ChatGPT 推出 Intelligent UI 系统，支持自定义交互界面",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-18",
+   "score": 90,
+   "rank": 7.024,
+   "summary_zh": "ChatGPT 推出 Intelligent UI 系统，支持更丰富的交互界面。新系统允许模型生成自定义 UI，提升回答的可视化和互动性，适用于复杂任务和数据展示。",
+   "source_count": 2,
+   "sources": [
+    "OpenAI",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video —— OpenAI 推出支持全双工视频的 GPT-Live-1.2",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "cat": "AI工具",
+   "date": "2026-12-18",
+   "score": 80,
+   "rank": 2.039,
+   "summary_zh": "OpenAI 推出 GPT-Live-1.2，支持全双工视频，可实时听、说、看，适用于指导组装、翻译等场景。新增 15 种语音，开发者可通过 API 使用，提升多语言交互体验。",
+   "source_count": 2,
+   "sources": [
+    "OpenAI",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "X观点｜Vercel Workflows 现支持无限复杂流程，如 AI 棋局对弈",
+   "url": "https://x.com/rauchg/status/2133712718234583402",
+   "source": "X · @rauchg",
+   "cat": "AI工具",
+   "date": "2026-12-17",
+   "score": 85,
+   "summary_zh": "Vercel Workflows 现支持无限复杂流程，如 AI 棋局对弈。QuickJS 快照技术实现零开销无限步骤，提升基础设施性能，降低延迟和启动开销，适合需要长期运行的高可靠性应用。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 108,
+   "rank": 4.033
+  }
+ ]
+}

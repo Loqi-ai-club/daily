@@ -1,0 +1,457 @@
+{
+ "day": "2026-12-23",
+ "generated_at": "2026-12-23 07:20",
+ "scanned": 290,
+ "count": 32,
+ "digest": "今天的设计领域 AI 工具更新频繁，尤其在前端设计和协作效率上取得进展。UI UX Pro Max 插件为 Claude Code 提供了 57 种 UI 风格和 95 个配色方案，通过六步流程自动生成符合规范的前端代码，帮助设计师减少重复劳动。与此同时，Wispr Flow 通过将口头思考转化为结构化文本，提升设计师在 AI 模型中生成清晰指令的效率，这两项工具共同指向了 AI 在设计流程中辅助创意表达和代码实现的潜力。\n在产品策略和用户研究方面，AI 正在推动方法论的升级。五问诊断法为设计师构建用户可控的 AI 推荐系统提供了框架，帮助用户基于证据和控制做出决策；九宫格产品战略画布则帮助团队在资源有限的情况下明确取舍，区分长期与短期指标。这些方法论的提出，结合 AI 在代码任务中的优异表现，表明 AI 不仅在执行层面发挥作用，也正在重塑产品决策与用户研究的逻辑。",
+ "items": [
+  {
+   "title": "产品表达 · 策略与取舍｜晓峰 · AI × 营销实战",
+   "url": "https://bestblogs.dev/article/8e49c7be33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 6.038,
+   "summary_zh": "文章梳理产品表达中的核心概念与方法论，强调价值主张、竞品分析、RICE 和 Kano 模型在决策中的作用。对产品设计者而言，提供清晰框架，帮助量化需求优先级，明确差异化方向。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "产品策略先做取舍的 Skill · product-strategy · iSkills.cc —— 九宫格产品战略画布：资源有限时如何明确取舍",
+   "url": "https://bestblogs.dev/article/e9383780d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 75,
+   "rank": 4.031,
+   "summary_zh": "九宫格产品战略画布包含愿景、价值主张等六个维度，帮助团队在资源有限时明确取舍。强调需具体排除不做的市场和功能，并区分长期与短期指标，确保策略聚焦。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "How to get an design approved that still holds two weeks later —— 设计获批准两周后被推翻，87%设计师曾遇此问题",
+   "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 75,
+   "rank": 6.027,
+   "summary_zh": "设计被批准后两周被推翻，设计师需重新修改。87%的设计师曾遇此问题，因初期审批缺乏明确标准，导致后续反复。设计师应推动建立清晰的评审流程和文档记录，确保设计决策有据可依。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Goodbye Arc —— Arc 浏览器将于 2026 年 12 月 22 日停止支持 M",
+   "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 75,
+   "rank": 1.032,
+   "summary_zh": "Arc 浏览器将于 2026 年 12 月 22 日停止支持 Mac 和 Windows 系统。用户怀念其个性化功能，如颜色选择器，这些细节让用户感到产品是“自己的”。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "康泰生物｜生物医药上市公司网站改版案例，助力中国疫苗头部企业官网焕新",
+   "url": "https://bestblogs.dev/article/117f6eba1b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 5.03,
+   "summary_zh": "深圳华汉为康泰生物改版官网，采用「康泰青果绿」主色及细胞、分子等品牌元素构建视觉系统，提升品牌渗透率210%与访问时长3.2倍。信息架构优化后，关键信息触达效率超行业基准47%，确立生物医疗行业官网新范式。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude Code 常见工作流程完整教程",
+   "url": "https://bestblogs.dev/article/496b756063?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 75,
+   "rank": 4.035,
+   "summary_zh": "Claude Code 提供 12 种核心工作流程，包括代码库理解、调试、重构、测试、文档生成等。开发者可利用其提升 AI 辅助编程效率，例如通过图像分析 UI、使用 Unix 管道集成脚本、创建自定义命令等。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude Code 团队如何进行代码审查——读后感",
+   "url": "https://bestblogs.dev/article/71af907bdd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 70,
+   "rank": 2.031,
+   "summary_zh": "Claude Code 团队采用 AI 初审 + 人类终审的代码审查模式，AI 负责验证，人类专注高风险变更。提交者需对 AI 生成代码负责，并利用 AI 保持项目理解。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "实测个人智能体：从交互革新到生产力跃迁的深度实践",
+   "url": "https://bestblogs.dev/article/82902d05b9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 6.028,
+   "summary_zh": "某云厂商个人智能体实测显示，文本生成成功率92%，跨应用抓取85%，但存在上下文理解不足、多模态延迟4.2秒等问题。建议企业分三阶段落地，优化方向包括知识图谱混合架构与动态权限控制。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "OpenAI Skydive 拆解与实测：动嘴让 AI 操作电脑，19 分钟跑完发帖、画图、发消息",
+   "url": "https://bestblogs.dev/article/bdba1f362c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 90,
+   "rank": 2.036,
+   "summary_zh": "OpenAI 推出 Skydive 功能，让 AI 通过实时视频和音频流操作 Mac，19 分钟完成发帖、画图等任务。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Cursor 前产品负责人分享智能体长期运行拆解",
+   "url": "https://bestblogs.dev/status/2135489243652686265?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 4.028,
+   "summary_zh": "Cursor前产品负责人Lee Robinson在斯坦福CS146S讲座中，分享了如何设计能连续运行数周甚至数月的常驻型智能体，强调其架构与实现要点，为长期运行的AI代理提供参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude artifacts 支持调用摄像头和麦克风构建交互应用",
+   "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 4.029,
+   "summary_zh": "Claude 的 artifacts 现已支持使用摄像头和麦克风，可构建跟随动作、响应语音、对音乐作出反应等应用。每个 artifact 会先请求权限再访问，功能已在网页端和桌面端向所有方案开放，Enterprise 需主动开启。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "用户研究怎么做：从问题定义到结论落地的实务框架 - 智拓邦",
+   "url": "https://bestblogs.dev/article/79adfa071e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 90,
+   "rank": 6.032,
+   "summary_zh": "文章提出用户研究实务框架，从明确决策问题到转化结论，强调聚焦需求、匹配方法、控制样本、嵌入产品节奏。研究需贯穿产品流程，分析时结构化标签素材、统计问题频次，并区分事实与推断，避免常见误区。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "77 个 AI 游戏开发 Skills 全流程覆盖",
+   "url": "https://bestblogs.dev/status/2135456085448241270?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 3.04,
+   "summary_zh": "GitHub 仓库整理 77 个 AI 游戏开发技能，按引擎、系统、类型、发布分类，适配 Codex 等工具，支持中文提需求生成全流程。降低非专业开发者门槛，实现从想法到可玩原型的快速开发。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "AIHOT",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 70,
+   "rank": 4.033,
+   "summary_zh": "Google DeepMind VP Melvin Johnson 在访谈中讲解 Gemini Neon 和新发布的 Gemini Helium 的后训练方法，包括重建编码与 agent 数据、评测管线，以及超过 100,000 名 Google 工程师的 agent-first 内部反馈流程。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra —— OpenAI推出GPT-6.3 Astra，增强金融分析能力",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 2.034,
+   "summary_zh": "OpenAI推出GPT-6.3 Astra，提升金融推理与搜索能力。新增公司筛选器、LSEG共识数据和Grata私企数据，帮助投资者精准分析。",
+   "source_count": 1,
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "AI 创业一年复盘：第一次 Build 的成就感，是创业最大的幻觉",
+   "url": "https://bestblogs.dev/article/d70a4eabba?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 70,
+   "rank": 0.041,
+   "summary_zh": "AI 创业者复盘一年经历，指出快速 Build 带来的成就感是幻觉，实际面临技术债务、产品维护与组织变革等挑战。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2026 年 7 月人工智能模型报告：Kimi、DeepSeek、Qwen、Gemini、GPT 和 Claude —— 年7月AI模型报告：GPT-5.6、Claude Fable 5已发布",
+   "url": "https://bestblogs.dev/article/fb37bdf283?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 1.026,
+   "summary_zh": "2026年7月AI模型报告显示，GPT-5.6、Claude Fable 5已全面可用，Kimi K3、DeepSeek V4等仍处于预览阶段。算力不足和成本评估是主要挑战，建议采用模型组合策略以提升系统韧性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AIPM-Wiki/docs/02-pm-skills/cost-and-tech/ai-pricing-and-monetization.md at main · archlizheng/AIPM-Wiki —— AI产品定价与商业化决策框架：五种模式与成本估算",
+   "url": "https://bestblogs.dev/article/36144cb468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 70,
+   "rank": 3.027,
+   "summary_zh": "文章提供AI产品定价与商业化决策框架，涵盖五种定价模式、成本估算及免费层设计。明确用户价值与成本结构是关键，建议避免Token透传，改用额度包月等更可预期的计费方式。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Zendesk Outcome AI Platform GTM 案例与商业化观察 —— Zendesk 推出 Outcome AI 平台，按结果付费模式",
+   "url": "https://bestblogs.dev/article/5412472984?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 75,
+   "rank": 2.03,
+   "summary_zh": "Zendesk 推出 Outcome AI Platform，采用无限座席与按结果付费模式，客户为解决的问题付费。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 原生软件开发生命周期全流程实践：智能体驱动的高效开发指南",
+   "url": "https://bestblogs.dev/article/7d5e4ae595?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 70,
+   "rank": 7.032,
+   "summary_zh": "AI原生软件开发通过智能体工具重构六大环节，某金融团队交付周期从8周缩至3周，缺陷下降65%。智能体分三类，需适配场景，六环节指南提供具体实践方法。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "为什么 AI 写的前端总是'丑哭'？这个插件直接帮你搞定配色和布局",
+   "url": "https://bestblogs.dev/article/6a37256879?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 8.025,
+   "summary_zh": "开源插件 UI UX Pro Max 为 Claude Code 提供 57 种 UI 风格、95 个配色方案等设计资源，通过 6 步流程自动生成符合规范的前端代码，支持 React、Vue 等 8 …",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "theSVG：8100+ 开源图标库，全生态直连",
+   "url": "https://bestblogs.dev/status/2135439727671050592?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 6.043,
+   "summary_zh": "theSVG 提供 8100+ 图标、15000+ 变体，覆盖 AI、云服务等 150+ 类别，支持 Figma、VS Code 等工具直连，无需注册即可下载 SVG，满足设计师与开发者快速获取图标的需求。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "A new America.gov feature lets you change your name with a chatbot —— America.gov新增聊天机器人功能，用户可便捷改名",
+   "url": "https://www.fastcompany.com/91657792/a-new-america-gov-feature-lets-you-change-your-name-with-a-chatbot?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 2.036,
+   "summary_zh": "美国政府网站America.gov新增聊天机器人功能，用户可通过聊天bot更改姓名。该功能由社保局推出，适用于婚后改名人群，操作更便捷。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "Agent Panel：IDE 内原生多 Agent 协作框架 —— Agent Panel：IDE 内原生多 Agent 协作框架",
+   "url": "https://bestblogs.dev/status/2135423873889816649?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 75,
+   "rank": 6.025,
+   "summary_zh": "Agent Panel 是一个基于 Rust 的多 Agent 协作框架，支持 VS Code 等主流 IDE，单机可运行 200 个 Agent，具备跨机器路由和 Agent Mesh 能力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini —— 通用汽车与Google Cloud合作开发OnStar AI助手",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+   "source": "Google The Keyword",
+   "cat": "AI新闻",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 4.032,
+   "summary_zh": "通用汽车与Google Cloud合作，基于Gemini开发车载OnStar AI助手，支持自然对话、车辆控制及导航，2027年 Cadillac LYRIQ 首发。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Courtesy —— Wispr Flow：将口头思考转为结构化文本",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/q0cgoaf465vajhrvggeytxo8poajwzcd1ke765qj.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "Wispr Flow 将口头思考转化为结构化文本，可直接粘贴至 ChatGPT/Claude。它能清理冗余内容、添加标点并格式化思路，提升提示质量。设计师可快速生成清晰指令，无需重打字。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出 —— Google DeepMind 推出 AI 安全监督智能体",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 2.038,
+   "summary_zh": "Google DeepMind 发布安全监督智能体的早期评估和技术白皮书，该智能体在 Agent 执行动作前进行实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御方式。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Designing AI Recommendations Users Can Own —— 五问诊断法：帮助设计师构建用户可控的AI推荐系统",
+   "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+   "source": "Smashing Magazine",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 6.028,
+   "summary_zh": "文章提出五问诊断法，帮助设计师构建AI推荐系统，让用户基于证据、假设、影响、控制和理由做出决策，增强用户对推荐结果的掌控感。",
+   "source_count": 1,
+   "sources": [
+    "Smashing Magazine"
+   ]
+  },
+  {
+   "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+   "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-12-22",
+   "score": 85,
+   "rank": 3.033,
+   "summary_zh": "Kimi 推出 K3.2 Flash 模型，支持图片视频输入，优化国产芯片推理，价格仅为 K3.1 Pro 的 1/10。实测可完成 3D 网页、视频生成、代码编写等任务，性能接近旗舰模型，适合日常高频使用。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "X观点｜软件开发正经历变革，团队协作方式、开发周期和目标都在变化",
+   "url": "https://x.com/bcherny/status/2135160262756123032",
+   "source": "X · @bcherny",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-21",
+   "score": 70,
+   "summary_zh": "软件开发正经历变革，团队协作方式、开发周期和目标都在变化。Boris Cherny 认为，行业未来由从业者共同决定。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 5035,
+   "rank": 4.031
+  },
+  {
+   "title": "X观点｜Peter Yang 推荐 Opus 5.6 为最佳编码模型，Astra-6…",
+   "url": "https://x.com/petergyang/status/2135156368684495254",
+   "source": "X · @petergyang",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-21",
+   "score": 70,
+   "summary_zh": "Peter Yang 推荐 Opus 5.6 为最佳编码模型，Astra-6.3 在 3D 和设计方面表现突出，Neon 以个性和写作能力见长。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 260,
+   "rank": 4.031
+  },
+  {
+   "title": "X观点｜AI在代码相关任务中表现优异，将加速自动化进程",
+   "url": "https://x.com/levie/status/2135220766698537062",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-22",
+   "score": 75,
+   "summary_zh": "AI在代码相关任务中表现优异，将加速自动化进程。未来，软件生态将围绕代码能力构建，提升多个领域（如医疗、制造、游戏等）的生产力。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 210,
+   "rank": 4.031
+  }
+ ]
+}
