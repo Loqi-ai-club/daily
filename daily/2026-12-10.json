@@ -1,0 +1,376 @@
+{
+ "day": "2026-12-10",
+ "generated_at": "2026-12-10 07:18",
+ "scanned": 286,
+ "count": 26,
+ "digest": "网易有道上线了互动式讲题 Agent『欧拉讲题』，把搜题改成了分步讲解加追问。今天最值得关注的是《和平精英》联合 WorkBuddy 推出绿洲启元开发专家 AI，整合平台知识库与编辑器能力，生成符合规范的代码并自动调用编辑器操作，降低 UGC 开发成本，提升中小团队创作效率。Perplexity 也宣布可在单个 Project 中添加多个 Teammates，各自拥有独立指令和工具，用户给出目标后，多个 Teammates 会分工协作并决策，这表明 AI 工具正从单点辅助转向团队协作。两者都指向 AI 在创意开发中的角色升级，从执行者变为协作者。",
+ "items": [
+  {
+   "title": "Raising the bar on quality in Gemini Notebook —— Gemini Notebook升级：Gemini 4模型提升回答准确率93%",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 6.025,
+   "summary_zh": "Gemini Notebook升级，Gemini 4模型使回答准确率提升93%，数学计算和数据检索更可靠，复杂查询处理速度加快33%。新增控制功能，可禁用网络搜索并引用300本权威教材。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4 —— Google AI Ultra 订阅者可试点使用 Gemini",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 5.037,
+   "summary_zh": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。",
+   "source_count": 2,
+   "sources": [
+    "AIHOT",
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Vercel Board now supports MCP Events —— Vercel Board 现支持 MCP Events 实时事件通知",
+   "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+   "source": "Vercel",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 4.04,
+   "summary_zh": "Vercel Board 现支持 MCP Events，允许代理订阅看板、频道或线程，实时接收事件而非轮询。CI 失败时，通过签名 Webhook 通知代理，无需包含文本或附件。",
+   "source_count": 1,
+   "sources": [
+    "Vercel"
+   ]
+  },
+  {
+   "title": "AI slop has an author —— AI生成内容粗糙，责任在人类决策",
+   "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 2.036,
+   "summary_zh": "AI生成内容粗糙时，常被归咎于工具，但实际是人类决策的结果。设计师需意识到，AI只是执行者，内容质量取决于人类的提示与审核。明确责任归属，有助于提升AI协作设计的规范与标准。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Midjourney发布V9图像模型，新增4K放大、实时预览与thinking mode功能",
+   "url": "https://x.com/midjourney/status/2130759354194518145",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 3.033,
+   "summary_zh": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Google将Gemini Agent引入Gmail和Docs的商业化落地与竞争格局分析",
+   "url": "https://www.bestblogs.dev/status/2130726177279037717?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 90,
+   "rank": 6.032,
+   "summary_zh": "Google 将 Gemini Agent 集成至 Gmail、Docs 等，用户可设定目标后由 AI 自动处理邮件、生成文档，Business 版免费但有限额。",
+   "source_count": 3,
+   "sources": [
+    "BestBlogs",
+    "AIHOT",
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "huobao-drama开源项目实现短剧全流程自动生成",
+   "url": "https://www.bestblogs.dev/status/2130722897388023850?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 80,
+   "rank": 1.034,
+   "summary_zh": "huobao-drama 开源项目实现短剧全流程自动生成，单集几分钟即可完成。工具化后，传统依赖人力的短剧制作模式将被颠覆，行业产能和竞争格局可能发生变化。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Anthropic推出Claude Code云端定时任务，支持定时、GitHub事件和/fire API触发",
+   "url": "https://x.com/adocomplete/status/2130721797083664851",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 70,
+   "rank": 5.028,
+   "summary_zh": "Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Black Forest Labs发布FLUX 3.1 Video视频模型",
+   "url": "https://www.bestblogs.dev/status/2130717179326980441?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 70,
+   "rank": 2.025,
+   "summary_zh": "Black Forest Labs 推出 FLUX 3.1 Video 模型，支持生成 20 秒高质量视频，官网提供 1500 积分免费体验，后续将提供 API 服务且定价具竞争力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Perplexity支持在一个Project中添加多个Teammates协作",
+   "url": "https://x.com/perplexity_ai/status/2130710815858950333",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 7.022,
+   "summary_zh": "Perplexity 宣布可在一个 Project 中添加多个 Teammates，各自拥有独立的指令和工具。用户给出目标后，多个 Teammates 会分工、互相协作并在需要决策时拉入用户；Project 内所有人基于并编辑同一套文件和 artifacts。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "We’re co-designing an AI research assistant for policymakers. —— Google与南非合作开发AI政策助手Policy Compass",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source": "Google The Keyword",
+   "cat": "AI新闻",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 1.035,
+   "summary_zh": "Google与南非总统府及大学合作，开发AI政策助手Policy Compass，帮助政策制定者用真实数据评估政策影响。项目使用公开数据和地理模型，AI仅作为辅助工具，不替代决策者。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "OpenMontage开源项目实现AI全自动视频制作",
+   "url": "https://www.bestblogs.dev/status/2130707294623268900?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 5.036,
+   "summary_zh": "OpenMontage 是 GitHub Star 超 8.6 万的开源项目，能将 Claude Code 等 AI 代码模型转化为全自动视频制作链路，实现从素材检索到成片输出的全流程。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "利用Agent自动化打造X顶流账号的探讨",
+   "url": "https://www.bestblogs.dev/status/2130695767191130418?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 70,
+   "rank": 5.036,
+   "summary_zh": "利用 Grokbot 等 Agent 自动生成并发布内容，可打造 X 顶流账号，降低制作成本并稳定获取流量。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "国内用Claude的五条路，每条的坑都写清楚了",
+   "url": "https://www.bestblogs.dev/article/babe110f9a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 70,
+   "rank": 2.036,
+   "summary_zh": "国内使用 Claude 五种途径均存在账号封禁、密钥泄露等风险，建议改用国产模型如 DeepSeek、Kimi 等替代，规避地域限制及安全风险。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "提升AI应用效率的底层规律",
+   "url": "https://www.bestblogs.dev/status/2130688788254884275?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 75,
+   "rank": 3.029,
+   "summary_zh": "Anthropic 工程师公开 9 行提示语可完全激活 Claude Opus 5.5 性能，作者提炼出 AI 高效使用规律：少干预、多资源、明确需求。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "从使用插件到创造插件，体验JiuwenAgentOS的自我扩展能力",
+   "url": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 75,
+   "rank": 6.029,
+   "summary_zh": "JiuwenAgentOS 允许用户通过插件扩展功能，如使用 DuckDB 插件完成数据分析，或让 Agent 自主开发 Obsidian CLI 插件接入个人知识库。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "开源插件集成AI高频需求：Grok Bot、Muse、产物预览与空间清理",
+   "url": "https://www.bestblogs.dev/status/2130680870160011504?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 75,
+   "rank": 6.03,
+   "summary_zh": "开源插件集整合 Grok Bot、Muse、产物预览与空间清理，支持 0 Token 本地直连，降低 API 费用，提升 AI 工作效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "微软CEO纳德拉最新长文：智能有两大前沿，AI竞争的第二战场才刚刚开始（附全文）",
+   "url": "https://www.bestblogs.dev/article/9fd8819bc0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 70,
+   "rank": 4.03,
+   "summary_zh": "微软CEO纳德拉提出AI竞争的第二战场是高效利用智能创造经济价值，给出五步框架，并以联合利华和GitHub案例说明如何通过业务数据优化和模型协同降低成本。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "让AI帮忙做玩法，《和平精英》给开发者请来了一位技术专家",
+   "url": "https://www.bestblogs.dev/article/7a6dbc2962?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "《和平精英》联合 WorkBuddy 推出绿洲启元开发专家 AI，整合平台知识库与编辑器能力，生成符合规范的代码并自动调用编辑器操作，降低 UGC 开发成本，提升中小团队创作效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "从单点提效到组织效能：企业服务运营的Agent规模化实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 70,
+   "rank": 3.027,
+   "summary_zh": "商汤科技宋毅梁在AICon北京分享企业服务运营Agent规模化实践，涵盖经营问询Agent构建、多专家Agent协作与治理方案。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Image: Google Nano Banana 3\nMy biggest gripe with AI image tools has always been fixing stuff —— Google Nano Banana 3 修复 AI 图像工具缺陷",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/uhylkykr1dos95k2cbwickd2agb1k5sjq93h72mw.html#p5",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 90,
+   "rank": 6.035,
+   "summary_zh": "Google Nano Banana 3 修复 AI 图像工具的缺陷，用户可精准修改单个对象而不影响整体。新功能周二上线，适合需要局部调整的设计场景。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "Grok Build网页端体验提速：进入聊天快6.8倍",
+   "url": "https://x.com/mattyp/status/2130663042451165496",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 2.041,
+   "summary_zh": "Grok Build 作者宣布网页端体验提速：进入聊天快 6.8 倍，从链接打开聊天快 2.4 倍，加载智能体列表快 1.6 倍。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "纽约时报起诉SpaceX以阻止Grok实时窃取其新闻",
+   "url": "https://www.solidot.org/story?sid=86126",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 0.037,
+   "summary_zh": "《纽约时报》起诉SpaceX，指控Grok实时窃取其新闻内容并重构文章，损害其利益。测试显示Grok能逐字照搬、概括或模仿时报风格。时报要求SpaceX交出相关利润并销毁模型。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+   "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+   "source": "Smashing Magazine",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 85,
+   "rank": 5.027,
+   "summary_zh": "Smashing Magazine 推出新书《Maturing Design Systems》，作者 Ben Callahan 总结多年经验，提供设计系统成熟度框架。",
+   "source_count": 1,
+   "sources": [
+    "Smashing Magazine"
+   ]
+  },
+  {
+   "title": "X观点｜智能代理兴起，软件应简化功能",
+   "url": "https://x.com/thenanyu/status/2130479161462673828",
+   "source": "X · @thenanyu",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-09",
+   "score": 85,
+   "summary_zh": "智能代理兴起，软件应简化功能。传统厂商需取舍旧功能，考验其是否愿意舍弃老用户喜爱的特性。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 55,
+   "rank": 5.027
+  },
+  {
+   "title": "X观点｜Zara Zhang 想找非专业设计师、常在 Pinterest 收集灵感的…",
+   "url": "https://x.com/zarazhangrui/status/2130449822192992365",
+   "source": "X · @zarazhangrui",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-08",
+   "score": 85,
+   "summary_zh": "Zara Zhang 想找非专业设计师、常在 Pinterest 收集灵感的用户交流，分享如何结合 Pinterest 与 AI 制作设计。适合想用 AI 提升创作视觉效果的人。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 81,
+   "rank": 5.027
+  }
+ ]
+}

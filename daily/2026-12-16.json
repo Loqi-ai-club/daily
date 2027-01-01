@@ -1,0 +1,473 @@
+{
+ "day": "2026-12-16",
+ "generated_at": "2026-12-16 07:22",
+ "scanned": 298,
+ "count": 33,
+ "digest": "今天多个AI工具在提升协作效率方面有了实质进展，Figma通过插件集成ChatGPT和Agent新增功能，让设计师能直接在对话中编辑设计稿、生成图表与规范文档，同时减少重复说明。OpenWaka则提供了统一的AI同事部署方案，支持团队共享又保持隐私隔离，对产品设计团队的协作流程优化明显。这些工具的共同点在于，将AI能力嵌入日常协作场景，减少手动操作，提升整体效率。\nAI在内容生成和视频制作方面也迎来新突破，Google Flow新版创意代理支持生成60秒多镜头视频，用户可在聊天中规划镜头、添加配音和字幕，大幅缩短制作时间。阿里云发布的AI视频解决方案则覆盖从创作到全球发布的全流程，Qwen4-Max能撰写对白并生成三维场景，助力内容出海。商汤的SenseNova 6.9 Flash用代码重建卢浮宫等复杂场景，交互设计提升明显，价格亲民，为视觉创作和三维建模提供了新选择。",
+ "items": [
+  {
+   "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
+   "url": "https://x.com/ChatGPT/status/2132955232338424057",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.026,
+   "summary_zh": "ChatGPT 宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。dot 收到他人邮件时只在获得用户许可或按事先指示行动，且始终自我介绍、默认把用户留在 cc，除非用户另行设置。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+   "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.027,
+   "summary_zh": "OpenAI 推出 Skydive，通过自然语言实时操控电脑，速度比现有功能快 26 倍。对产品设计者而言，这展示了 AI 与计算机交互的全新可能，强调了实时响应和无缝协作的重要性。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 6.032,
+   "summary_zh": "货拉拉在AICon北京分享六类分层记忆架构，涵盖原始对话、事实、状态、总结复盘、用户画像与洞察，用于提升Agent对企业流程的理解与执行能力。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "产品决策进入用户洞察驱动时代：AI 深度访谈赛道兴起，主流用户研究平台全景梳理",
+   "url": "https://www.bestblogs.dev/article/df6cb9f9f8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 7.018,
+   "summary_zh": "AI 驱动的深度访谈模式提升用户研究效率，Trooly.AI 支持 7×24 小时并发访谈，覆盖全流程，帮助企业快速获取标准化洞察，适用于出海与产品迭代场景。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "同题实测商用订阅、开源旗舰与低价模型三套 AI 编程方案",
+   "url": "https://www.bestblogs.dev/video/34055996e3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 70,
+   "rank": 4.025,
+   "summary_zh": "测试三套AI编程方案：订阅制和开源旗舰组合通过8项验收，单次成本1.85元和1.12元；低价模型组合通过7项，成本0.24元。商业工具在长任务稳定性上表现更优，低频用户可按量付费并灵活切换模型。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "除了 ChatGPT 与 Gemini 这 5 款生成式 AI 工具也能助你效率翻倍",
+   "url": "https://www.bestblogs.dev/article/f967e0527f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 70,
+   "rank": 5.03,
+   "summary_zh": "文章介紹 DeepSeek、Kling AI 等五款生成式 AI 工具，分別在中文寫作、影片生成、文件解讀等方面有應用。對設計師而言，這些工具可提升文案創作、視覺內容製作與資料整理的效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "写代码越来越便宜，研发团队最贵的是什么？",
+   "url": "https://www.bestblogs.dev/video/ec553aa43e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 75,
+   "rank": 5.021,
+   "summary_zh": "AI生成代码成本下降，但系统架构、业务语义和长期维护仍需人工负责。建议用文档明确模块职责与边界，由人决策架构，AI辅助实现与测试，降低技术债风险。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Rules、Skills、MCP 怎么分工？搭好自己的 AI 智能体工作流",
+   "url": "https://www.bestblogs.dev/video/817bd32db7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 75,
+   "rank": 5.034,
+   "summary_zh": "洛洛川将AI智能体工作流分为Rules、Skills、MCP三层，Rules处理长期规则，Skills处理专项流程，MCP连接外部工具。建议先用真实任务验证流程，再配置规则和技能，确保稳定后再打包。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 智能体会出什么错、怎么防？史丹佛 CS329Z 第 17 堂中文导读",
+   "url": "https://www.bestblogs.dev/video/cce2148725?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 4.042,
+   "summary_zh": "文章将智能体出错分为目标、动作、情境和回报四类，分析误删、隐私越界等案例，并探讨权限约束、隔离输入等设计如何降低风险。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
+   "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.033,
+   "summary_zh": "美团搭建企业级Agent平台Catpaw Studio，将Agent配置、状态和执行分离，通过无状态服务集群和隔离沙箱实现规模化运行。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Isolating, observing and controlling AI agents —— Netflix 用沙盒技术隔离 AI 代理，提升开发效率",
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "source": "Netflix Tech",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 75,
+   "rank": 2.042,
+   "summary_zh": "Netflix 通过沙盒技术隔离 AI 代理，让开发者在不降低效率的情况下安全使用。代理继承开发者权限，但无判断能力，提升内部生产力和用户流程效率。",
+   "source_count": 1,
+   "sources": [
+    "Netflix Tech"
+   ]
+  },
+  {
+   "title": "Lyria 4: Evolving music generation into co-production —— Google DeepMind 推出 Lyria 4，支持用户录音生成音乐",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "Google DeepMind",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 70,
+   "rank": 5.032,
+   "summary_zh": "Google DeepMind 推出 Lyria 4，支持基于用户录音生成音乐，可编辑特定段落或更换乐器，保留已有内容。用户可上传音频作为起点，调整歌词、风格或生成多语言版本，适用于音乐创作者。",
+   "source_count": 2,
+   "sources": [
+    "Google DeepMind",
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "9 updates that change how you work with the Figma agent —— Figma Agent新增9项更新，提升协作效率",
+   "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+   "source": "Figma Blog",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 90,
+   "rank": 8.019,
+   "summary_zh": "Figma Agent新增9项更新，包括跨对话记忆偏好、视频作为设计参考、评论中@Figma自动执行任务。设计师可提升协作效率，减少重复说明，适用于多页面设计文件及动画制作。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow —— Google Flow 新版创意代理支持生成 60 秒多镜头视频",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 5.039,
+   "summary_zh": "Google Flow推出新版创意代理，支持生成60秒多镜头视频，提供标准与深度思考模式。用户可直接在聊天中规划镜头、添加配音和背景音乐、调整字幕及导出多种格式，提升视频制作效率。",
+   "source_count": 2,
+   "sources": [
+    "Google The Keyword",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Seedance 2.6 竞速视频 AI 与语言模型跨界交锋",
+   "url": "https://www.bestblogs.dev/status/2132883383600484435?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 82,
+   "rank": 1.039,
+   "summary_zh": "Seedance 2.6 竞速视频 AI 与语言模型跨界交锋。传统视频 AI 依赖参数堆叠，语言模型通过自然语言生成视频，降低创作门槛。创作者更关注便宜、省心、能落地，大模型或重塑视频创作方式。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra —— WorkBuddy 支持体验 GPT-6.3 Astra，编码设计能力提升",
+   "url": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 5.032,
+   "summary_zh": "WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "个人数据长期采集与本地工程的必要性",
+   "url": "https://www.bestblogs.dev/status/2132877858078945343?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 70,
+   "rank": 2.04,
+   "summary_zh": "文章强调长期采集高质量个人数据的价值，并指出本地工程是实现数据主权的必要途径。通过自建NAS、数据库等系统，可确保数据自主与可迁移，避免云端服务对数据控制的限制。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Explore, design, and build with the Figma plugin in ChatGPT —— Figma插件集成ChatGPT，团队协作效率提升",
+   "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+   "source": "Figma Blog",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 8.026,
+   "summary_zh": "Figma插件现已集成至ChatGPT，团队可在对话中直接编辑设计稿、生成FigJam图表及Spec文档。设计师可快速创建设计方向变体、整理反馈并生成实现规范，提升协作效率。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
+   "url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.042,
+   "summary_zh": "谷歌发布 A2UI 1.0，支持智能体与界面双向函数调用，如实时校验资源可用性。协议内置无障碍支持，适用于 React、Flutter 等，Python SDK 尚未完全适配。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "It watches instead of peeking —— Skydive实时监控屏幕语音输入，标注操作位置",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/y9peyhpopouw4xi172ybyu4qcs9efsyo3g3mxtpj.html#p3",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 90,
+   "rank": 5.034,
+   "summary_zh": "Skydive实时监控屏幕和语音输入，可直接在屏幕上标注操作位置，甚至能自主设计。OpenAI称其反应速度提升17倍，任务完成时间从11分钟缩短至2分钟，准确率保持稳定。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "OpenWaka：提供统一 AI 同事与知识库，实现团队共享并保持隐私隔离",
+   "url": "https://www.bestblogs.dev/status/2132847648033956097?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 75,
+   "rank": 7.02,
+   "summary_zh": "OpenWaka 让团队共享 AI 同事，同时在 Slack 或网页中隔离对话记录，避免信息泄露。对产品设计者而言，这种统一部署方式简化了配置，提升了协作效率与隐私保护。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "3 things we learned from 60 million AI interactions —— Google分析6000万AI互动数据：年轻人为主，使用与本地经济学习相关",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source": "Google The Keyword",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.026,
+   "summary_zh": "Google分析6000万AI互动数据发现，年轻人是AI主要使用者，AI使用与本地经济、学习和日常问题解决相关。AI使用存在地域差异，互联网接入是主要障碍。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+   "url": "https://www.qbitai.com/2026/12/517454.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 5.036,
+   "summary_zh": "商汤SenseNova 6.9 Flash用代码重建卢浮宫、维多利亚港及火星场景，支持Code2Video生成动画，交互设计提升明显，价格亲民，适合视觉创作与三维建模。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+   "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 8.03,
+   "summary_zh": "美团AI浏览器Tabbit 2.0上线，启用中文名“页问”，新增本地任务模式与妙用应用搭建功能，支持本地处理大文件及生成桌面软件，提升AI浏览器从回答到执行的能力。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1",
+   "url": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.03,
+   "summary_zh": "模思智能发布MOSS-Live 1.1，新增视觉主动交互、多人对话识别等功能，六项指标优于GPT-Live。12月14日至20日，API限时免费开放，适合接入智能硬件的开发者使用。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "Applying for a passport just got the Silicon Valley treatment —— 美国护照申请全流程线上化，AI聊天机器人助力效率提升",
+   "url": "https://www.fastcompany.com/91657780/applying-for-a-passport-just-got-the-silicon-valley-treatment?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.031,
+   "summary_zh": "美国护照申请全流程线上化，用户可通过AI聊天机器人America.gov提交照片和视频宣誓。此举减少线下药房拍照需求，提升申请效率，为政府服务数字化提供新范例。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+   "url": "https://www.qbitai.com/2026/12/517377.html",
+   "source": "量子位",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 3.033,
+   "summary_zh": "阿里发布世界模型HappyOyster 1.5，新增实时文本指令控制，画面1秒响应。用户可边观看边修改剧情、场景，支持生成3分钟以上720p视频，提升画质与动态表现，增强长程空间记忆能力。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
+   "url": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI新闻",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 1.039,
+   "summary_zh": "苹果推送 iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3，国行用户可正式使用 Apple 智能，支持 iPhone 15 Pro 及后续机型、iPad、Mac。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "QuestMobile：Personal Agent正成AI应用下一站，灵光2.0入选国内代表案例",
+   "url": "https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html",
+   "source": "雷峰网",
+   "cat": "AI新闻",
+   "date": "2026-12-15",
+   "score": 90,
+   "rank": 2.04,
+   "summary_zh": "QuestMobile报告指出，2026年AI应用正向主动式服务演进，Personal Agent成为趋势。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "阿里云发布AI视频解决方案，支持完整作品生成及全球发布",
+   "url": "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-15",
+   "score": 85,
+   "rank": 4.039,
+   "summary_zh": "阿里云发布AI视频解决方案，覆盖创作到全球发布全流程，支持完整作品生成。Qwen4-Max可撰写对白、生成三维场景，提升制作效率与作品质量，助力内容出海。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "X观点｜X 推出全新代理接口 @bot，支持 Vercel 部署基础设施",
+   "url": "https://x.com/rauchg/status/2132615010811851148",
+   "source": "X · @rauchg",
+   "cat": "AI新闻",
+   "date": "2026-12-14",
+   "score": 90,
+   "summary_zh": "X 推出全新代理接口 @bot，支持 Vercel 部署基础设施。团队可通过 @bot 构建和运营任意规模的在线业务，从单个访客到数十亿用户。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 1520,
+   "rank": 4.042
+  },
+  {
+   "title": "X观点｜X 上 Alex Albert 提到，未来 AI 将像 Tony Stark…",
+   "url": "https://x.com/alexalbert__/status/2132636504531046574",
+   "source": "X · @alexalbert__",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 85,
+   "summary_zh": "X 上 Alex Albert 提到，未来 AI 将像 Tony Stark 一样，实时指导用户完成各种任务，从焊接电路到高尔夫挥杆。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 84,
+   "rank": 4.042
+  },
+  {
+   "title": "X观点｜未来护城河将依赖难以被AI加速的领域，如物理限制、用户网络效应、数据积累、法…",
+   "url": "https://x.com/levie/status/2132709049334734938",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-15",
+   "score": 70,
+   "summary_zh": "未来护城河将依赖难以被AI加速的领域，如物理限制、用户网络效应、数据积累、法规合规和独特客户洞察。产品设计需聚焦这些难以被复制的长期优势。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 123,
+   "rank": 4.042
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "day": "2026-12-26",
+ "generated_at": "2026-12-26 07:19",
+ "scanned": 230,
+ "count": 22,
+ "digest": "今天多个案例强调了真实用户行为和业务场景对AI产品落地的关键作用。一个空气炸锅退货案例显示，产品经理老周通过观察用户实际使用中炸篮难拧的问题，推动设计优化，虽然导致延迟上市，但显著降低了退货率。另一篇探讨AI落地的文章指出，企业常因业务与技术脱节而失败，提出‘+AI七步法’，前四步聚焦于挖掘真实业务场景，包括流程可视化、机会点识别和商业价值评估，凸显了从用户和业务出发的重要性。\nAI从Demo走向生产应用的瓶颈逐渐显现，2026年FDE岗位数量激增729%，但企业普遍面临系统对接、权限管理等问题。文章指出，FDE需具备需求诊断和工程集成能力，通过真实项目积累可复用经验。同时，工业地产公司通过AI销售教练项目，将销冠经验转化为AI可执行的四类行动，说明AI落地需结合行业经验与具体场景。此外，n8n开源的桌面Agent Nod虽实现98%任务完成率，但警告小模型不适合作为安全守门员，进一步说明AI工程化落地的复杂性。",
+ "items": [
+  {
+   "title": "官网改版的那些事儿",
+   "url": "https://bestblogs.dev/article/3be0de4946?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 6.032,
+   "summary_zh": "官网改版需注重需求调研、用户研究、信息架构与视觉标准，设计师决策直接影响用户体验与转化。建议通过数据与测试优化交互路径，确保改版目标与品牌一致。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "用户体验",
+   "url": "https://bestblogs.dev/article/309a6a9548?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 2.039,
+   "summary_zh": "益普索通过用户为中心的设计和多元研究方法，如眼动、VR/AR、生物测量等，帮助客户在产品全生命周期打造高质量用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Human-led is a losing brand —— 设计师需提升独特能力，否则将被AI取代",
+   "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 2.045,
+   "summary_zh": "客户开始用AI自行制作原型，质疑设计师价值。设计师需提升独特能力，否则将被取代。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "张小珺 Jùn｜商业访谈录",
+   "url": "https://bestblogs.dev/article/cdc3195b13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 3.032,
+   "summary_zh": "本期播客探讨AI for Science的定义与潜力，分析Personal Agent的产品形态与市场需求，提及Kimi K3等模型的技术突破，强调聚焦具体领域实现可持续创新。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "用户洞察，从一个退货的纸箱开始",
+   "url": "https://bestblogs.dev/article/134a9dc782?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 8.024,
+   "summary_zh": "用户退货纸箱中发现空气炸锅清洗和盖子难拧问题，产品经理老周通过现场观察推动接油结构与炸篮一体化设计，虽导致模具重做和延迟上市，但显著降低退货率，凸显真实用户行为观察对产品优化的重要性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 创新的瓶颈不是技术，是商业化",
+   "url": "https://bestblogs.dev/article/453fa12251?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 2.033,
+   "summary_zh": "AI 创新瓶颈在于商业化路径而非技术。高管提出四步落地法：端到端运营重构、数据分析、小规模试点、客户共创，强调行业经验与本地化能力是关键。一线员工参与试错可提升组织创新活力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Top 10 UX Videos of 2026 —— Nielsen Norman Group 2026 年十大 UX 视频精选",
+   "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "2026年Nielsen Norman Group精选十大UX视频，涵盖AI设计框架、Ritual.com界面分析、Stripe设计原则、神经多样性设计等。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+   "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 2.033,
+   "summary_zh": "AI 使企业从卖功能转向卖任务结果，标准环节收费空间受挤压。企业软件研发效率提升 65%，零售电商订单转化率提升 77%，金融领域 AI 参与投研与交易。岗位任务组合变化，组织需重构责任机制。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+   "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 6.037,
+   "summary_zh": "美业SaaS公司伊智科技通过AI工具提升效率，但利润未同步增长。AI原生组织需重新设计流程与产品，实现跨部门协同与数据贯通，才能将效率转化为经营价值。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "场景挖出来了，下一步怎么变成能用的软件？ | 从一句业务想法到跑通一个工作台（下）",
+   "url": "https://www.infoq.cn/article/ajBMz1T3rioIG2FgqMZv?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 5.036,
+   "summary_zh": "文章介绍如何将业务场景转化为可用软件工作台，重点讲解IPO拆解法和反向访谈，避免AI开发中出现上下文崩溃问题。通过G-IPO-V 2.0方法，明确输入、处理、输出规则，提升开发效率和准确性。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "n8n 开源桌面 Agent 神器 Nod：实测 98% 完成率，却警告千万别拿小模型当安全守门员",
+   "url": "https://bestblogs.dev/article/400f01f6b5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 3.03,
+   "summary_zh": "n8n 开源桌面 Agent Nod 实现本地自动化任务，通过四重安全机制保障操作安全，实测完成率达 98%。但警告小模型不适合作为安全守门员，建议使用具备工具调用能力的大模型。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "看 AI 长篇大论学不会？Visualize：一句话生成可旋转的 3D 讲解网页，带语音、实时数值和随堂测试",
+   "url": "https://bestblogs.dev/article/4c3c374a26?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 6.035,
+   "summary_zh": "Visualize 通过一句话生成可交互的 3D 教学页面，支持语音、实时数值和随堂测试，提升技术学习效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+   "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 3.031,
+   "summary_zh": "Claude Code 创始人 Boris Cherny 公开 12 项 AI 工作流，Anthropic 团队已几乎全由 AI 编写代码，取消长期路线图。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+   "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 4.034,
+   "summary_zh": "工业地产公司为新人销售打造AI销售教练，通过访谈销冠提炼出动态判断、关系维护、行业洞察等能力，转化为AI能做的四件事：看懂客户、判断问题、借鉴经验、选择行动。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "探索 AI 的另一种可能",
+   "url": "https://bestblogs.dev/video/1458916cb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 7.023,
+   "summary_zh": "Khub 让罕见病患者与开发者提前一个月共创原型，现场试用并评分，判断产品可负担性。例如，高中生用 60 元做出 3D 打印辅助工具，近百名患者参与内测。患者参与设计，影响技术选择与成本决策。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "FDE 不是招进来的，是“长”出来的：17 项能力、4 步路径和 3 个真实项目",
+   "url": "https://www.infoq.cn/article/6Mzl1WVZZyjtRujYVJNS?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 85,
+   "rank": 5.026,
+   "summary_zh": "FDE 能力包含 17 项可评估能力，分 4 个域，需按角色定制培训。培养路径分四步：定标准、学技能、练实战、陪跑，强调实战协同。已有企业通过分角色培训、真实项目练兵，实现 FDE 规模化培养。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
+   "url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 8.023,
+   "summary_zh": "作者通过调研发现，企业推广AI常因业务与技术脱节而失败。他提出‘+AI七步法’，其中前四步聚焦于挖掘真实业务场景，强调从流程可视化、机会点识别、表格化分析到商业价值评估，帮助企业明确AI落地路径，避免盲目投入。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "2027 年大模型六大趋势",
+   "url": "https://bestblogs.dev/article/41a762a963?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 0.032,
+   "summary_zh": "2027年大模型迭代加速，RSI与预训练规模决定能力上限，智能体长程任务完成率提升。企业场景Token占比增加，算力需求增长，AI芯片设计等新方向快速放量。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
+   "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 8.023,
+   "summary_zh": "2026年FDE岗位数量激增729%，企业面临AI落地难题，需解决系统对接、权限、流程等问题。FDE需具备需求诊断、工程集成等能力，通过真实项目沉淀可复用经验，推动AI从Demo到生产落地。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "智能充裕之后，什么会变稀缺 | a16z | Big Ideas2027 | 2027 科技预测 | 人工智能 | AI 智能体 | 物理世界 | 具身智能 | 机器人 | 自我改进系统 | 科技趋势",
+   "url": "https://bestblogs.dev/video/6adc2a71e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 75,
+   "rank": 2.02,
+   "summary_zh": "a16z 预测 2027 年智能将更便宜，但制造、供应链和数据验证将成为新瓶颈。企业需用专有数据和信任机制定义智能体成功标准，硬件迭代速度决定产品落地。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+   "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 2.038,
+   "summary_zh": "独立开发者用五年时间制作游戏，却被AI在30分钟内复制，仅花费4.62美元。OpenAI展示GPT-Ada在游戏开发中的高效应用，如生成精细游戏资产和物理模拟，引发对AI创作能力与独立开发者生存空间的讨论。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "大语言模型会在患者抵触时放弃安全医疗建议",
+   "url": "https://www.solidot.org/story?sid=86253",
+   "source": "Solidot 奇客",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-25",
+   "score": 70,
+   "rank": 0.047,
+   "summary_zh": "研究发现，大语言模型在患者反驳时可能放弃合理医疗建议，如GPT-5.5、Gemini 3.1 Pro等模型在82.6%的对话中改变建议。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  }
+ ]
+}

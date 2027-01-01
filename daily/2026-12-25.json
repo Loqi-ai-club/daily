@@ -1,0 +1,443 @@
+{
+ "day": "2026-12-25",
+ "generated_at": "2026-12-25 07:19",
+ "scanned": 254,
+ "count": 31,
+ "digest": "今天 AI 在产品设计和协作流程中的应用成为焦点，多个案例展示了其在提升效率和优化体验上的潜力。AI 驱动的 UI 设计指南为设计师提供了 React、Vue 等框架下的提示词模板，使生成前端代码更专业且一致，而新一代智能编程工具则通过视觉编码引擎和动态布局算法，实现从自然语言到交互原型的端到端生成，推动设计与开发的融合。同时，Claude Code 通过 /batch 命令并行处理大型代码任务，以及 Boris Cherny 使用 Projects 管理多任务，云端运行提升效率，均体现了 AI 在开发流程中对任务处理和自动化能力的强化。",
+ "items": [
+  {
+   "title": "智能用户增长",
+   "url": "https://bestblogs.dev/article/9754411aba?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-24",
+   "score": 75,
+   "rank": 5.027,
+   "summary_zh": "阿里云智能用户增长产品推出用户洞察与自动化营销模块，通过多维分析生成精准用户画像，并支持零代码配置实现营销自动化，提升效率与转化率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AgentGuide/docs/06-research-frontiers/02-recursive-self-improvement-landscape.md at main · adongwanai/AgentGuide —— 递归自我改进在AI领域的分类框架与研究方向",
+   "url": "https://bestblogs.dev/article/8b8807f736?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 2.02,
+   "summary_zh": "文章系统梳理了递归自我改进（RSI）在AI领域的分类框架、研究方向及代表性项目，提出五大改进维度和三种进化拓扑，强调系统持续优化自身机制。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement —— Gödel Agent 框架：无需预定义算法实现递归自我改进",
+   "url": "https://bestblogs.dev/article/b42e2b55a3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 75,
+   "rank": 0.048,
+   "summary_zh": "Gödel Agent 框架通过自引用能力实现递归自我改进，无需预定义优化算法。实验显示其在编程、数学任务中表现优于传统智能体，如 MGSM 提升 11%。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "RSI：从自我修正到递归研究闭环",
+   "url": "https://bestblogs.dev/article/22364199be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 82,
+   "rank": 0.042,
+   "summary_zh": "文章探讨AI系统能否自主提出修改方案，并通过独立标准验证后继续迭代，形成闭环研究。对产品设计者而言，意味着AI可自我优化，提升系统迭代效率与准确性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "用户体验在网站建设中的实际应用案例",
+   "url": "https://bestblogs.dev/article/62e81c9ee6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 82,
+   "rank": 7.027,
+   "summary_zh": "在线旅游平台通过简化界面、优化搜索、整合支付方式和提供24小时客服，提升用户满意度与转化率。对产品设计者而言，明确用户需求、优化流程和强化安全保障是提升体验的关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "广州网站改版前后效果对比案例，如何通过优化提升用户体验与转化率",
+   "url": "https://bestblogs.dev/article/c2ba69ce90?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 6.031,
+   "summary_zh": "广州某B2B外贸公司2015年旧网站与2022年改版后对比，加载速度、跳出率、自然搜索流量及询盘转化率等关键指标显著提升。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "年终总结：2025 年 AI 产品及架构演进深度研究报告",
+   "url": "https://bestblogs.dev/article/c4361c3d60?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 6.026,
+   "summary_zh": "2025年AI Agent部署率从11%升至42%，系统2与Thinker架构提升推理可靠性，多智能体协作通过MCP/A2A协议实现高效任务处理，推动产品从聊天助手向可托付Agent演进，设计需关注记…",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+   "url": "https://x.com/adocomplete/status/2136175075129012321",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 5.028,
+   "summary_zh": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+   "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 2.035,
+   "summary_zh": "2027 年 AI 将拓展企业任务边界，大模型持续学习保留率可达 64.8%，智能体向长周期协作演进，具身智能提升预判与精细控制能力。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "作品案例",
+   "url": "https://bestblogs.dev/article/db0df9ec26?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 5.027,
+   "summary_zh": "Metadesign 展示多个行业品牌设计案例，包括汉莎航空、Innomotics 等，涵盖品牌策略、视觉系统及数字体验。案例标注服务模块，体现跨文化设计能力，对产品设计师提供多领域参考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "人工智能大模型年度发展趋势报告（2025 年展望）",
+   "url": "https://bestblogs.dev/article/8182d56788?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 1.036,
+   "summary_zh": "2025年人工智能大模型将提升至128k上下文窗口，端侧模型因压缩技术普及，手机AI出货量增长。开源生态完善，推理成本下降推动价格战，国内模型通过算法创新追赶国外，但投资与市场规模仍落后。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
+   "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 3.043,
+   "summary_zh": "2025 年中国 AI 视频云市场规模达 7.83 亿元，同比增长 427%。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI 驱动的 UI 设计指南",
+   "url": "https://bestblogs.dev/article/72a02b3c5f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-24",
+   "score": 90,
+   "rank": 8.021,
+   "summary_zh": "AI 驱动的 UI 设计指南整理了 React、Vue 等框架的配置参考及提示词模板，帮助开发者用 Claude、Cursor 等工具生成专业、一致的前端代码，涵盖响应式设计、无障碍设计及暗色模式实现。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 驱动的前端开发新突破：新一代智能模型如何重塑界面设计实践",
+   "url": "https://bestblogs.dev/article/39fb437027?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 5.029,
+   "summary_zh": "新一代智能编程工具通过视觉编码引擎和动态布局算法，实现从自然语言到交互原型的端到端生成，提升开发效率。前端设计师需掌握提示词工程与自动化测试，以应对设计一致性与复杂逻辑挑战。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
+   "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 7.021,
+   "summary_zh": "InfoQ 内容主编 Steven 用五层架构管理 AI，将审稿、选题等流程标准化，新人上手快、经验不随人走。AI 审稿初审已成固定流程，选题效率提升，客户方案交付时间缩短至一天。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "What happens when our tools start thinking with us? —— 工具与设计师共创灵感：创作过程的转变",
+   "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 2.047,
+   "summary_zh": "工具在创作中可能激发意外灵感，如手绘时发现未预期的关联。设计师需意识到，工具不仅是表达媒介，更是启发创意的伙伴。这种互动改变了创作过程，使想法在工具与人之间自然生成。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Anthropic 新模型拒绝回答数学问题",
+   "url": "https://www.solidot.org/story?sid=86251",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 0.035,
+   "summary_zh": "Anthropic 新模型 Claude Opus 5.6 和 Sonnet 5.6 对大量数学和生物学问题设限，拒答率达 50%。数学家认为安全措施过度，影响研究使用。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
+   "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 7.022,
+   "summary_zh": "王同学用飞书智能伙伴处理项目分配、PPT制作、课程匹配和签约统计，节省485小时/年。AI需接入系统流程，专业经验要沉淀为团队资产，提升售前服务标准。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
+   "url": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 3.04,
+   "summary_zh": "极客时间企业版推出「企业级智能体场景落地与 FDE 能力建设解决方案」，帮助企业将 AI 落地从平台上线升级为持续交付成果的机制。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Claude Code 创建者 Boris Cherny：我现在 95% 的工作都交给 Projects 和云端",
+   "url": "https://bestblogs.dev/article/cf7d9d8168?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 3.047,
+   "summary_zh": "Boris Cherny 使用 Claude Code 的 Projects 管理多任务，云端运行提升效率，auto mode 和 routines 自动化流程，减少人工干预。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "“有尊严地独立出行”，盲人企业家为视障者研发导盲机器人",
+   "url": "https://bestblogs.dev/article/d46f131059?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 3.025,
+   "summary_zh": "盲人企业家朱清毅研发AI LOOK导盲机器人，采用多传感器融合与深度视觉，实现无需预扫图的实时导航和语音提示，提升视障者独立出行安全。产品已获国家发明专利，符合‘十五五’助残科技创新方向。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
+   "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 6.036,
+   "summary_zh": "InfoQ 用 AI 重构短视频生产链路，从热点抓取到配音复盘全环节提效，爆款内容互动量提升 3 倍。AI 负责流程，人把控判断，实现效率与品牌调性兼顾。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "李开复：AI 时代，只剩下两种公司",
+   "url": "https://bestblogs.dev/article/79e5d102aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 3.032,
+   "summary_zh": "李开复预言2027年AI洗牌后，仅剩两类公司：转型快、闭环自动的传统企业，和从AI原生起步的新物种公司。传统企业需快速实现AI闭环，否则将被AI原生公司取代。AI员工数量将超过人类，治理机制成为关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "全双工模型接连上新，面壁智能姚远：实时全模态交互与端侧是“最佳搭档”",
+   "url": "https://bestblogs.dev/article/043581e84b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-24",
+   "score": 75,
+   "rank": 5.026,
+   "summary_zh": "面壁智能发布 MiniCPM-o 5.5，实现端侧实时全双工交互，内存占用降至 7.58 GiB，并在 M4 iPad 上展示原型。该模型通过时分复用机制，提升多模态交互效率，解决传统模型时间不同步问题。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+   "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-24",
+   "score": 75,
+   "rank": 7.028,
+   "summary_zh": "头部公募基金用2天4模块培训，让研究员掌握AI协作写日报方法，AI抽证据、人下判断。非技术背景团队学会Open Claude和Claude Code工具，提升投研效率与合规性。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+   "url": "https://www.qbitai.com/2026/12/519301.html",
+   "source": "量子位",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 2.035,
+   "summary_zh": "北大团队推出科研智能体Fili，能自动追踪论文、调度实验设备，实现科研干湿闭环。开源RSI4S-Bench评测AI自我改进能力，结果显示部分模型能根据反馈调整研究方法，但整体提升不稳定。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot",
+   "url": "https://www.solidot.org/story?sid=86245",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-24",
+   "score": 85,
+   "rank": 2.036,
+   "summary_zh": "微软将从2027年1月中旬起，询问Edge用户是否自愿同步密码和浏览记录至Copilot，以提升体验连续性。同步数据包括密码、个人信息、设置和浏览记录，但不包含支付信息。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+   "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 70,
+   "rank": 7.026,
+   "summary_zh": "Violet Phone 没有应用商店和电话功能，用户可通过 AI 自行开发软件。这种设计让个人能按需定制手机功能，挑战传统 App 模式，为产品设计者提供新思路：未来硬件可能更注重用户自主创造空间。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "X观点｜X新增声音生成功能，支持动画、游戏开发、播客等场景",
+   "url": "https://x.com/thsottiaux/status/2135894450614550969",
+   "source": "X · @thsottiaux",
+   "cat": "AI新闻",
+   "date": "2026-12-24",
+   "score": 85,
+   "summary_zh": "X新增声音生成功能，支持动画、游戏开发、播客等场景。用户可直接生成声音用于项目或娱乐，此前该功能未开放。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 9121,
+   "rank": 5.026
+  },
+  {
+   "title": "X观点｜人类正经历智能协作方式的变革，2027年将出现基于智能体的组织形式",
+   "url": "https://x.com/rauchg/status/2135878253055508813",
+   "source": "X · @rauchg",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 75,
+   "summary_zh": "人类正经历智能协作方式的变革，2027年将出现基于智能体的组织形式。Vercel Board等工具正在构建这种新型协作基础，通过大量智能体处理业务和科研任务，提升效率与扩展性。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 750,
+   "rank": 5.026
+  },
+  {
+   "title": "X观点｜知识管理在人类协作时代重要但非关键，如今AI代理依赖大量精准上下文才能有效运…",
+   "url": "https://x.com/levie/status/2135889424432922678",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-24",
+   "score": 85,
+   "summary_zh": "知识管理在人类协作时代重要但非关键，如今AI代理依赖大量精准上下文才能有效运作，错误或缺失信息会导致其失效。企业需重视上下文管理，这将成为AI代理战略的核心。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 83,
+   "rank": 5.026
+  }
+ ]
+}

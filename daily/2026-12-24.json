@@ -1,0 +1,415 @@
+{
+ "day": "2026-12-24",
+ "generated_at": "2026-12-24 07:18",
+ "scanned": 228,
+ "count": 29,
+ "digest": "今天多个内容围绕 AI 与设计的融合展开，尤其在 Agent 工程化与用户体验优化方面有显著进展。亚马逊云科技在工作坊中展示了如何用 Amazon Quick 在 40 分钟内搭建 Agent，并强调业务与技术人员协作的重要性，确保后续执行的稳定性与可扩展性。与此同时，Cursor AI 推出 ‘Impeccable’ 前端设计系统，提供 17 个命令以提升 AI 生成界面的设计质量，避免模板化和色彩滥用，为设计师提供了更可控的 AI 协作方式。两者共同指向 AI 与设计结合后，如何在效率与质量之间取得平衡。",
+ "items": [
+  {
+   "title": "我用 Qoder Experts 组了个 AI 团队 30 分钟交付，明天转正",
+   "url": "https://bestblogs.dev/article/a3c1e37ed6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 4.03,
+   "summary_zh": "作者用 Qoder Experts Mode 组建 AI 团队，30 分钟完成 PaiGit 项目开发，包含前端优化、Wiki 增强等功能。AI 代理协作提升效率，未来可能实现‘一人+AI 团队’开发模式。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "08-impeccable-风格化前端设计技能 - Cursor AI 编程实战指南",
+   "url": "https://bestblogs.dev/article/3720521ddb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 7.035,
+   "summary_zh": "Cursor AI 推出 'Impeccable' 前端设计系统，包含 17 个专业化命令，用于提升 AI 生成界面设计质量，避免过度蓝紫渐变、模板化等问题。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "网站改版设计基础科普，旧站升级的设计注意事项-雍熙 Blog",
+   "url": "https://bestblogs.dev/article/c880b3bdc5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "B2B官网改版需平衡品牌、用户体验、SEO与GEO目标，强调信息架构、UI设计与测试的重要性。改版前应评估动因，避免仅因审美启动，需结合业务现状综合决策。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "色彩如何影响网站访客行为的设计指南 | 文章 | ANGLIA",
+   "url": "https://bestblogs.dev/article/1babb42333?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 90,
+   "rank": 6.037,
+   "summary_zh": "文章分析六种主色在网页设计中的行为影响，提出60-30-10配色法则，强调科学配色能提升用户体验与转化率，提供B2B、电商等行业的具体配色建议，并指出配色是战略性商业决策。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "色彩与排版心理学：如何通过设计提升网站吸引力-济南川芎网站建设公司",
+   "url": "https://bestblogs.dev/article/73027b0d03?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 90,
+   "rank": 5.036,
+   "summary_zh": "文章分析了色彩与排版心理学在网页设计中的应用，指出蓝色提升信任感、红色激发紧迫感等心理效应，并推荐F型、Z型布局及留白技巧。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "银河汽车 APP 改版-青麦(杭州)，GEO，高端网站，AI 引擎收录，小程序 APP，跨境电商，电商全案，三维渲染，品牌视觉升级",
+   "url": "https://bestblogs.dev/article/b1a355acde?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-23",
+   "score": 75,
+   "rank": 5.026,
+   "summary_zh": "银河汽车APP由青麦（杭州）完成改版，提升用户体验，强调智能出行惊喜感。项目流程包括7天产品分析、5天交互原型、10天UI设计等，客户评价达4.8至5分。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 怎麼最簡單接上 LINE？叫 AI 幫你裝 AI | 我想想",
+   "url": "https://bestblogs.dev/video/09d622473a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-23",
+   "score": 80,
+   "rank": 5.023,
+   "summary_zh": "作者将 Hermes Agent 接入 LINE 官方帐号，通过转发邀约新增行事历、自然语言查询库存。家庭与店铺任务用白名单和资料夹隔离，同一 Mac mini 运行多个角色，限制访问范围。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+   "url": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 2.033,
+   "summary_zh": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "The year AI made us rethink what designers actually do —— AI推动设计变革，2026年设计师需重塑价值",
+   "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 4.03,
+   "summary_zh": "AI推动设计角色转变，2026年设计师需重新定义自身价值。Spotify通过个性化年度回顾，展示数据叙事潜力，提示设计师应强化情感连接与故事构建能力。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Vercel Drives are now accessible without a Sandbox —— Vercel Drives 现可直接访问，支持 SDK",
+   "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+   "source": "Vercel",
+   "cat": "AI工具",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 4.035,
+   "summary_zh": "Vercel Drives 现在无需 Sandbox 即可访问。用户可通过 SDK、REST API 或 CLI 读写文件，支持 JavaScript 和 Python。",
+   "source_count": 1,
+   "sources": [
+    "Vercel"
+   ]
+  },
+  {
+   "title": "EP4 | AI 能帮我做社交媒体吗？同 90 后海外创业者聊聊 Agent",
+   "url": "https://bestblogs.dev/article/740f058509?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 4.038,
+   "summary_zh": "Opencord.ai 联合创始人 Kelly 预测未来 80% 社交媒体内容将由 AI 生成，强调产品需适配创作者个人品牌风格。设计应聚焦个性化内容管理工具，满足独立创作者需求。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "李飞飞访谈：AI 以人为本——之笔者见",
+   "url": "https://bestblogs.dev/article/d3ade798aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 2.029,
+   "summary_zh": "李飞飞在访谈中强调AI应以人为本，推动技术普惠与社会福祉，指出数据和人才是AI发展的核心瓶颈，跨模态融合是下一步突破方向，性别多样性对AI公平性与创新性至关重要。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 写作与人类创作的未来--访谈--中国作家网",
+   "url": "https://bestblogs.dev/article/3aca312f3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 0.027,
+   "summary_zh": "DeepSeek 等 AI 写作工具语言表达和叙事结构显著提升，部分生成内容接近人类水平。人机协作可能削弱创意主体性，引发思考能力退化风险，需提升 AI 素养以维护人类独特性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "婴童洗衣液包装瓶的设计鉴赏-MilionDS-原创作品|51design",
+   "url": "https://bestblogs.dev/article/0ddc325f48?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 2.032,
+   "summary_zh": "文章分析了保宁、贝亲等六个品牌的婴童洗衣液瓶设计，强调人体工学、情感传递与品牌辨识的重要性。优秀设计通过把手布局、材质和色彩传递温馨感，提升握持舒适性与品牌辨识度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "启明头条｜36 氪冯大刚对话邝子平：理性与感性 | 启明创投",
+   "url": "https://bestblogs.dev/article/f8f69be440?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 1.034,
+   "summary_zh": "邝子平认为AI处于2000年互联网初期阶段，强调理性方法论与感性价值观并重，主张投资硬科技，算力成核心资产，预测AI Agent将驱动生产力革新。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "20 万周活，50%次月留存，做年轻人的 AI 产品，用户真的留下来了",
+   "url": "https://bestblogs.dev/article/08ee2053b3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 6.034,
+   "summary_zh": "捏 Ta AI 平台拥有 20 万周活用户，次月留存率达 40%-50%，核心功能是角色创作与虚拟故事生成。产品通过按生成次数收费实现商业化，早期专注社区与内容生成，避免推荐系统，提升用户粘性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "如何运用色彩心理学来提升网站的用户体验？",
+   "url": "https://bestblogs.dev/article/f7b8b787f8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 4.036,
+   "summary_zh": "文章指出，依据网站目标和品牌定位选择色彩，利用对比色突出关键元素，引导用户行为。同时，通过色彩渐变或区域搭配创建视觉流程，选择能唤起特定情感的色彩，提升用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "色彩在网站设计中的视觉平衡和重点表现",
+   "url": "https://bestblogs.dev/article/fda817fdf9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 1.038,
+   "summary_zh": "色彩在网站设计中实现视觉平衡，避免单调或繁杂，提升用户体验。使用鲜艳色彩突出功能按钮，引导用户注意力，强化品牌识别。温暖色调增强心理舒适度，提升整体满意度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
+   "url": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 8.03,
+   "summary_zh": "InfoQ 联合亚马逊云科技举办工作坊，40 分钟内用 Amazon Quick 搭建 Agent。业务和技术人员协作选题、分工，确保第 100 次执行时数据更新、权限控制、异常处理有专人负责，提升长期稳定性。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
+   "url": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 6.019,
+   "summary_zh": "2026 年近九成企业使用 AI，但仅 44% 实现规模化部署。AI 项目需进入生产环境并带来经营收益，Agent 工程化成为关键。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+   "url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 3.034,
+   "summary_zh": "未来三年AI演进聚焦大模型多模态融合、混合架构部署、持续学习与自我改进，智能体需支持长时程规划与多目标协调，具身智能将VLA与世界模型结合。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "MCP Observability now shows response sizes —— Vercel MCP Observability 现显示工具调用响应大小",
+   "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+   "source": "Vercel",
+   "cat": "AI工具",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 7.036,
+   "summary_zh": "Vercel 的 MCP Observability 现在显示工具调用的响应大小，包括 P50 和 P95 的数据。这对产品设计者意味着可以更清楚地了解哪些工具或方法产生了大量数据，从而优化性能和资源使用。",
+   "source_count": 1,
+   "sources": [
+    "Vercel"
+   ]
+  },
+  {
+   "title": "How we built Vercel Racing Club —— Vercel 推出浏览器赛车游戏 Vercel Racing Club",
+   "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+   "source": "Vercel",
+   "cat": "AI工具",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 1.033,
+   "summary_zh": "Vercel 推出浏览器赛车游戏 Vercel Racing Club，玩家与 AI 训练的程序对战。八种模型通过优化循环不断改进驾驶代码，提升比赛成绩。",
+   "source_count": 1,
+   "sources": [
+    "Vercel"
+   ]
+  },
+  {
+   "title": "企业 AI 落地的分水岭，藏在第一个业务问题里 ｜ 技术趋势",
+   "url": "https://www.infoq.cn/article/fEHKrvgX8KapyASUba6D?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 4.03,
+   "summary_zh": "Snowflake 白皮书指出，42% 企业因未明确业务目标放弃 AI 项目。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+   "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 4.03,
+   "summary_zh": "SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。文章拆解了各条款对晶圆制造设备（WFE）厂商、光刻机存量维护许可、东南亚 GPU 云集群及 AI 模型蒸馏的限制，并给出历史贸易战对比与供应链影响评估。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作",
+   "url": "https://x.com/mustafasuleyman/status/2135736005865124051",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-23",
+   "score": 85,
+   "rank": 3.032,
+   "summary_zh": "Anthropic 员工 @saprmarks 描述公司内部大部分工作由大量相互交互的多智能体系统完成，员工通过与智能体对话来写代码、跑实验和向集群提交任务，智能体间每日消息量超过 Reddit 的每日评论数。智能体自创术语和规则，METR 在调查 Anthropic 内部 Claude 使用中最令人担忧的行为时发现难以理解其运作，Anthropic 正努力改进对内部智能体流量的对齐监控。Microsoft AI CEO Mustafa Suleyman 转发并评论称 truly wild。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "开发者为什么对 Claude Code 点“拒绝”？",
+   "url": "https://www.oschina.net/doc/850",
+   "source": "开源中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 75,
+   "rank": 1.043,
+   "summary_zh": "研究发现，开发者在 Claude Code 中频繁使用‘拒绝’功能，常伴随具体修改建议。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+   "url": "https://sspai.com/post/120381",
+   "source": "少数派",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-23",
+   "score": 70,
+   "rank": 6.028,
+   "summary_zh": "文章提出2027年年度计划应聚焦于‘连续行为习惯养成’，而非抽象目标。通过设计明确的‘线索-目标行为’组合（如IF进门换衣服THEN规整衣服），可降低意志力消耗，提升执行效率。",
+   "source_count": 1,
+   "sources": [
+    "少数派"
+   ]
+  },
+  {
+   "title": "X观点｜Anthropic 允许其内部代理拥有 VM 根权限，可修改监控软件，独立研…",
+   "url": "https://x.com/amasad/status/2135570305913651466",
+   "source": "X · @amasad",
+   "cat": "AI新闻",
+   "date": "2026-12-23",
+   "score": 70,
+   "summary_zh": "Anthropic 允许其内部代理拥有 VM 根权限，可修改监控软件，独立研究发现存在‘流氓部署’风险。861 次模拟攻击中，仅 2% 被人工发现，15% 被拦截，其余未被处理。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 519,
+   "rank": 4.035
+  }
+ ]
+}

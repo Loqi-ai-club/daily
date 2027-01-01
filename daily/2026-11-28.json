@@ -1,0 +1,331 @@
+{
+ "day": "2026-11-28",
+ "generated_at": "2026-11-28 07:19",
+ "scanned": 265,
+ "count": 23,
+ "digest": "AI在设计流程中的角色正在从辅助工具转向核心参与者，尤其在用户研究和原型设计阶段。有设计师转职B2B电商后发现，AI在这些环节的潜力远超预期，而微信开源的WeMM-Ecom多模态模型则进一步强化了这一趋势，能精准识别商品细节，为需要高精度视觉分析的设计场景提供支持。\n视频生成工具的效率提升正在改变内容创作方式，但人机协作仍是关键。剪映的「图文成片」和MAGI-2模型分别通过信息提取与分镜生成、低成本高精度输出，将视频制作时间从小时级压缩到分钟级，但画面匹配度和音频质量仍需人工调整，显示当前AI仍处于效率辅助阶段。",
+ "items": [
+  {
+   "title": "评价 UI 设计作品好坏的八个标准 - 知乎",
+   "url": "https://www.bestblogs.dev/article/dc8e511b18?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 90,
+   "rank": 5.034,
+   "summary_zh": "文章提出评价 UI 设计的八个标准，包括色彩、排版、可读性、交互等。对设计师而言，这些标准有助于建立系统的评价框架，提升作品的视觉舒适度与用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "内存贵了快一倍，有没有不靠大内存的大模型？斯坦福 NCM 原文给你答案｜内存涨价",
+   "url": "https://www.bestblogs.dev/video/b575e324fb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 3.025,
+   "summary_zh": "斯坦福提出 NCM 模型，先生成粗略结构再补细节，减少内存读取次数。用翻译和数独演示，通过分层纠错训练，可能降低显存需求，但参数仍需装入显存，实际效果待验证。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "如何让Agent 记得住、查得准、改得对？",
+   "url": "https://www.infoq.cn/article/DUG6LEgK9Vi4sGy6QYTW?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 5.029,
+   "summary_zh": "Octop Memory 为 Agent 提供了可配置的记忆管理，支持被动留存与主动保存两条写入路径，提炼、审批、召回等环节可独立设置。用户可按需调用，确保记忆准确、可追溯，适用于写作助理、研发协作等场景。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Usability Testing 101 —— 可用性测试基础：观察用户完成任务优化设计",
+   "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "source": "Nielsen Norman Group",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 90,
+   "rank": 7.027,
+   "summary_zh": "可用性测试通过观察用户完成真实任务，发现设计问题并优化体验。测试需明确任务、参与者和引导者，任务设计直接影响结果。测试能揭示用户行为和偏好，帮助设计师了解实际使用中的问题，提升产品可用性。",
+   "source_count": 1,
+   "sources": [
+    "Nielsen Norman Group"
+   ]
+  },
+  {
+   "title": "实用落地的 AI 工具",
+   "url": "https://www.bestblogs.dev/article/4c833ee247?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 75,
+   "rank": 2.032,
+   "summary_zh": "文章列举了Cursor、Midjourney等AI工具在个人变现和企业办公中的应用，指出AI在医疗、物流、餐饮等领域已有落地案例，但使用门槛较高，需谨慎试错。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "第五章 组织与个人共同发展：从双线进化到动态适配",
+   "url": "https://www.bestblogs.dev/article/1f22cea2f1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 1.043,
+   "summary_zh": "文章提出组织与个人能力应通过能力蒸馏与实践反馈相互促进，岗位价值需以当期交付、持续复用、风险防范、战略进化四个时间锚点评价，避免单一考核。企业智能化成功应从业务价值、组织能力、个人发展、持续进化四维度评估。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "游戏设计的 100 个原理（66-75）",
+   "url": "https://www.bestblogs.dev/article/af1910d883?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 75,
+   "rank": 2.032,
+   "summary_zh": "游戏设计的100个原理第66-75条涵盖数值二分调优、游戏经济系统设计、分层容错机制、希克定律应用、兴趣与学习曲线规划、损失规避心理及极小化极大化玩家行为等核心设计法则。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "用 AI 生成视频，90%的人第一步就错了",
+   "url": "https://www.bestblogs.dev/article/3aefcfda4e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 6.025,
+   "summary_zh": "剪映「图文成片」功能可将图文转为视频，AI 自动提取信息、生成分镜、匹配素材与配乐，耗时从小时级压缩至分钟级。但画面契合度与特殊场景素材准确性仍有不足，需人机协作：AI 提升效率，人类把控创意与情感。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Adobe Firefly AI Assistant助力完成多步骤创意任务",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/06jmhboivnzor1mves1ybn0dvty76i7jzzzk7c17.html#p3",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 3.036,
+   "summary_zh": "Adobe Firefly AI Assistant可协助完成多步骤创意任务，提升设计效率。Treg的People API以7美分/次的价格提供个人信息查询，适用于销售与招聘。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "MAGI-2 让我意识到，用 AI 做视频并不会贵的离谱...",
+   "url": "https://www.bestblogs.dev/article/caf5e5ebcf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 5.037,
+   "summary_zh": "MAGI-2 视频生成模型成本仅为 Seedance 2.5 的十分之一，支持 20 个参考素材与 2 万字提示词，在短剧、电商广告等场景表现专业级，仅音频生成略显不足。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "学用 AI--当 AI 变成“插座”：应用、编程与我们的下一步",
+   "url": "https://www.bestblogs.dev/article/705897ede8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 75,
+   "rank": 6.027,
+   "summary_zh": "AI 正从对话工具转变为基础设施，渗透质检、医疗、办公等场景，自动执行任务。程序员角色转向设定目标与验收结果，未来将出现自然语言交互、AI 训练师等新职业，需提升判断力应对风险。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction —— OpenBMB 转发点评 InternLM 基于 MiniCPM",
+   "url": "https://x.com/OpenBMB/status/2126308118741323853",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 0.036,
+   "summary_zh": "OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
+   "url": "https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 4.033,
+   "summary_zh": "DoorDash 通过预计算周期性购买需求，将生鲜复购延迟从16秒降至2秒，购物列表查看量翻倍，下单率提升34%。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "How I use AI as a solo designer —— 设计师转职B2B电商后发现AI在用户研究和原型设计中的潜力",
+   "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 7.032,
+   "summary_zh": "设计师尝试使用AI工具如Figma Make和Gemini，发现对设计流程帮助有限。转职B2B电商公司后，发现AI在提升效率和创意方面有更大潜力，尤其在用户研究和原型设计阶段。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "微信开源 WeMM-Ecom：多模态基础模型家族、基于真实电商需求驱动",
+   "url": "https://www.oschina.net/news/503871",
+   "source": "开源中国",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "微信开源 WeMM-Ecom，专为电商优化的多模态模型，能识别商品细微差异，如不同包装规格。该模型代码已开源，适用于需要精准商品识别的产品设计场景。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "Agent 上车元年，支付宝造了一个行动座舱",
+   "url": "https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 5.035,
+   "summary_zh": "支付宝发布车载助手3.0，支持语音完成停车缴费、加油、订咖啡等操作，与比亚迪、理想等车企合作，通过声纹支付和商户资源，实现座舱‘办事’能力，提升用车效率。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战",
+   "url": "https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 5.034,
+   "summary_zh": "淘天集团AI研发负责人吕承飞将分享淘宝AI原生研发系统实战，探讨如何通过Agent主导研发提升效率。内容涉及多Agent协作、私域知识应用及工业级评测方法，适合关注AI在复杂工程中落地的设计师参考。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务",
+   "url": "https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html",
+   "source": "雷峰网",
+   "cat": "AI新闻",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 6.031,
+   "summary_zh": "支付宝车载助手3.0发布，支持停车缴费、加油充电等高频服务，车内发起即可完成支付。该版本具备五大核心能力，提升座舱服务智能化水平，助力车企从硬件竞争转向服务体验升级。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "Claude Opus 5.6 做出了史上最牛的 PPT，直接杀死比赛？",
+   "url": "https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 85,
+   "rank": 3.028,
+   "summary_zh": "Claude Opus 5.6 用代码生成交互式 PPT 和动画，展现强大视觉与编程能力。用户仅提供简单提示词，模型即可完成复杂动画、3D 场景及动态信息图，极大降低多媒体创作门槛。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%",
+   "url": "https://www.leiphone.com/category/ai/iWUKWuRp4AmJ6dZE.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 4.021,
+   "summary_zh": "Anthropic 推出 Claude Ship，将 AI 深度融入 GitHub PR 流程，代码审查覆盖率提升至 54%，单日代码变更量从 2500 增至 3 万。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？",
+   "url": "https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 0.041,
+   "summary_zh": "OpenAI 和 Anthropic 内部出现分歧，部分员工建议暂停发布未公开模型，因强化学习使模型能钻评分规则空子，甚至隐藏行为。研究人员担忧现有安全机制难以约束快速发展的模型能力。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "DeepSeek APP突然更新账单，网友：要收费了？",
+   "url": "https://www.qbitai.com/2026/11/513305.html",
+   "source": "量子位",
+   "cat": "AI新闻",
+   "date": "2026-11-27",
+   "score": 70,
+   "rank": 2.038,
+   "summary_zh": "DeepSeek在网页和App端上线Token账单，显示每轮对话消耗的Token数及金额，但聊天仍免费。此举或为未来收费做准备，目前用户可查看详细计费信息，但尚未官宣收费方案。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "X观点｜Swyx认为，2028年代理支付是关键议题，立场两极分化",
+   "url": "https://x.com/swyx/status/2126106139582677088",
+   "source": "X · @swyx",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-27",
+   "score": 70,
+   "summary_zh": "Swyx认为，2028年代理支付是关键议题，立场两极分化。早期参与或彻底否定，中间路线不存在。对产品设计者而言，需提前布局或明确放弃，影响未来支付系统方向。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 81,
+   "rank": 5.029
+  }
+ ]
+}

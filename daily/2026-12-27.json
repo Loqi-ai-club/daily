@@ -1,0 +1,93 @@
+{
+ "day": "2026-12-27",
+ "generated_at": "2026-12-27 07:11",
+ "scanned": 176,
+ "count": 6,
+ "digest": "今天的设计与AI实践领域，重点聚焦在如何提升设计过程的可追溯性与AI代理的协作效率。江振维在研究方法课程中指出，设计作品若要被视为研究成果，必须通过记录各版本迭代与问题变化，展现设计决策的逻辑，例如保留App不同版本截图并附带问题注解。与此同时，快手电商导购Agent通过拆分SubAgent、结构化上下文契约等方式优化Harness Loop，解决了多业务域协同与超长对话管理的问题，体现出复杂代理系统对流程设计的高要求。\n在AI工具的使用层面，开发者和设计师正在探索更高效的任务交付方式。Peter Yang总结了35条Claude代码课程要点，强调验证工作与明确完成标准的重要性，以减少无效提示；Addy Osmani则分享了12条技巧，帮助用户将更大任务交给Claude Code，包括定制提示词和区分桌面与云端场景。这些方法正逐步形成一套可复制的AI协作实践，提升人机协同的效率与成果质量。",
+ "items": [
+  {
+   "title": "通过设计进行研究为何遭同行批评？作品需附哪些内容才算研究｜研究方法课程7",
+   "url": "https://www.bestblogs.dev/video/76b4d43513?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-26",
+   "score": 85,
+   "rank": 3.007,
+   "summary_zh": "江振维在课程中指出，设计作品要成为研究成果，需记录问题变化与作品贡献。例如保留App各版截图及对应问题，用带注解的作品集展示探索范围，帮助读者理解设计决策过程。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "复杂业务代理的持续进化：快手电商导购的Harness Loop实践",
+   "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-26",
+   "score": 70,
+   "rank": 3.007,
+   "summary_zh": "快手电商导购 Agent 需处理多业务域协同、30 轮以上对话及复杂上下文管理，通过拆分 SubAgent、结构化上下文契约、独立评测等方法优化 Harness Loop，提升 Agent 自进化能力。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "GitHub推出用于跨设备AI代理会话的代理主机协议",
+   "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-26",
+   "score": 70,
+   "rank": 1.009,
+   "summary_zh": "GitHub 推出代理主机协议（AHP），支持 AI 代理会话跨设备无缝延续。该协议将代理会话与客户端分离，使开发者可通过不同设备访问同一会话，解决了此前代理生命周期与编辑器绑定的问题。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "智能戒指中的“看不见的女性”",
+   "url": "https://www.bestblogs.dev/article/671bed80b1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-26",
+   "score": 75,
+   "rank": 1.009,
+   "summary_zh": "2026年第三季度智能戒指出货量同比增长67.4%，厂商聚焦女性健康差异化设计。Oura、CURV等通过首饰化外观、小尺码提升佩戴舒适度，结合激素数据优化周期预测，强调隐私保护与长期服务对用户信任的影响。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Addy Osmani分享让Claude Code承接更大任务的12条技巧",
+   "url": "https://x.com/addyosmani/status/2136723307953262903",
+   "source": "AIHOT",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-26",
+   "score": 75,
+   "rank": 2.008,
+   "summary_zh": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "X观点｜Peter Yang分享了35条Claude代码课程要点，强调验证工作和明确…",
+   "url": "https://x.com/petergyang/status/2136628100087882236",
+   "source": "X · @petergyang",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-26",
+   "score": 85,
+   "summary_zh": "Peter Yang分享了35条Claude代码课程要点，强调验证工作和明确完成标准是关键，可避免无休止提示。他展示了如何用这些技巧构建实际应用。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 104,
+   "rank": 2.008
+  }
+ ]
+}

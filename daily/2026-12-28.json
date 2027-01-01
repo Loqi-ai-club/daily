@@ -1,0 +1,233 @@
+{
+ "day": "2026-12-28",
+ "generated_at": "2026-12-28 07:14",
+ "scanned": 212,
+ "count": 16,
+ "digest": "今天AI在产品设计和企业应用领域持续深化，多个案例揭示了AI如何从工具演变为智能合作伙伴。Claude不仅被用于内部效率提升，还主导了美国国税局IRS的移动应用开发，标志着AI在软件工程中的主导地位正在增强。与此同时，AI智能体在企业级场景中不再局限于对话，而是以业务流程为核心，如神州数码提出的AI for Process方法论已在医疗和制造行业落地，强调AI与业务的深度协同。这些实践表明，AI正在从辅助角色转向承担关键任务，但其成功依赖于对业务需求的精准匹配和系统集成能力。",
+ "items": [
+  {
+   "title": "AI 智能体≠聊天大模型｜理解企业级 AI Agent，读懂数字员工的业务执行价值 - IT 之家",
+   "url": "https://www.bestblogs.dev/article/95e432ba18?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 5.04,
+   "summary_zh": "企业级AI智能体以业务流程为核心，具备任务执行、工具调用等能力，不同于普通大模型。神州数码提出AI for Process方法论，已在医疗、制造等行业落地，强调AI应与业务深度协同。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+   "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 5.022,
+   "summary_zh": "OpenAI 内部用 GPT-6.3 Astra 持续模式清理了近 3 万行冗余代码，适合处理枯燥的工程任务。Skydive 虽快但消耗 Token 极高，隐私问题突出。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI 流程大改造！Claude 內部員工怎麼用 Claude 提升效率？",
+   "url": "https://www.bestblogs.dev/video/56e9a5bbe2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 6.03,
+   "summary_zh": "Anthropic 员工用 Claude 整理规范、生成内容，设计师、销售等岗位通过预设规则提升效率。生成速度加快后，人工审核、判断和优先级安排成为关键环节。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "生成式引擎优化（GEO）避坑指南：从认知到实践的全面纠偏",
+   "url": "https://www.bestblogs.dev/article/71eb0c94f8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 2.033,
+   "summary_zh": "文章指出生成式引擎优化（GEO）是搜索范式的革命，需避免SEO思维，如关键词堆砌、忽视多模态内容等12类错误。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2026 企业智能体开发商落地盘点：交付路径、能力分布与厂商实践",
+   "url": "https://www.bestblogs.dev/article/8e35b348a3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 7.02,
+   "summary_zh": "2026 年企业智能体厂商分形科技、第四范式等五家的交付路径、技术能力与落地实践被梳理。核心考验是能否接入存量系统并稳定承担工作，选型关键在于需求匹配度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "90 后字节前高管 3 年干出 30 亿独角兽：AI+企业服务创业案例拆解",
+   "url": "https://www.bestblogs.dev/article/d0dde2566b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 3.039,
+   "summary_zh": "90后前字节高管创业3年估值达30亿，聚焦AI+企业服务，针对中小企业智能化运营痛点，将AI能力封装为开箱即用模块，提升用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "我的合伙人是 AI",
+   "url": "https://www.bestblogs.dev/article/6323329a0c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 70,
+   "rank": 0.043,
+   "summary_zh": "AI 从工具变为智能合伙人，助力创业者实现一人公司模式。AI 在产品研发、内容生产等环节深度赋能，改变融资逻辑与组织结构，可能催生新独角兽。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "对话 AI 创业者",
+   "url": "https://www.bestblogs.dev/article/68d73781a4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 75,
+   "rank": 1.04,
+   "summary_zh": "《对话 AI 创业者》节目邀请多位 AI 领域创业者，分享 AIGC 技术在内容创作、数字人、营销等场景的落地经验。嘉宾强调技术需结合商业模式实现落地，AI Agent 定义尚存争议，新闻业应用应聚焦降本增效。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Lots of Locks 网站改版案例",
+   "url": "https://www.bestblogs.dev/article/9a1ea09795?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 75,
+   "rank": 2.034,
+   "summary_zh": "Elyakim 重建 Lots of Locks 网站，保留 Tressie 的 Sisterlocks 历史资料，采用响应式设计与米白蓝金配色。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "These are the best design books of 2026 —— 年最佳设计书籍：科技、文化与地缘政治中的设计反思",
+   "url": "https://www.fastcompany.com/91659612/best-design-books?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 70,
+   "rank": 5.021,
+   "summary_zh": "2026年最佳设计书籍聚焦设计在科技、文化与地缘政治变革中的角色，强调反思与适应。对产品设计者而言，这些书提供了理解行业趋势和用户需求的新视角，有助于在快速变化的环境中做出更符合实际的设计决策。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "The danger of delegating UX research synthesis to AI —— AI生成的UX研究摘要可能因忽略数据复杂性而误导团队",
+   "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 7.027,
+   "summary_zh": "AI生成的UX研究摘要可能因忽略数据复杂性而误导团队。某快消品客户曾用AI处理数百份用户调研，虽提升效率，但遗漏关键细节。设计师需亲自验证AI结论，确保决策基于完整证据。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Claude Wrote Most of an IRS App —— Claude 为 IRS 开发新移动应用，AI 主导税务软件开发",
+   "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app",
+   "source": "Every",
+   "cat": "AI新闻",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "Claude 为 IRS 开发了新移动应用。AI 在税务软件开发中承担主要工作，可能影响产品设计对自动化工具的依赖程度。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+   "url": "https://www.solidot.org/story?sid=86269",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 0.035,
+   "summary_zh": "三省堂将2026年度词定为‘ギュられる’，意为被AI超越或取代。小学馆则推出‘〇〇疲れ’，如AI-zukare，指因AI产生的疲劳。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "Pixels of the Week – December 27, 2026 —— AI字体趋同问题引发讨论，设计应以目标为核心",
+   "url": "https://stephaniewalter.design/blog/pixels-of-the-week-december-27-2026/",
+   "source": "Stephanie Walter",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 5.033,
+   "summary_zh": "AI字体趋同问题被讨论，设计策略应以目标而非工具为核心。文章还提到机器无法复制钩针工艺，并列出大科技公司劣化现象索引及照片对比检查工具介绍。",
+   "source_count": 1,
+   "sources": [
+    "Stephanie Walter"
+   ]
+  },
+  {
+   "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+   "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-27",
+   "score": 85,
+   "rank": 8.032,
+   "summary_zh": "MCP 服务器默认返回完整客户数据，导致隐私泄露风险。产品设计需在工具响应中限制返回字段，避免多余数据流入模型上下文、日志和下游系统。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "X观点｜模型现在能同时处理多项任务，而6-8个月前还做不到",
+   "url": "https://x.com/trq212/status/2136965333894443166",
+   "source": "X · @trq212",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-26",
+   "score": 85,
+   "summary_zh": "模型现在能同时处理多项任务，而6-8个月前还做不到。这对产品设计意味着，交互方式需支持多任务并行，提升效率。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 1407,
+   "rank": 5.021
+  }
+ ]
+}

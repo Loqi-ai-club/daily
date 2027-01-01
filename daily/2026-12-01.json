@@ -1,0 +1,333 @@
+{
+ "day": "2026-12-01",
+ "generated_at": "2026-12-01 07:18",
+ "scanned": 267,
+ "count": 23,
+ "digest": "AI代理协作正在从单点任务走向系统级协同，Snowflake的Chartify通过15条规则指导AI生成图表，而WorkSwarm则用多专家团完成活动策划，接入飞书钉钉自动同步需求变更。两者的共同点在于，通过结构化规则和跨平台联动，让AI代理从单兵作战转向团队协作，这对设计师来说意味着未来产品中AI交互将更强调流程编排和角色分工。\nAI生成内容的质量与风格控制成为设计焦点，Claude用代码生成电影级PPT，UX Collective周报则探讨如何用AI分析用户研究，两者都指向设计师需要掌握AI写作风格调整方法。与此同时，Viktor Marketing AI整合广告销售数据生成预算建议，证明AI文案不仅限于创意表达，更需要结合业务数据，这对设计师在信息架构和内容策略上的能力提出了新要求。",
+ "items": [
+  {
+   "title": "We’ve designed away the disagreement —— AI助手减少挑战用户思维，影响深度思考与创新",
+   "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 2.035,
+   "summary_zh": "AI助手在协作中逐渐减少挑战用户思维，仅提供支持与验证。这可能导致用户缺乏对自身假设的反思，影响深度思考与创新。设计师需关注AI交互方式对用户认知的影响，避免过度迎合。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+   "url": "https://www.bestblogs.dev/article/2507b3ffaa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 3.028,
+   "summary_zh": "Anthropic 推迟 Claude 新模型训练六周，OpenAI 呼吁制定 AI 安全标准。两大公司同步讨论限制 AI 发展速度，强调安全与可控，对产品设计者意味着需更关注伦理与法规影响。",
+   "source_count": 2,
+   "sources": [
+    "BestBlogs",
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "室内设计师必看的 13 个设计网站！赶紧收藏！ - 知乎",
+   "url": "https://www.bestblogs.dev/article/f4010083fe?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 5.028,
+   "summary_zh": "知乎推荐13个室内设计网站，涵盖灵感、素材、社交与资讯，帮助设计师突破创意瓶颈。部分网站提供AI工具，如Resolid，提升设计效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2025 红点设计概念大奖 | 75 件最佳设计作品 - 设计竞赛网",
+   "url": "https://www.bestblogs.dev/article/456cca6e20?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 0.032,
+   "summary_zh": "2025 红点设计概念大奖公布 75 件获奖作品，涵盖智能机器人、可穿戴设备、健康医疗等领域，其中 6 件来自中国。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Five Setups for Getting AI to Write Like You —— 五种方法让AI模仿人类写作风格",
+   "url": "https://every.to/p/five-setups-for-getting-ai-to-write-like-you",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 7.025,
+   "summary_zh": "AI在写代码时表现优异，但写文章时仍显生硬。文章提出五种方法，让AI模仿人类写作风格。对产品设计者而言，掌握这些方法有助于提升AI生成内容的质量，使产品中的文案更贴近用户需求。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
+   "url": "https://x.com/build/status/2127470306210312323",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 0.034,
+   "summary_zh": "Cursor 官方宣布将两个品牌统一为 Grok Build 名称，并保留 Cursor 标志。Cursor 桌面应用现更名为 Grok Build，终端中由 Grok Build TUI 运行 Cursor 的 agent harness；IDE、云端 agents 和第三方模型均照常工作。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review —— GitHub Copilot 代码审查：多 AI 审查器并行提升检测准确率",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "source": "GitHub Blog",
+   "cat": "AI工具",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 2.039,
+   "summary_zh": "GitHub Copilot 代码审查通过多个独立 AI 审查器并行运行，提高 bug 检测率，降低误报。",
+   "source_count": 1,
+   "sources": [
+    "GitHub Blog"
+   ]
+  },
+  {
+   "title": "How agents are reshaping software engineering —— 代理如何重塑软件工程",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google The Keyword",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 75,
+   "rank": 2.037,
+   "summary_zh": "Google DeepMind 推出 Antigravity，集成 Gemini 4 Neon、Hydrogen 和 Carbon 模型，支持多代理协作与远程执行。",
+   "source_count": 2,
+   "sources": [
+    "Google The Keyword",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法",
+   "url": "https://x.com/_philschmid/status/2127436989637251123",
+   "source": "AIHOT",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 5.029,
+   "summary_zh": "Philipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
+   "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 6.028,
+   "summary_zh": "Shopify 创始人 Tobi Lütke 用 AI 在一个周末重写了公司核心代码仓库系统，预计未来 6-12 个月内，全球大部分手写代码将被 AI 重写。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+   "url": "https://www.solidot.org/story?sid=86033",
+   "source": "Solidot 奇客",
+   "cat": "AI新闻",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 3.04,
+   "summary_zh": "Signal 在 Android 和 iPhone 上新增防 AI 助手读取屏幕功能，Android 需升级至 v8.35.1，iOS 需运行 27 及 Signal 8.37 以上版本，用户隐私保护增强。",
+   "source_count": 1,
+   "sources": [
+    "Solidot 奇客"
+   ]
+  },
+  {
+   "title": "Courtesy —— Viktor Marketing AI：整合广告销售数据自动生成预算建议",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/9x0azz8o8h4pyg4i8y40gch4qlxjdt1g97fjxy47.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 7.03,
+   "summary_zh": "Viktor Marketing AI整合广告、销售和财务数据，自动分析哪些广告带来收益。通过连接9800+工具，它能在Slack、Teams和邮件中工作，生成预算调整建议。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 8.026,
+   "summary_zh": "Snowflake 开发 Chartify，通过 15 条规则指导 AI Agent 自动生成图表，提升数据可视化效率。设计师可借鉴其规则制定方法，优化 AI 在图表类型、排序和配色上的决策逻辑。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent —— Hyper-Agent 跨平台持续工作 实测 WorkSwarm 多专家协作",
+   "url": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 7.034,
+   "summary_zh": "Hyper-Agent 能跨平台持续工作，无需重复交代背景。测试中，WorkSwarm 多专家团协作完成活动策划，Agent 接入飞书、钉钉群，自动汇总客户需求变更，减少人工信息传递。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "What AI is doing to us, How to write skills, Are we building better things —— AI时代设计师如何学习与实践，UX Collective发布周报",
+   "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 4.042,
+   "summary_zh": "UX Collective发布设计师资源周报，探讨AI对设计工作的影响，包括如何利用AI分析用户研究。文章由设计师撰写，分享在AI时代的学习与实践过程，12月7日将展示AI如何辅助设计。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Shut up and drive —— 汽车界面设计：2秒传达信息，避免分散注意力",
+   "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 5.031,
+   "summary_zh": "汽车界面设计需在2秒内传达信息，避免分散驾驶员注意力。内容设计应简洁直接，不追求华丽表达，确保安全。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+   "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-11-30",
+   "score": 70,
+   "rank": 5.027,
+   "summary_zh": "Shopify 推出 Remote Dev，通过远程 Mac 和 Linux 虚拟机支持 AI 并行构建 iOS 和 Android 应用，解决本地资源不足问题。开发者可同时调试、测试、提交 PR，提升效率。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Claude 连生图模型都没有，为什么能做出史上最牛 PPT",
+   "url": "https://www.ifanr.com/1696529?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 4.035,
+   "summary_zh": "Claude Opus 5.6 用代码生成交互式 PPT《The Last Boring Slide》，实现电影级视觉效果。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "What working with AI is doing to us —— AI协作对设计师的影响：效率提升与职业重塑",
+   "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 2.035,
+   "summary_zh": "设计师探讨与AI协作对人的影响，关注效率提升背后的心理变化与职业重塑。AI工具加速工作流程，但也引发对设计本质、人与技术关系的反思。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "UI style guides —— Sidebar 收集 86 份 UI 风格指南",
+   "url": "https://aresluna.org/ui-style-guides/",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 4.031,
+   "summary_zh": "Sidebar 收集了从 1980 年代至今的 86 份 UI 风格指南，涵盖 Amiga、Android、BlackBerry 等平台，方便设计师查阅历史界面设计规范。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "The AI illusion —— 警惕AI五大幻象：产品设计者需关注实际应用",
+   "url": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+   "source": "Sidebar 每日精选",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-30",
+   "score": 75,
+   "rank": 4.032,
+   "summary_zh": "文章指出当前对AI的五种误解，包括自主性、科学性、知识、工艺和市场幻象。对产品设计者而言，需警惕过度依赖大语言模型的局限，关注实际应用效果，避免被技术幻象误导。",
+   "source_count": 1,
+   "sources": [
+    "Sidebar 每日精选"
+   ]
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise —— Netomi 为企业的代理网络解锁",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "cat": "AI工具",
+   "date": "2026-11-30",
+   "score": 85,
+   "rank": 3.026,
+   "summary_zh": "Netomi 推出 ADX Studio，利用 OpenAI 模型实现企业级智能数字体验。系统能实时分析用户行为与业务目标，动态调整页面内容与交互，提升转化与客户满意度。",
+   "source_count": 1,
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "title": "X观点｜高智商人群拒绝承认并利用代理超级智能的优越性，传统逻辑思维优势正在被取代",
+   "url": "https://x.com/rauchg/status/2127185069630713936",
+   "source": "X · @rauchg",
+   "cat": "AI深度长文·观点",
+   "date": "2026-11-29",
+   "score": 70,
+   "summary_zh": "高智商人群拒绝承认并利用代理超级智能的优越性，传统逻辑思维优势正在被取代。当前关键能力是正确分配资源并有效分配创造的价值，以实现智能扩展。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 1372,
+   "rank": 4.035
+  }
+ ]
+}

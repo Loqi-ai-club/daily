@@ -1,0 +1,191 @@
+{
+ "day": "2026-12-14",
+ "generated_at": "2026-12-14 07:12",
+ "scanned": 194,
+ "count": 13,
+ "digest": "今天多个内容指向 AI 在创作与设计流程中的角色转变，从辅助工具走向深度协作伙伴。在内容创作领域，有系统能分析作者风格并提供个性化反馈，推动设计者重新思考与 AI 的互动逻辑；而在广告设计中，Wilco AI 通过结构化相邻镜头设计，使 AI 生成的视频更符合逻辑与用户理解。两者共同说明，AI 不再只是生成工具，而是需要设计师主动设计交互方式与输出逻辑的智能协作者。\nAI 在创意与产品打磨中的价值也受到更多关注。即刻 App 的开发者在使用 AI 后，发现优化体验的关键已不再是代码效率，而是对细节的反复打磨，比如美术风格、音效与天气的深度联动。同时，视频生成模型价格大幅下降，HappyWan 和 Midjourney V9 提供了更强的控制力与审美表现，让设计师能更快验证创意并封装垂直模型。这些变化表明，AI 正在降低试错成本，推动创作从粗放走向精细化。",
+ "items": [
+  {
+   "title": "Claude 2026 倒计时第13天：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+   "url": "https://x.com/adocomplete/status/2132219006992142626",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-13",
+   "score": 85,
+   "rank": 5.013,
+   "summary_zh": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Wilco AI 广告拆解：生成前如何设计相邻镜头 - ONCE 一度影像",
+   "url": "https://www.bestblogs.dev/article/9423b4a410?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 85,
+   "rank": 4.017,
+   "summary_zh": "Wilco AI 广告通过相邻镜头结构化设计，确保观众理解人物关系与产品功能。每格分镜需明确‘人碰得到哪里’‘具体操作’‘结果如何’，并用草图和实物验证，避免后期返工。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 理解我的生命体：内容创作的新维度",
+   "url": "https://www.bestblogs.dev/status/2132158504811266461?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 87,
+   "rank": 5.015,
+   "summary_zh": "某AI系统能深入分析作者创作模式、风格和意图，提供个性化反馈，帮助优化创作流程。这对产品设计者意味着，AI正从工具转向智能合作伙伴，需重视个性化理解与深度交互的设计。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "6.3 Astra 开发的无限地图机甲飞行游戏",
+   "url": "https://www.bestblogs.dev/status/2132157642479141165?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-13",
+   "score": 82,
+   "rank": 1.024,
+   "summary_zh": "Astra 技术实现机甲飞行游戏的无限地图功能，支持 6 小时持续运行。新增机甲自定义装配，提升游戏深度与用户参与度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "视频模型迎来大降价，AI 助理明年必有一战",
+   "url": "https://www.bestblogs.dev/podcast/971c78cd7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 85,
+   "rank": 3.019,
+   "summary_zh": "视频模型价格下降，HappyWan 45 秒生成视频，控制力来自参考视频与关键帧；Midjourney V9 提升审美与笔触，设计师封装 taste 成垂直模型。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润",
+   "url": "https://www.bestblogs.dev/podcast/f736d0906?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 70,
+   "rank": 2.021,
+   "summary_zh": "OpenAI 与 Anthropic 联合预警 AI 可能攻破现代密码学，美国 NSA 加速推进后量子密码部署。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "成年人自主学习中对话式AI的角色与潜力",
+   "url": "https://www.bestblogs.dev/article/3327e726cd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 85,
+   "rank": 2.019,
+   "summary_zh": "研究发现，成人学习者认为对话型AI在自主学习中可扮演伴走、教授、反馈和促进四类角色，其角色认知主要受学习者个人特征影响，而非学习领域或互动频率。AI在学习各阶段均有益，但批判性思考阶段仍需导师参与。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 带来的心灵慰藉",
+   "url": "https://www.bestblogs.dev/status/2132137569232331115?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 87,
+   "rank": 0.02,
+   "summary_zh": "与AI短暂对话可缓解焦虑，因其冷静、耐心且无偏见。AI能帮助整理思绪，提供一致关注，成为理想的情绪管理工具。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "其实有了 AI 之后，再说代码数量和效率其实意义不大了。在 - 即刻 App",
+   "url": "https://www.bestblogs.dev/article/403b969463?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 85,
+   "rank": 6.013,
+   "summary_zh": "开发「专注漫步」时，作者反思AI时代代码数量和效率已不重要，重点在于细节打磨。例如美术风格反复修改、优化掉80%性能浪费、音效试听超50小时、深度联动天气与音效等，强调产品需融入人文关怀，而非单纯追求开发速度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2026年度AI十大趋势发布｜量子位智库",
+   "url": "https://www.qbitai.com/2026/12/516918.html",
+   "source": "量子位",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 85,
+   "rank": 1.02,
+   "summary_zh": "2026年AI十大趋势发布，涵盖国产算力规模化、AI自我进化、评测基准升级等。",
+   "source_count": 1,
+   "sources": [
+    "量子位"
+   ]
+  },
+  {
+   "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+   "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 70,
+   "rank": 6.014,
+   "summary_zh": "AI 从工具转向工作承担者，需重构组织与流程。谭宇在 AICon 北京分享如何通过 BA-FDE-平台协作，实现 AI Native 转型，明确职责分工与能力复用，推动研发组织演进。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "How to lose a streak of loyal users —— Duolingo CEO谈AI如何提升学习体验与用户增长",
+   "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 70,
+   "rank": 1.021,
+   "summary_zh": "Duolingo CEO Luis von Ahn在2022年CNBC采访中展示了公司如何通过AI技术提升学习体验，学生反馈其工作文化强调创新与用户增长。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "X观点｜用户在台湾日月潭用GPT-6.3和WebGPU实时生成互动场景，支持音效、降…",
+   "url": "https://x.com/ryolu_/status/2131953317786083708",
+   "source": "X · @ryolu_",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-13",
+   "score": 85,
+   "summary_zh": "用户在台湾日月潭用GPT-6.3和WebGPU实时生成互动场景，支持音效、降雨和日落效果。设计师可借此探索AI与浏览器端实时渲染结合的创意应用。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 411,
+   "rank": 3.019
+  }
+ ]
+}

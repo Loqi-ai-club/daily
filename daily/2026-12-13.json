@@ -1,0 +1,388 @@
+{
+ "day": "2026-12-13",
+ "generated_at": "2026-12-13 07:15",
+ "scanned": 199,
+ "count": 27,
+ "digest": "今天 AI 在视频生成和内容创作领域继续扩展边界，GPT-6.3 Astra 展示了仅凭一句话就能生成深圳和广州电影感宣传片的能力，自主调用多种工具完成动态效果与配乐。与此同时，阿里 HappyWan 模型实现了 45 秒长视频生成和 70 个参考输入，推动 AI 视频进入长叙事时代，设计者需重新思考工作流编排与一致性。这些进展不仅提升了创作效率，也对设计师在分镜与判断上的能力提出了更高要求。\nAI 在办公与协作场景中的应用也在加速落地，Canva 推出的 AI 创意助手 Cora 支持多格式创作，适合从个人到企业级用户的多样化需求；WPS Comate 则聚焦企业 AI 办公，强调通过降本增收提升运营效率。与此同时，开源工具如 zlib 和 Lieflat Less AI Tone，分别在命令行创作与 AI 写作优化方面提供了实用支持，帮助设计师与创作者在人机协作中保持内容质量与控制力。",
+ "items": [
+  {
+   "title": "命令行工具集成阅读与 AI Agent",
+   "url": "https://www.bestblogs.dev/status/2131852842897969643?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 5.029,
+   "summary_zh": "开源工具 zlib 允许用户在命令行中管理电子书资源，并集成 Claude Code 和 Codex Agent，实现通过自然语言指令自动搜索、下载并推送到 Kindle。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "隐形冠军／Giftpack 下一步 让 AI 变产品设计师 | 科技产业 | 产业 | 经济日报",
+   "url": "https://www.bestblogs.dev/article/65258e2142?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 3.04,
+   "summary_zh": "Giftpack 用 AI 技术切入亚洲企业礼赠品市场，市场规模达九千多亿美元。AI 成功关键在于理解人类行为与信任机制，而非单纯技术实现，为传统行业提供数字化转型路径。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "隐形冠军／SparkLabs：Giftpack 台湾工程团队 扮最有力后盾 | 科技产业 | 产业 | 经济日报",
+   "url": "https://www.bestblogs.dev/article/3a7b9e789b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 2.035,
+   "summary_zh": "Giftpack 台灣工程團隊專注於將 AI 技術嵌入企業日常流程，而非開發新模型。這代表台灣新創的機會在於解決實際商業痛點，成為企業的「隱形冠軍」。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+   "url": "https://x.com/adocomplete/status/2131826423690109002",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 5.032,
+   "summary_zh": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "不用数学看懂 ChatGPT：从读入一句话到生成下一个词元",
+   "url": "https://www.bestblogs.dev/video/cdb7485d46?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 8.031,
+   "summary_zh": "文章用猫打翻杯子的例子，讲解大模型生成文本的六个步骤，包括分词、向量表示、注意力机制等。对产品设计者而言，理解生成过程有助于优化提示词设计，提升用户提问与答案核查的效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "开源工具专治 AI 写作套路",
+   "url": "https://www.bestblogs.dev/status/2131823398716400120?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 6.022,
+   "summary_zh": "开源工具 Lieflat Less AI Tone 分析 520 万字语料，检测 AI 写作中的机械句式和空话堆砌，生成报告后优化内容，适合使用 ChatGPT 等工具的写作者，保留原风格并提升可读性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Cora: Canva's AI creative assistant | Canva —— Canva 推出 AI 创意助手 Cora，支持多格式创作",
+   "url": "https://www.bestblogs.dev/article/d19d18f1f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-12",
+   "score": 95,
+   "rank": 6.039,
+   "summary_zh": "Canva 推出 AI 创意助手 Cora，支持文档、演示文稿、社交帖子等多格式创作，用户可实时编辑细节并控制隐私权限。适用于小企业、个人及职场场景，提供免费至企业级的定价方案。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 做视频的两条路：代码逐帧渲染和模型生成画面",
+   "url": "https://www.bestblogs.dev/video/b7e0f42d71?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 6.038,
+   "summary_zh": "文章对比两种AI视频生成方式：代码逐帧渲染和模型生成画面。前者可单独修改元素，后者改字需重跑整段。代码适合精确动效，模型适合写实场景。作者用实例说明改稿成本差异，强调按需求选择流程。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "我只用一句话交代任务，GPT-6.3 Astra 用代码生成了视频和音乐",
+   "url": "https://www.bestblogs.dev/article/665f959668?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 3.025,
+   "summary_zh": "GPT-6.3 Astra 通过两轮交互，用代码生成了 36 秒 1080p 视频及原创配乐，展示多模态生成能力。Ultra 模式耗时约 16 分 26 秒，额度消耗适中。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "人工智能能帮普通人做什么？从日常任务开始",
+   "url": "https://www.bestblogs.dev/article/5d2784d5d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 5.03,
+   "summary_zh": "AI 可通过日常语言辅助写作、计划、学习、工作效率提升及生活事务，如邮件起草、旅行规划、食谱推荐等。对产品设计者而言，需考虑用户如何自然地与 AI 交互，确保工具易用且不替代用户判断。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "HappyWan 实测：AI 视频进入长叙事时代",
+   "url": "https://www.bestblogs.dev/article/3399567fd4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 4.033,
+   "summary_zh": "阿里HappyWan模型支持45秒长视频生成和70个参考输入，实现连续叙事。设计者需关注工作流编排与一致性，剪辑师角色转向流程管理，AI降低重复劳动，但提升对分镜与判断的要求。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 助力认识自我：从「实然」到「应然」的哲学转向",
+   "url": "https://www.bestblogs.dev/status/2131789247191626172?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 0.026,
+   "summary_zh": "AI 能力提升使提示词从需求描述转向「愿望」，对话从现实描述转向可能世界选择。AI 可掌握「实然」，但需价值前提推导「应然」，揭示 AI 决策的哲学边界。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "只说一句话，GPT-6.3 Astra 生成了深圳和广州两支电影感宣传片",
+   "url": "https://www.bestblogs.dev/article/80a0e03d5d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-12",
+   "score": 90,
+   "rank": 3.037,
+   "summary_zh": "GPT-6.3 Astra 仅凭一句提示词，生成深圳和广州电影感宣传片，自主调用生图、编程和音视频工具，完成动态效果与原创配乐。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 赋能个人认知：从信息枢纽到知识觉醒",
+   "url": "https://www.bestblogs.dev/status/2131786458671567093?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 75,
+   "rank": 2.024,
+   "summary_zh": "作者构建 Personal Knowledge Assistant 系统，接入微信、群聊等数据，AI 直接读取行为数据，发现隐性知识与认知盲区。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "创意绝了！中国奶茶广告 AI 绘画提示词，简笔画小人竟然和奶茶互动起来了",
+   "url": "https://www.bestblogs.dev/article/c7338e7cb6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 2.033,
+   "summary_zh": "中国奶茶广告用AI绘画将真实奶茶摄影与简笔画小人结合，创造互动场景。这种混合媒介海报通过视觉反差和故事感增强品牌吸引力，适合社交媒体传播。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI Coding 工程化研发实战",
+   "url": "https://www.bestblogs.dev/article/05964b6296?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 5.042,
+   "summary_zh": "AI Coding 工程化需构建上下文工程、Agent 工作流、质量门禁和效能度量，实现规模化落地。产品设计者应关注四层工具形态选型、规格驱动的全链路环节及质量门禁，提升工程化厚度。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 7.04,
+   "summary_zh": "快手在AICon北京分享Vision设计Agent的多智能体与人机协同实践，通过动效生成、骨骼绑定等案例，探讨Agent与设计师协作的职责边界与系统价值。设计师可借助专业GUI精准介入，提升交付效率与质量。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+   "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 3.03,
+   "summary_zh": "金山办公推出WPS Comate，聚焦企业AI办公场景，强调提升运营效率与降本增收。企业开始尝试AI应用，采购方式和付费逻辑发生变化，厂商需提供更贴合业务的实际价值。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+   "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 5.034,
+   "summary_zh": "胡朋在AICon北京分享《面向持续变化的长期工作：数字员工Agent的架构设计与落地实践》，介绍QoderWake三层分工机制与上下文管理方案，内部评测中多轮连续性从0提升至86.56，任务完成与投递…",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "Why ‘silent speech’ is AI’s new frontier —— Meta 和 OpenAI 推出始终在线 AI 助手",
+   "url": "https://www.fastcompany.com/91652738/why-silent-speech-is-ais-new-frontier?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 2.027,
+   "summary_zh": "Meta 和 OpenAI 推出始终在线的 AI 助手，如 Muse Charm 和 Dots，随时响应用户指令。这种技术可能改变人与 AI 的互动方式，使 AI 成为日常生活中不可或缺的助手。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+   "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 70,
+   "rank": 3.027,
+   "summary_zh": "Barbara Oakley 在 GOTO 大会指出，批判性思考 AI 输出依赖长期记忆中的神经联结，缺乏知识基础的人难以判断 AI 结果是否正确。她建议让 AI 向用户提问，以深化专业能力。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+   "url": "https://www.ithome.com/1/040/972.htm",
+   "source": "AIHOT",
+   "cat": "AI新闻",
+   "date": "2026-12-12",
+   "score": 85,
+   "rank": 3.03,
+   "summary_zh": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。",
+   "source_count": 2,
+   "sources": [
+    "AIHOT",
+    "华尔街见闻"
+   ]
+  },
+  {
+   "title": "X观点｜2026年写文档方法：用AI生成初稿，多线程优化，反复修改后放弃，声称AI完…",
+   "url": "https://x.com/realmadhuguru/status/2131527015643902347",
+   "source": "X · @realmadhuguru",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-11",
+   "score": 85,
+   "summary_zh": "2026年写文档方法：用AI生成初稿，多线程优化，反复修改后放弃，声称AI完成。另一种是手动写，一天完成，被称老派。对产品设计者意味着：AI协作效率高但需后期调整，传统方法仍有效且被认可。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 121,
+   "rank": 4.033
+  },
+  {
+   "title": "X观点｜Project Genie 现开放实时体验，无需订阅或邀请",
+   "url": "https://x.com/GoogleLabs/status/2131529602875174973",
+   "source": "X · @GoogleLabs",
+   "cat": "AI工具",
+   "date": "2026-12-11",
+   "score": 85,
+   "summary_zh": "Project Genie 现开放实时体验，无需订阅或邀请。用户可直接登录参与直播互动，AI Ultra 订阅者可使用直播应用发起活动。设计师可借此测试实时协作功能，观察用户行为反馈。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 165,
+   "rank": 4.033
+  },
+  {
+   "title": "X观点｜Vercel 演示了基于 NeDO 的商店 demo，展示了布料物理模拟的突…",
+   "url": "https://x.com/rauchg/status/2131560563985756662",
+   "source": "X · @rauchg",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "summary_zh": "Vercel 演示了基于 NeDO 的商店 demo，展示了布料物理模拟的突破。AnkaHeChen 的研究实现了浏览器端高效运行，为前端交互和实时渲染提供了新思路。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 376,
+   "rank": 4.033
+  },
+  {
+   "title": "X观点｜X 的 Aaron Levie 指出，随着 AI 模型能力提升，产品设计需从…",
+   "url": "https://x.com/levie/status/2131605029044044078",
+   "source": "X · @levie",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 90,
+   "summary_zh": "X 的 Aaron Levie 指出，随着 AI 模型能力提升，产品设计需从限制 AI 行为转向支持其更广泛能力，包括提供沙盒环境、工具使用和任务评估。当前重点是定义领域、优化 UX 并加强安全与数据访问控制。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 93,
+   "rank": 4.033
+  },
+  {
+   "title": "X观点｜Capy Captains 改变了我对软件工厂运作的理解，其在代理编程方面的…",
+   "url": "https://x.com/garrytan/status/2131598959835853265",
+   "source": "X · @garrytan",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-12",
+   "score": 85,
+   "summary_zh": "Capy Captains 改变了我对软件工厂运作的理解，其在代理编程方面的表现几乎达到当前最优水平。对产品设计者而言，这提供了更高效、智能的开发工具选择。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 94,
+   "rank": 4.033
+  }
+ ]
+}

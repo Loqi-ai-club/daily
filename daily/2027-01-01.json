@@ -1,0 +1,261 @@
+{
+ "day": "2027-01-01",
+ "generated_at": "2027-01-01 07:18",
+ "scanned": 256,
+ "count": 18,
+ "digest": "今天的设计领域重点关注了AI如何重塑交互逻辑与用户意图的表达。苹果在WWDC26推出的App Intents功能，允许Siri跨应用调用能力，推动设计师思考无界面交互场景下的体验设计。与此同时，AI推动UX从结构化导航转向意图驱动，用户可通过自然语言直接描述需求，系统自动响应，设计师需重新构建更灵活的交互逻辑。这两项进展共同指向一个趋势：设计不再局限于界面，而是更关注用户意图的捕捉与自动化流程的自然衔接。\n在设计验证与用户共创方面，设计师正借助真实行为数据优化产品细节。有团队通过用户上传的照片和视频反馈，识别出焊接转角、挡泥板高度等实际使用中的问题，据此调整产品设计。这种基于用户共创的改进方式，与AI生成内容的效率提升形成对比，例如六神磊磊用阿里HappyWan生成AI说唱视频，仅用两天完成歌词创作。两者共同说明，设计过程正从依赖主观判断，转向融合用户数据与AI辅助的高效迭代。",
+ "items": [
+  {
+   "title": "Designing for intentionality in the post-interface era —— App Intents功能发布，设计师需应对无界面交互挑战",
+   "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 85,
+   "rank": 8.024,
+   "summary_zh": "苹果在WWDC26推出App Intents功能，允许Siri跨应用调用能力，减少用户操作。对设计师而言，需考虑如何在无界面交互场景中保持用户意图明确，设计更自然的自动化体验。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Beyond the interface: how AI is rewriting UX —— AI改变UX：从界面到意图驱动的交互设计",
+   "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 90,
+   "rank": 7.023,
+   "summary_zh": "AI推动UX从结构化导航转向意图驱动，用户可直接描述需求，系统自动响应。设计师需重新思考交互逻辑，减少预设路径，关注上下文理解与自然语言处理。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "杨立昆：攻击我最薄弱的地方；网友：行，给你上个合集",
+   "url": "https://www.leiphone.com/category/academic/heFhNeU4L8lZNpV8.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 70,
+   "rank": 2.03,
+   "summary_zh": "Yann LeCun 与网友就大语言模型能力边界展开争论，网友整理出11个反例并持续更新。这场讨论涉及AGI技术路线，引发研究者和开发者关注。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "GAIR 2026 空间智能 & 多模态论坛：Astra 之后，空间智能该押通用还是专用模型？",
+   "url": "https://www.leiphone.com/category/industrynews/CDFSxa0UM22ecb8e.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 75,
+   "rank": 4.032,
+   "summary_zh": "GPT-6 Astra在空间任务中表现不稳定，引发对通用模型与专用模型路线的讨论。空间智能需重新评估技术独特性，明确哪些能力可被通用模型替代，哪些需长期投入。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "全网播放4500万，六神磊磊《唐宋好声音》幕后：阿里HappyWan生成，提示词超一万字",
+   "url": "https://www.leiphone.com/category/industrynews/pdj6XzsGXlIREHMx.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-31",
+   "score": 70,
+   "rank": 4.028,
+   "summary_zh": "六神磊磊用阿里HappyWan生成AI说唱视频《唐宋好声音》，播放量达4500万。视频融合唐诗宋词，由AI辅助完成，仅用两天创作歌词，三周制作视频。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "设计验证：有效增强设计方案说服力！| 美啊-见证设计的力量",
+   "url": "https://www.bestblogs.dev/article/6c47be2033?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 85,
+   "rank": 7.022,
+   "summary_zh": "文章介绍了五秒测试、简易可用性测试和Bugbash三种快速验证方法，帮助设计师提升说服力并降低产品风险。五秒测试验证信息优先级，简易测试通过2-3名用户反馈发现逻辑问题，Bugbash在发布前集中发现缺陷。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "联想乐享 5.0：企业门户形态的代际跃迁",
+   "url": "https://www.bestblogs.dev/article/27f680ef71?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-31",
+   "score": 85,
+   "rank": 2.035,
+   "summary_zh": "联想乐享5.0推出企业智能体门户，用户可在多平台提问，实现意图入口和任务编排，2026年11月月活超1000万、零售额突破50亿元，转化率提升25%。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+   "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+   "source": "AIHOT",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 70,
+   "rank": 2.037,
+   "summary_zh": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+   "url": "https://x.com/adocomplete/status/2138726896280191485",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-31",
+   "score": 90,
+   "rank": 6.028,
+   "summary_zh": "Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "胶带、图纸、凌晨的群消息：一段用户共创的细账",
+   "url": "https://www.bestblogs.dev/article/81a4232b01?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 88,
+   "rank": 7.033,
+   "summary_zh": "用户通过照片和视频反馈，识别出焊接转角等实际使用约束，推动产品改进。设计团队据此调整打磨、挡泥板高度等细节，并优化反馈规则，强调真实行为数据对产品设计的指导价值。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+   "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-31",
+   "score": 70,
+   "rank": 6.033,
+   "summary_zh": "微软用AI重构Windows 11内置照片应用，新版图库由AI主导编写，全球10亿用户已升级。但用户反馈功能缺失、应用消失，架构采用WebView2网页套壳，引发技术社区质疑。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "AI 让 3D 创作效率大幅提升但制作乐趣减弱",
+   "url": "https://www.bestblogs.dev/status/2138715563119825048?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 85,
+   "rank": 0.037,
+   "summary_zh": "3D 创作者 Jalex Rosa 用 AI Agent 将 9 个月项目压缩至 5 天，但过程变得‘无聊’。AI 提升效率的同时，可能削弱创作乐趣，引发对技术与人类价值关系的思考。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+   "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 70,
+   "rank": 0.049,
+   "summary_zh": "Anthropic 宣称内部 51% 的 AI 研发工作已达到自动化级别 4，AI 自主编写代码比例达 96.4%。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "张小珺 Jùn｜商业访谈录",
+   "url": "https://www.bestblogs.dev/article/07ad04c05a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 75,
+   "rank": 0.033,
+   "summary_zh": "张小珺主持的《张小珺商业访谈录》以2至7小时深度对话形式，聚焦AI、科技巨头等领域，已连载165期。主持人曾获亚洲卓越新闻奖，节目内容密度高，涵盖前沿信息与人物表达。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 技术前沿动态：界面革新、游戏平台与化学突破",
+   "url": "https://www.bestblogs.dev/article/3ba048cb03?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 75,
+   "rank": 5.032,
+   "summary_zh": "IUI 框架整合多模态数据，意图识别准确率达 92.3%，医疗场景采纳率提升 41%；AI 游戏平台开发周期缩短至 10 天。对产品设计者而言，交互效率和开发速度的提升可优化用户体验和迭代节奏。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "创业者复盘：如何判断出海 AI 产品该不该立项？",
+   "url": "https://www.bestblogs.dev/article/f05edd8c3e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 85,
+   "rank": 3.037,
+   "summary_zh": "文章提出判断AI出海产品立项的四个维度：验证用户场景真实性、评估市场规模与竞品、确保产品竞争力、结合技术与业务选择项目。建议通过Fiverr、Ahrefs等工具分析需求与市场，强调用户场景是产品落地前提。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "网站改版升级的最佳实践：案例分享和经验总结",
+   "url": "https://www.bestblogs.dev/article/39ed46dbe4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 85,
+   "rank": 5.031,
+   "summary_zh": "京东商城和美团网改版采用简洁界面、响应式布局、优化搜索和个性化推荐，提升用户体验和转化率。改版前明确目标，系统优化设计，是成功关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "X观点｜Peter Yang认为，对多数人来说，AI的个性比智力更重要",
+   "url": "https://x.com/petergyang/status/2138443332359700723",
+   "source": "X · @petergyang",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-31",
+   "score": 70,
+   "summary_zh": "Peter Yang认为，对多数人来说，AI的个性比智力更重要。用户更倾向于选择智力足够、个性突出的AI。这对产品设计意味着，应更注重AI的个性塑造，而非单纯追求高智力。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 80,
+   "rank": 4.032
+  }
+ ]
+}

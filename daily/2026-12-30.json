@@ -1,0 +1,289 @@
+{
+ "day": "2026-12-30",
+ "generated_at": "2026-12-30 07:18",
+ "scanned": 253,
+ "count": 20,
+ "digest": "微软用 GitHub Copilot 重构 Windows 11 图库应用，代码命名改为 VibePhotos，团队在 VS Code 中利用 Copilot 搭建 WebGL 画廊，展示了 AI 在代码重构与界面开发中的实际应用；Slack 推出 AI 助手 Viktor，可在 Slack、Teams 和邮件中跨 9800+ 工具协作，进一步推动了 AI 在跨平台办公场景中的整合能力。这两项进展都指向 AI 在提升开发效率与协作广度上的潜力，尤其对设计与产品团队来说，意味着更多自动化与智能化的协作工具正在落地。",
+ "items": [
+  {
+   "title": "实测从一问一答到自主代办，个人智能体开启 AI 新竞争周期",
+   "url": "https://www.bestblogs.dev/article/47f13b3d25?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 4.033,
+   "summary_zh": "千问Go！能根据用户需求自动生成提醒和H5页面，但跨应用操作受限；灵光2.0在授权后可整理半年账单，但需开发者开放权限。AI助手在跨平台协作和权限管理上仍面临挑战。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "One of your most valuable design skills is explaining what you rejected —— 设计师需清晰解释被拒方案，提升团队协作",
+   "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 4.036,
+   "summary_zh": "设计师需清晰解释被拒绝的设计方案，如某次AI生成的原型因配色问题被拒，明确指出颜色影响用户注意力。这种能力帮助团队理解设计决策，提升协作效率。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "字节跳动 Seed 推出 SeedWorld 1.0：五大基准登顶，可编程世界模型改写 AIGC 与具身智能",
+   "url": "https://www.bestblogs.dev/article/ca9e209ad0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 3.035,
+   "summary_zh": "字节跳动 SeedWorld 1.0 支持代码、键鼠、语言和拖拽控制场景，机器人实验中真机任务成功率从 41.6% 提升至 71%。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "主动型智能体落地：不是让 AI 更会说话，而是让它持续干活",
+   "url": "https://www.bestblogs.dev/article/9ab7791186?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 75,
+   "rank": 2.036,
+   "summary_zh": "SaaS-Bench 测试显示，Claude Opus 4.7 在 106 项长程任务中仅完整通过 4 项，检查点得分 43.9%。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "模型每升一次级，就吃掉一批应用：差异化是这么消失的",
+   "url": "https://www.bestblogs.dev/article/e653b258f9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 2.039,
+   "summary_zh": "腾讯、阿里等公司整合智能体产品，如腾讯停服QClaw转向WorkBuddy，阿里公布JVS Claw停服安排。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "腾讯推出个人助手「小元」，蚂蚁灵波完成 60 亿元 A 轮融资",
+   "url": "https://www.bestblogs.dev/article/13c2fee40e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI新闻",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 1.04,
+   "summary_zh": "腾讯推出个人助手「小元」，支持代办外卖、叫车等任务，关键操作需用户确认；蚂蚁灵波完成 60 亿元 A 轮融资，用于具身智能模型研发。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "从「能聊天」到「会干活」：AI 模型前世今生与全球版图",
+   "url": "https://www.bestblogs.dev/article/4dfc33de4a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 6.027,
+   "summary_zh": "大语言模型从对话转向任务执行，海外闭源旗舰与国产开放权重模型路线不同。文章建议根据任务测试选型，如日常问答、编码办公等场景，需考虑模型的长时程编码、跨软件协作等能力。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 应用创业者不该沉沦为「大睡」，而应建设「教堂与寺庙」 | 赋能用户、填补需求鸿沟的机会",
+   "url": "https://www.bestblogs.dev/status/2137940981777625420?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 70,
+   "rank": 3.033,
+   "summary_zh": "AI应用创业者应构建具人气叙事的‘教堂’式产品，成为用户许愿的‘寺庙’，填补用户与模型间的鸿沟。用户不仅需要工具，更需要系统性学习与创作指引，这是可持续商业机会的关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "个人智能体会替你操作网页，身份验证还得你自己来",
+   "url": "https://www.bestblogs.dev/article/a5e9512a08?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 6.025,
+   "summary_zh": "腾讯「小元」通过云桌面代用户操作网页，遇到身份验证时交回控制权。设计个人智能体时需明确授权范围、高风险操作确认及结果验收，确保用户保留关键决策权。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "The latest AI news we announced in December 2026 —— 2026年12月我们宣布的最新AI新闻",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google The Keyword",
+   "cat": "AI新闻",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 2.036,
+   "summary_zh": "Google 2026 年 12 月推出 Gemini Helium 模型，性能与 Hydrogen 相当但输出 token 减少 40%，降低 20%-30% 实时编码成本。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Courtesy —— Slack 推出 AI 助手 Viktor，跨 9800+ 工具协作",
+   "url": "https://kill-the-newsletter.com/feeds/3pho9wz702o67zg3y2zc/entries/hec8mc7xd5xrakz5ch4c8a81cu293cn0z88ngwd5.html#p1",
+   "source": "AI Valley",
+   "cat": "AI工具",
+   "date": "2026-12-29",
+   "score": 90,
+   "rank": 7.019,
+   "summary_zh": "Slack 推出 AI 助手 Viktor，可在 Slack、Teams 和邮件中跨 9800+ 工具协作。",
+   "source_count": 1,
+   "sources": [
+    "AI Valley"
+   ]
+  },
+  {
+   "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+   "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 70,
+   "rank": 6.027,
+   "summary_zh": "2026 年，大模型竞争转向记忆能力，Clipto 通过本地化处理音视频，构建可检索、可溯源的记忆层。韩玫指出，记忆成为刚需的临界点是迁移成本高于更换模型成本，未来需在隐私、权限与冲突中做好记忆管理。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+   "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-29",
+   "score": 70,
+   "rank": 6.032,
+   "summary_zh": "亚马逊推出Quick插件，卖家可直接接入Seller Central数据，AI分析广告、库存与利润。工具整合减少数据碎片，提升效率，尤其在利润核算、断货预警和广告优化上节省时间，中小卖家可更精准管理店铺。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
+   "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
+   "source": "开源中国",
+   "cat": "AI工具",
+   "date": "2026-12-29",
+   "score": 70,
+   "rank": 7.027,
+   "summary_zh": "微软用 GitHub Copilot 重构 Windows 11 图库应用，代码命名改为 VibePhotos。团队在 VS Code 中用 Copilot 搭建 WebGL 画廊，尝试将每张照片作为独立元素。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "Decoding the future: The evolution of human experience —— AI助力内容创作：提升效率，保持创意主导",
+   "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 1.035,
+   "summary_zh": "文章作者用ChatGPT协助完成写作，展示了AI在内容创作中的应用。对产品设计者而言，AI生成内容工具可提升效率，但需注意保持创意主导权。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me —— 手动与自动化无障碍测试各有不足，结合更有效",
+   "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+   "source": "Smashing Magazine",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 8.023,
+   "summary_zh": "手动和自动化无障碍测试各有不足，手动测试易遗漏细节，自动化无法判断内容是否合理。结合两者能更全面发现无障碍问题，提升产品对残障用户的友好度。",
+   "source_count": 1,
+   "sources": [
+    "Smashing Magazine"
+   ]
+  },
+  {
+   "title": "AI Native企业图鉴：下一代公司长什么样？",
+   "url": "https://www.leiphone.com/category/industrynews/VPgVXJE7nQtGczog.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 5.028,
+   "summary_zh": "Squarespace CEO每天用AI写代码，Cursor等公司从创立起就围绕AI调整组织。AI参与任务执行和协作，改变工作流程和角色。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "Starbucks made a tiny change to its checkout screen. A behavioral scientist explains why it’s backfiring —— 星巴克结账屏新增小费提示，选项过高引发不满",
+   "url": "https://www.fastcompany.com/91663625/starbucks-tipping-checkout-screen-backfiring?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 6.031,
+   "summary_zh": "星巴克在结账屏新增小费提示，最小选项为50%、最大150%，远超咖啡价格。此举可能误导顾客，引发不满，影响用户体验。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景",
+   "url": "https://www.oschina.net/doc/873",
+   "source": "开源中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 70,
+   "rank": 1.037,
+   "summary_zh": "腾讯与四川大学提出TerraWeld技术，通过TerraAlign校正深度估计，解决AI生成全景图拼接时墙面分层、纹理漂移问题，提升三维场景重建精度。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  },
+  {
+   "title": "2027 年，Code2Video 会长出更多重磅能力",
+   "url": "https://my.oschina.net/u/9771256/blog/19854851",
+   "source": "开源中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-29",
+   "score": 85,
+   "rank": 0.041,
+   "summary_zh": "Code2Video 技术近期实现多项突破，如复原圆明园、生成 3D 动画等。",
+   "source_count": 1,
+   "sources": [
+    "开源中国"
+   ]
+  }
+ ]
+}

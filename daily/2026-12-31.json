@@ -1,0 +1,317 @@
+{
+ "day": "2026-12-31",
+ "generated_at": "2026-12-31 07:18",
+ "scanned": 222,
+ "count": 22,
+ "digest": "今天多个案例揭示了AI产品设计中安全与体验的平衡问题。Anthropic因Claude设备检测代码超出实际需求，引发隐私争议，最终道歉并关闭该模块，凸显安全机制需明确边界，避免过度收集用户数据。与此同时，唐诺曼提出的产品认知三层模型——实现模型、心智模型与表现模型，为设计师提供了理论框架，强调表现模型应贴近用户心智模型，以提升整体体验。这两条线索共同指向一个核心：AI产品设计不仅要技术可靠，更需在用户认知和信任层面建立清晰的边界。\nAI在电商和内容创作领域的应用持续深入，但成本与效率的矛盾也逐渐显现。阿里收缩消费侧AI投入，转向商家Agent，而字节则加码豆包购物，行业共识逐渐形成：AI ToC应用难以覆盖算力成本，单DAU推理成本高达0.45-1元。与此同时，GitHub推出的Copilot Fusion通过多模型编排，成功降低67%的编码成本，但用户反馈两极分化。这些动态表明，AI在实际落地中需兼顾功能价值与经济可行性，设计师在推动创新的同时，也需关注资源的高效利用。",
+ "items": [
+  {
+   "title": "Code Video Model 实现 3D 代码导演 AI 视频生成",
+   "url": "https://www.bestblogs.dev/status/2138364625632768468?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 85,
+   "rank": 4.033,
+   "summary_zh": "Code Video Model 项目将文字转为 Three.js 3D 代码，通过 MiniMax-H3 渲染生成电影级视频，解决物理穿模和镜头乱飘问题。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Claude Opus 构建荷兰全国 3D 地图并接入实时数据",
+   "url": "https://www.bestblogs.dev/status/2138356949767127060?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 75,
+   "rank": 4.032,
+   "summary_zh": "开发者 Guido Schmitz 用 Claude Opus 5.6 生成荷兰 19000+ 3D 地图瓦片，耗时 10 小时。接入飞机、火车、8000 船舶等实时数据，并新增洪水模拟功能。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "FreeVideo 项目：在本地生成 AI 视频",
+   "url": "https://www.bestblogs.dev/status/2138351413323518340?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 4.039,
+   "summary_zh": "FreeVideo 是一个开源 AI 视频生成项目，可在本地运行 MiniMax H3 模型，支持文生视频、图生视频、LoRA 微调等功能，并能与 Claude Code 等 AI Agent 集成。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "TokenBrush 实现亚秒级 3D 人数字人画风切换",
+   "url": "https://www.bestblogs.dev/status/2138347610465595726?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 85,
+   "rank": 4.03,
+   "summary_zh": "东京大学等团队推出 TokenBrush，实现 3DGS 数字人亚秒级风格转换，支持多种画风混搭与分区控制，生成可 360 度旋转的 3D 资产，提升创作灵活性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "游戏越来越不好玩的本质分析",
+   "url": "https://www.bestblogs.dev/status/2138314254990319898?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 3.033,
+   "summary_zh": "现代游戏从开放江湖变为任务清单，系统化设计取代探索与社交，玩家感觉像上班。对产品设计者意味着需平衡任务驱动与自由体验，重视真实社交与沉浸感。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "使用开源工具 VTracer 将 AI 游戏图标转换为可编辑矢量图",
+   "url": "https://www.bestblogs.dev/status/2138313475881672767?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 6.024,
+   "summary_zh": "VTracer 1.1.0 版本可将 AI 生成的游戏图标转为 SVG 矢量图，解决放大锯齿问题。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "产品认知模型：实现模型、心智模型与表现模型的关系",
+   "url": "https://www.bestblogs.dev/status/2138311669797544177?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 85,
+   "rank": 6.03,
+   "summary_zh": "唐诺曼提出产品认知三层模型：实现模型（系统实际运作）、心智模型（用户认知）、表现模型（界面呈现）。优秀产品应让表现模型贴近心智模型，避免暴露实现细节，提升用户体验。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 —— GitHub 2026 年度博客：代码代理、自动化与 Git 热门文章回顾",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "source": "GitHub Blog",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 3.038,
+   "summary_zh": "GitHub 2026 年度博客回顾了关于代码代理、自动化和 Git 的热门文章。文章介绍了如何利用这些技术提升开发效率，为开发者提供了实用的工具和方法。",
+   "source_count": 1,
+   "sources": [
+    "GitHub Blog"
+   ]
+  },
+  {
+   "title": "The AI Predictions Dan Shipper Got Wrong (And Right) in 2026 —— 2026年Dan Shipper的AI预测：错在哪里，又对在哪里",
+   "url": "https://every.to/podcast/the-ai-predictions-dan-shipper-got-wrong-and-right-in-2026",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 85,
+   "rank": 4.03,
+   "summary_zh": "2026年初，AI模型已能帮助开发者在数小时内构建可用应用，Every CEO Dan Shipper去年因过度使用AI编码导致肘部受伤。AI在开发效率提升方面表现突出，但实际应用仍需大量代码编写。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "AI Coding Agent 大项目实践：600 小时自费完成 419 子 Agent 开发",
+   "url": "https://www.bestblogs.dev/status/2138298915384635475?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 6.031,
+   "summary_zh": "开发者用 Claude Code 等工具，600 小时自费完成 419 个子 Agent 项目，总结出 5 条实用开发规矩，如禁止生成实现 Prompt、主 Agent 分配任务等。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "乔布斯 1983 年演讲：从电脑形态到 App Store 的预言",
+   "url": "https://www.bestblogs.dev/status/2138293405214245194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 0.038,
+   "summary_zh": "乔布斯1983年预言了电脑形态从Lisa到Mac再到iPad的演变，提出类似App Store的软件销售模式。他强调设计应指明方向，而非仅做外观，苹果当时营收达十亿美元，员工不足五千人，离职率低于5%。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+   "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 5.035,
+   "summary_zh": "GitHub 推出 Copilot Fusion，通过多模型编排和智能路由降低 67% 成本，支持三种工作流模式。用户反馈褒贬不一，部分认为模型选择不理想，部分认可其效果，开发者呼吁更多模型控制权。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "The design stories that defined 2026 —— 年设计文章回顾行业关键人物与创新案例",
+   "url": "https://www.fastcompany.com/91659984/the-year-in-design-stories?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 75,
+   "rank": 0.038,
+   "summary_zh": "Fast Company 2026 年设计文章回顾了塑造行业的关键人物与创新案例，分析设计如何影响文化与技术发展。文章强调设计写作在解读世界、剖析产品与系统中的作用，为设计师提供洞察与启发。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "墨奇智能黄青虬：从理解世界到行动于世界，还差一次「合并」 | GAIR 2026",
+   "url": "https://www.leiphone.com/category/ai/JyEuUp7WIfK9JO57.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 3.034,
+   "summary_zh": "墨奇智能CTO黄青虬在GAIR 2026指出，具身智能需将‘想’与‘动’合并于同一模型。他结合华为智驾经验，强调大模型已超越语言能力，正向物理世界延伸，推动从理解到行动的转变。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+   "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 75,
+   "rank": 5.03,
+   "summary_zh": "面壁智能推出 MiniCPM-o 5.5，支持全双工全模态交互，可在 iPad 上本地运行。模型能边看、边听、边说、边干，适用于健身教练、质检、机场助手等场景。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "Token 多用了 2.4 倍，输出费用却低 64%：Kimi 首款 Flash 怎么算账？",
+   "url": "https://www.leiphone.com/category/ai/ITAHDRODUJjCpvyH.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 0.044,
+   "summary_zh": "Kimi 推出 K3.2 Flash 模型，输出费用比旗舰模型低 64%，但 Token 消耗是其 3.4 倍。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "一边 DeClaude，一边真香：Claude 5.6 到底强在哪？",
+   "url": "https://www.leiphone.com/category/ai/DuE6IoAvW2Bra9MJ.html",
+   "source": "雷峰网",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 85,
+   "rank": 2.031,
+   "summary_zh": "Claude 5.6 空间推理得分从 65.3% 提升至 91.4%，复杂任务执行能力增强。免费用户默认使用 Sonnet 5.6，API 价格不变，付费用户假期使用额度翻倍。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "AI电商第二场仗开打，但半条命仍攥在各大平台手里",
+   "url": "https://www.leiphone.com/category/industrynews/B4PugU3c08q92tkW.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 75,
+   "rank": 5.034,
+   "summary_zh": "AI电商进入全链路协同阶段，中小商家用AI降本，头部商家则深度嵌入业务实现增长。阿里国际Accio Work向多平台延伸，试图解决商家全流程难题。AI电商的发展，一半取决于大模型，一半取决于平台数据。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "中国大厂折腾AI购物一年，让行业认清了一个现实",
+   "url": "https://www.leiphone.com/category/industrynews/06WppQbjfSCvVVQT.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 75,
+   "rank": 6.02,
+   "summary_zh": "阿里、字节AI购物布局调整，阿里收缩消费侧投入，转向商家Agent；字节持续加码豆包购物。行业共识形成，AI ToC应用难以覆盖算力成本，单DAU推理成本达0.45-1元，年成本超百亿。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "Anthropic 终于道歉！一家以 AI 安全立身的公司，栽在了自己的安全机制上",
+   "url": "https://www.leiphone.com/category/ai/wHJey7iOHHXqaS48.html",
+   "source": "雷峰网",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "rank": 8.021,
+   "summary_zh": "Anthropic承认Claude设备检测代码超出实际需要，引发隐私风波。公司道歉并关闭该模块，承认信息披露不透明。对产品设计者意味着：安全机制需明确边界，避免过度收集用户数据，提升透明度以维护用户信任。",
+   "source_count": 1,
+   "sources": [
+    "雷峰网"
+   ]
+  },
+  {
+   "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-30",
+   "score": 85,
+   "rank": 6.027,
+   "summary_zh": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "X观点｜Gentoo 通过源码编译实现高度定制化系统，但因耗时未普及",
+   "url": "https://x.com/rauchg/status/2138091180613398757",
+   "source": "X · @rauchg",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-30",
+   "score": 70,
+   "summary_zh": "Gentoo 通过源码编译实现高度定制化系统，但因耗时未普及。如今，AI 代理可能带来类似 Gentoo 的个性化软件构建，提升性能与安全性，依赖开源基础，但需解决最后一公里的软件组合问题。",
+   "source_count": 1,
+   "sources": [],
+   "is_x_opinion": true,
+   "likes": 420,
+   "rank": 4.033
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "day": "2026-12-07",
+ "generated_at": "2026-12-07 07:15",
+ "scanned": 207,
+ "count": 20,
+ "digest": "VisionStory 推出免费 AI 图像生成器，支持 1,000+ 头像、音色和 88 种语言，让设计师能快速生成活动视觉、缩略图等素材；BestBlogs 则开放了互动 3D 宠物角色网页演示，支持多语言界面和技术对比，为产品设计者提供直观的 AI 交互体验参考。两者都指向一个趋势：AI 工具正在通过多语言和可视化交互，帮助设计师和产品人更高效地构建跨文化、跨设备的用户体验。\nAnthropic 的开发者 Ado Kukic 展示了 Claude 在聊天中生成交互式 HTML 可视化的用法，用户可点击图内元素触发动态操作；Vercel 推出实验性看板 Vercel Board，支持多个编码智能体协作处理任务，通过 CLI 和 SDK 连接。这两项技术都在探索 AI 与任务流的深度融合，前者优化交互体验，后者提升协作效率，共同指向 AI 在设计与开发流程中的角色扩展。",
+ "items": [
+  {
+   "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+   "url": "https://x.com/adocomplete/status/2129687810810724826",
+   "source": "AIHOT",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 7.033,
+   "summary_zh": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。",
+   "source_count": 1,
+   "sources": [
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "平台向 Agent 要增量，硬件靠 AI 补生态，再聊 Instinct",
+   "url": "https://www.bestblogs.dev/podcast/1eb60630d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 3.034,
+   "summary_zh": "抖音开放 CLI 接口后次日回收权限，尝试通过实名授权管理 Agent；产品设计需关注平台对 AI 工具的管控逻辑与开放边界。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Concat：开源版剪映 CapCut 神器",
+   "url": "https://www.bestblogs.dev/status/2129651336337592734?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 75,
+   "rank": 4.038,
+   "summary_zh": "Concat 是一款开源视频编辑工具，支持本地运行、AI 字幕和 TTS，无水印无订阅。功能涵盖剪映核心需求，适合需要本地化编辑和隐私保护的用户。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 模型“进化论”---孔雀、食物与天敌---40 页 PPT solo",
+   "url": "https://www.bestblogs.dev/podcast/6cc75531a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 75,
+   "rank": 0.029,
+   "summary_zh": "AI 模型更新加速，头部厂商发布周期从 41 天缩短至 13 天，能力展示转向「奇观」式演示。成本受 Token 价格与开源影响，用户按能力与价格四象限选型。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 图像生成器：生成图像、人像与视觉概念 — VisionStory",
+   "url": "https://www.bestblogs.dev/article/ead18c4645?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 70,
+   "rank": 8.024,
+   "summary_zh": "VisionStory 推出免费 AI 图像生成器，支持 1,000+ 头像、1,000+ 音色和 88 种语言，可生成活动视觉、缩略图等图片。对设计师而言，提供多样化素材和多语言支持，提升跨文化内容创作效率。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI 商业化",
+   "url": "https://www.bestblogs.dev/article/8bf2615c71?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 70,
+   "rank": 3.037,
+   "summary_zh": "AI商业化失败常因‘隐形损失’，如目标模糊、数据不足或协作障碍。书中提出7条规则，涵盖目标定义、数据治理、模型选型等，强调系统性推进AI项目落地。作者结合Aidemy经验，提供实践指导。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "智能计算与感知实验室",
+   "url": "https://www.bestblogs.dev/article/2427975b65?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 70,
+   "rank": 2.036,
+   "summary_zh": "MIT 斯隆报告指出，75%管理者看好 AI 商业化，但仅 20%企业广泛采用。先锋企业如空客通过解决具体业务问题实现 AI 价值，凸显实际应用需聚焦业务而非技术。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "国内外大模型的分类及能力特性介绍",
+   "url": "https://www.bestblogs.dev/article/c9732fd0a2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 70,
+   "rank": 4.025,
+   "summary_zh": "文章从技能、开源性、参数量、用途四维分类国内外大模型，国内模型如通义千问、豆包以开源和性价比见长，国外如GPT、Llama以闭源旗舰为主。选型应结合具体业务场景，而非仅看展示特性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Codex Skill + Ian Xiaohei Illustrations：AI 生成文案插图",
+   "url": "https://www.bestblogs.dev/status/2129635482002653551?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 80,
+   "rank": 4.031,
+   "summary_zh": "Codex Skill 结合 Ian Xiaohei Illustrations 插件，可自动提炼文章核心观点并生成具有高辨识度的‘小黑怪诞风’插图，每篇可生成 4-8 张配图，适用于知识型内容创作…",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Orca Bot 团队实际应用：多模型协同完成视频制作",
+   "url": "https://www.bestblogs.dev/status/2129623487350521893?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 6.031,
+   "summary_zh": "Orca Bot 团队用 Claude Opus 5.5 作为总指挥，协调多个模型完成从选题到多平台同步的视频制作流程。展示了多模型协同在视频生产中的实际应用，为自动化内容创作提供了新思路。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Android 全能连接助手：融合 AI 的移动自动化神器",
+   "url": "https://www.bestblogs.dev/status/2129619879011705061?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 75,
+   "rank": 6.038,
+   "summary_zh": "开源工具集成Scrcpy投屏、ADB Shell脚本、多AI模型，支持多设备远程控制。对产品设计者而言，可提升自动化测试与多设备管理效率，尤其适合需要批量操作的场景。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Interactive 'Pocket Pet' Demo Access —— BestBlogs开放互动3D宠物演示，支持多语言和技术对比",
+   "url": "https://www.bestblogs.dev/status/2129612143259472099?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 76,
+   "rank": 7.037,
+   "summary_zh": "BestBlogs开放了互动3D宠物角色网页演示，支持多语言界面和技术对比。对产品设计者而言，提供了直观的AI交互体验参考，有助于优化多语言产品设计和用户测试流程。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "对大模型交互的调侃与反思",
+   "url": "https://www.bestblogs.dev/status/2129611733534970327?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 74,
+   "rank": 4.041,
+   "summary_zh": "作者用幽默方式调侃用户需报班适应大模型交互，指出AI交互尚未真正平民化。对产品设计者而言，需关注交互自然化，降低用户学习门槛，提升易用性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "A forklift to pick a daisy —— AI工具取代传统小工具，影响用户体验",
+   "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 2.025,
+   "summary_zh": "AI功能正逐步取代传统小工具，如文件管理器和代码编辑器。这类工具简单高效，使用后几乎被遗忘。但随着AI工具的引入，用户开始依赖新功能，而忽视了原有工具的价值。这种趋势可能影响用户体验和工作效率。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "李飞飞最新访谈：最稀缺的，是好奇心_财富号_东方财富网",
+   "url": "https://www.bestblogs.dev/article/7dd6b32880?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 70,
+   "rank": 2.024,
+   "summary_zh": "李飞飞指出，好奇心是稀缺资源，人类应先设定目标再解决困难。AI发展需基于感知与视觉，强调以人为本，确保技术服务于人类价值。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "国产大模型「过气后仍能当评测基准」的隐藏竞争力",
+   "url": "https://www.bestblogs.dev/status/2129606541397368948?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 70,
+   "rank": 1.027,
+   "summary_zh": "国产大模型更新快，如DeepSeek V4.1 Flash发布50天仍被频繁用于评测。这说明模型的技术稳定性和行业认可度是长期竞争力的关键。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "narrator-ai-cli-skill：AI 电影解说全自动神器",
+   "url": "https://www.bestblogs.dev/status/2129604276653797528?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 75,
+   "rank": 5.03,
+   "summary_zh": "开源工具 narrator-ai-cli-skill 可自动生成电影解说，含脚本、卡点、配音、模板和配乐，内置93部影片素材，支持批量生产，适合影视号运营。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Pixels of the Week – December 6, 2026 —— AI聊天与无障碍代码：本周设计与技术亮点",
+   "url": "https://stephaniewalter.design/blog/pixels-of-the-week-december-6-2026/",
+   "source": "Stephanie Walter",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 1.041,
+   "summary_zh": "本周关注AI聊天在软件中的使用、AI生成的无障碍代码可信度及LLM聊天的可访问性。同时介绍UI加载动画、旋转三明治、按钮音效及复古浏览器GTA游戏。",
+   "source_count": 1,
+   "sources": [
+    "Stephanie Walter"
+   ]
+  },
+  {
+   "title": "Let Your Agent Learn on the Job —— Every COO 用三名成员训练AI代理完成400人会议",
+   "url": "https://every.to/context-window/your-agent-should-learn-on-the-job",
+   "source": "Every",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 4.03,
+   "summary_zh": "Every的COO Brandon Gell通过让AI代理学习400人会议的每个任务，仅用三名团队成员完成。他详细介绍了训练AI代理的步骤，包括任务分解、技能转化和持续优化。",
+   "source_count": 1,
+   "sources": [
+    "Every"
+   ]
+  },
+  {
+   "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+   "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI工具",
+   "date": "2026-12-06",
+   "score": 85,
+   "rank": 7.029,
+   "summary_zh": "Vercel 推出实验性看板 Vercel Board，支持多个编码智能体协作处理任务，通过 CLI 和 SDK 连接。任务可声明依赖关系，部署在 Vercel 的 watcher 可触发运行。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  }
+ ]
+}

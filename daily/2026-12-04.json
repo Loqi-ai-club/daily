@@ -1,0 +1,319 @@
+{
+ "day": "2026-12-04",
+ "generated_at": "2026-12-04 07:17",
+ "scanned": 270,
+ "count": 22,
+ "digest": "今天多个内容聚焦 AI 与产品设计流程的融合实践。Figma 提出设计系统漂移问题，指出生成代码可能丢失组件绑定，影响维护；美团 AIDE 数据研发 Agent 则通过人机协同、规范配置和知识沉淀，实现从需求澄清到可信交付的全流程自动化，两者的共同点在于强调设计与开发的衔接稳定性。与此同时，Linear 推出 Documents 功能，支持文档嵌入项目与团队，提升协作效率，说明设计与开发文档的结构化管理正在成为产品设计流程中更关键的一环。\nAI 模型的实时性与交互优化成为另一条主线。Intent-1 模型能在用户输入过程中实时预测意图，50-200 毫秒内给出补全建议，SDK 支持 Web 和 iOS 集成，为产品设计提供了更流畅的交互可能性；而 Gemini API 新增对话中修改系统指令和工具的功能，无需重读历史或清空缓存，开发者可在任意轮次插入 systeminput，进一步降低交互延迟。这两项更新共同指向一个趋势：AI 工具正从被动响应转向主动适应，为设计师提供更多实时反馈与控制能力。",
+ "items": [
+  {
+   "title": "打造好产品：产品经理实践指南、一般管理小说最新章节全集，在线阅读（科幻小说）",
+   "url": "https://www.bestblogs.dev/article/581595d935?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 75,
+   "rank": 2.033,
+   "summary_zh": "《打造好产品：产品经理实践指南》分为五章，涵盖产品观、设计流程、市场分析等，系统讲解互联网产品设计方法，适合产品经理入门或自学。书中结合实践案例，强调产品观与设计流程的重要性，帮助读者掌握产品设计的核心知识。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "拆解 12 个游戏 UX 术语：从 coyote time 到 vacuously true —— 游戏UX术语解析：从coyote time到vacuously true",
+   "url": "https://www.bestblogs.dev/status/2128597439124746602?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 4.038,
+   "summary_zh": "文章解析12个游戏UX术语，如coyote time、hitstop等，说明其定义及AI指令应用。掌握术语有助于精准表达交互需求，提升用户体验设计质量。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "添加了内置Agent的支持",
+   "url": "https://www.bestblogs.dev/status/2128579115280445755?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-03",
+   "score": 80,
+   "rank": 6.029,
+   "summary_zh": "某笔记工具新增内置 Agent 支持，用户可通过自然语言或编程方式交互，提升智能化程度。该工具强调轻量化、本地化与高性能，适合追求数据安全与高效同步的用户。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "AI绘画必备的人物姿势参考图库推荐",
+   "url": "https://www.bestblogs.dev/status/2128577258973520199?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-03",
+   "score": 75,
+   "rank": 6.024,
+   "summary_zh": "整理了1439张人物姿势参考图，支持中文检索和分类下载，适用于AI绘画、视频分镜和人物动作设计。设计师可直接使用这些图库提升创作效率和准确性。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Agent商业化新逻辑：搜索与数据的隐形利润空间",
+   "url": "https://www.bestblogs.dev/status/2128566186493325314?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 78,
+   "rank": 2.04,
+   "summary_zh": "Agent开发核心成本在数据接入与工具集成，而非大模型。Oxylabs接入实时网页数据案例显示，数据服务和工具提供商可能比模型厂商更早盈利。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Intent-1：实现50-200毫秒实时交互的新型AI模型",
+   "url": "https://www.bestblogs.dev/status/2128558643125928395?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 7.035,
+   "summary_zh": "Intent-1 模型在用户输入过程中实时预测意图，50-200 毫秒内给出补全建议，支持复杂查询。产品设计可借此提升交互效率，SDK 支持 Web 和 iOS 集成。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API —— Gemini API 支持对话中修改系统指令和工具",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google The Keyword",
+   "cat": "AI工具",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 7.028,
+   "summary_zh": "Gemini API 现支持对话中修改系统指令和工具，无需重读历史或清空缓存。开发者可在任意轮次插入 system_input，覆盖用户消息并保留缓存，降低成本和延迟。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "开源MolmoWeb支持层级式AI使用",
+   "url": "https://www.bestblogs.dev/status/2128542279879278885?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI工具",
+   "date": "2026-12-03",
+   "score": 70,
+   "rank": 3.038,
+   "summary_zh": "Ai2 发布 MolmoWeb 2，提供 4B 到 27B 参数的开源模型，支持按任务复杂度选择不同模型。小模型处理常规操作，大模型处理复杂决策，提升效率并降低成本。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "自建信息流：从平台依赖到个人主导",
+   "url": "https://www.bestblogs.dev/status/2128539044850368567?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 84,
+   "rank": 4.032,
+   "summary_zh": "作者利用AI技术、个人数据构建无广告信息流，认为可超越抖音，实现高质量、启发式内容推荐。对产品设计者而言，展示了基于用户数据的个性化推荐新路径，强调无广告模型对用户体验的提升。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "模型发布的商业价值观被低估",
+   "url": "https://www.bestblogs.dev/status/2128537645064290795?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 82,
+   "rank": 1.03,
+   "summary_zh": "用户更关注模型能否创造商业价值，而非版本更新。内容创作者应聚焦模型的实际应用，而非技术指标。模型的商业价值取决于其能否帮助用户赚钱。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "从代码生成到可信交付：美团AIDE数据研发Agent实践",
+   "url": "https://www.bestblogs.dev/article/d42f9029f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 75,
+   "rank": 7.027,
+   "summary_zh": "美团AIDE数据研发Agent通过人机协同、规范配置和知识沉淀，实现从需求澄清到可信交付的全流程自动化，提升数据开发效率和质量。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "The latest AI news we announced in November 2026 —— Google 11 月发布 Gemini 4 系列模型",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "source": "Google The Keyword",
+   "cat": "AI新闻",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 2.03,
+   "summary_zh": "Google 11 月发布 Gemini 4 系列模型，包括 Neon、Carbon 和 Hydrogen，分别针对快速执行、深度研究和日常任务。",
+   "source_count": 1,
+   "sources": [
+    "Google The Keyword"
+   ]
+  },
+  {
+   "title": "Linear Documents —— Linear 推出 Documents 功能，支持文档嵌入项目与团队",
+   "url": "https://linear.app/now/documents",
+   "source": "Linear",
+   "cat": "AI工具",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 5.03,
+   "summary_zh": "Linear 推出 Documents 功能，支持将文档嵌入项目、团队和公司层级，提升协作效率。文档可随项目迁移，支持 Markdown 和自动化更新，便于团队成员和 AI 代理访问与编辑。",
+   "source_count": 2,
+   "sources": [
+    "Linear",
+    "AIHOT"
+   ]
+  },
+  {
+   "title": "构建自建信息流以提升内容质量",
+   "url": "https://www.bestblogs.dev/status/2128528297680318527?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+   "source": "BestBlogs",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 79,
+   "rank": 1.034,
+   "summary_zh": "作者计划自建信息流，利用AI和Claude Code开发，替代推特质量不佳的流。认为技术可行，无需广告支持，目标是打造高质量、有启发性的内容流。",
+   "source_count": 1,
+   "sources": [
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "2026苹果年度App发布：AI退居幕后，「古法手搓」获大奖",
+   "url": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI新闻",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 2.034,
+   "summary_zh": "2026 苹果年度 App 发布，(Not Boring) Camera 以复古相机手感获年度 iPhone 应用，Mockup 用 Apple Pencil 手绘设计获年度 iPad 应用。",
+   "source_count": 2,
+   "sources": [
+    "爱范儿",
+    "BestBlogs"
+   ]
+  },
+  {
+   "title": "How to prevent drift in your design system —— Figma：如何防止设计系统漂移",
+   "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+   "source": "Figma Blog",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 8.034,
+   "summary_zh": "Figma 提出设计系统漂移问题，指出生成代码可能丢失组件绑定，导致维护困难。",
+   "source_count": 1,
+   "sources": [
+    "Figma Blog"
+   ]
+  },
+  {
+   "title": "新王MiniMax M4突袭！3T，谁说国模掉队了？",
+   "url": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source": "爱范儿",
+   "cat": "AI新闻",
+   "date": "2026-12-03",
+   "score": 80,
+   "rank": 3.036,
+   "summary_zh": "MiniMax 发布 3T 量级模型 M4，代码能力接近 GPT 6.2，推理效率与国产千亿模型相当。",
+   "source_count": 1,
+   "sources": [
+    "爱范儿"
+   ]
+  },
+  {
+   "title": "Apple’s design brain trust went to Meta—then made the Muse Charm —— 苹果前设计高管加入Meta，参与开发Muse Charm",
+   "url": "https://www.fastcompany.com/91651799/meta-muse-design-apple-brainstrust?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+   "source": "Fast Company Design",
+   "cat": "AI新闻",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 1.033,
+   "summary_zh": "苹果前设计高管Alan Dye和Billy Sorrentino加入Meta，参与开发Muse Charm。他们曾主导Apple Watch和iPhone X设计，此次合作可能影响Meta未来产品的用户体验。",
+   "source_count": 1,
+   "sources": [
+    "Fast Company Design"
+   ]
+  },
+  {
+   "title": "re:Invent 2026世界开发者说 EP 02 | 从AI助手到Agent“上岗”，全球开发者玩到哪一步了？",
+   "url": "https://www.infoq.cn/video/11xFfeyoXiirD0D3giCX?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 6.023,
+   "summary_zh": "AWS re:Invent 2026 上，开发者展示 AI 助手和 Agent 的实际应用，如自动化运维和智能客服。对产品设计者而言，需关注 AI 工具如何提升效率，并思考用户与智能代理的交互方式。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁Agent时代的数据新底座！",
+   "url": "https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI新闻",
+   "date": "2026-12-03",
+   "score": 70,
+   "rank": 3.037,
+   "summary_zh": "亚马逊云科技 re:Invent 2026 推出 Amazon Context、Aurora 原生分支、DuckDB 单机分析等技术，提升 Agent 数据处理能力。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  },
+  {
+   "title": "We trust AI now. We just want someone to blame when it’s wrong. —— 用户信任AI辅助决策，但不愿让AI独自做决定",
+   "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+   "source": "UX Collective",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 85,
+   "rank": 2.037,
+   "summary_zh": "研究显示，用户接受AI辅助决策，但不愿让AI独自做决定。2025年研究发现，人们希望AI协助而非替代人类决策，当AI出错时，用户更倾向追究人类责任。",
+   "source_count": 1,
+   "sources": [
+    "UX Collective"
+   ]
+  },
+  {
+   "title": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+   "url": "https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&utm_medium=article",
+   "source": "InfoQ 中国",
+   "cat": "AI深度长文·观点",
+   "date": "2026-12-03",
+   "score": 70,
+   "rank": 6.022,
+   "summary_zh": "亚马逊构建了数千个AI代理，提出评估框架，包含自动化工作流程和评估库，涵盖工具使用、记忆、推理等指标。对产品设计者意味着需关注代理系统整体表现，而不仅是模型性能，强调工具标准化和评估指标的全面性。",
+   "source_count": 1,
+   "sources": [
+    "InfoQ 中国"
+   ]
+  }
+ ]
+}
